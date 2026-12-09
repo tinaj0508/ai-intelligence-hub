@@ -1,0 +1,31 @@
+{
+  "id": "nscale-cloud",
+  "company_id": "nscale",
+  "name": "Nscale Cloud",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "chain_category_ids": [
+    "gpu-cloud"
+  ],
+  "description": "面向 AI 工作負載的 GPU 雲端與叢集服務。",
+  "features": [
+    "GPU 叢集",
+    "運算資源管理"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Nscale AI Cloud",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/service-overview",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.nscale.com/service-overview",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

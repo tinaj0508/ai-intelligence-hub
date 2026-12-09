@@ -1,0 +1,39 @@
+{
+  "id": "20260730-nscale-anyscale-agreement",
+  "title": "Nscale 宣布收購 Anyscale 正式協議",
+  "event_date": "2026-07-30",
+  "published_date": "2026-07-30",
+  "event_type": "acquisition",
+  "company_ids": [
+    "nscale",
+    "anyscale"
+  ],
+  "product_ids": [
+    "anyscale-ray-platform",
+    "nscale-cloud"
+  ],
+  "summary": "雙方公布已簽署正式收購協議，仍需滿足交割條件及監管批准；金額未公開。",
+  "status": "agreement_signed",
+  "sources": [
+    {
+      "title": "Nscale 收購 Anyscale 協議",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/press-releases/nscale-acquires-anyscale",
+      "published_date": "2026-07-30",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Anyscale 簽署正式協議",
+      "publisher": "Anyscale",
+      "url": "https://www.anyscale.com/blog/anyscale-signs-definitive-agreement-to-join-nscale",
+      "published_date": "2026-07-30",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "GPU 雲端及分散式運算軟體有垂直整合的策略價值。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "nscale-acquisition-anyscale"
+  ]
+}

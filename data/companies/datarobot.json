@@ -1,0 +1,42 @@
+{
+  "id": "datarobot",
+  "name_zh": null,
+  "name_en": "DataRobot",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "chain_category_ids": [
+    "mlops",
+    "model-deployment",
+    "ai-agent",
+    "ai-governance"
+  ],
+  "description": "企業 AI 開發、部署及治理平台，涵蓋機器學習模型與 Agent 生命週期。",
+  "website": "https://www.datarobot.com/",
+  "sources": [
+    {
+      "title": "DataRobot AI Platform",
+      "publisher": "DataRobot",
+      "url": "https://www.datarobot.com/product/ai-platform/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Agent Workforce Platform",
+      "publisher": "DataRobot",
+      "url": "https://www.datarobot.com/newsroom/press/datarobot-announces-agent-workforce-platform-built-with-nvidia/",
+      "published_date": "2025-07-31",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

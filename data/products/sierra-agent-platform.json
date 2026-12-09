@@ -1,0 +1,38 @@
+{
+  "id": "sierra-agent-platform",
+  "company_id": "sierra",
+  "name": "Sierra Agent Platform",
+  "category_ids": [
+    "agentic_ai_platform"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "讓企業建立面向客戶的對話式 Agent，支援客服與業務動作。",
+  "features": [
+    "Agent 開發",
+    "客服任務執行"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "Introducing Sierra",
+      "publisher": "Sierra",
+      "url": "https://sierra.ai/blog/introducing-sierra",
+      "published_date": "2024-02-13",
+      "source_type": "official"
+    },
+    {
+      "title": "Sierra 產品發布紀錄",
+      "publisher": "Sierra",
+      "url": "https://sierra.ai/blog/product",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://sierra.ai/blog/introducing-sierra",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "voicetube-speaking-tutor",
+  "company_id": "voicetube",
+  "name": "AI 口說助教",
+  "category_ids": [
+    "asr_tts",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "education-ai",
+    "voice-ai"
+  ],
+  "description": "整合英語影片課程的口說練習功能，提供即時糾錯及表達建議。",
+  "features": [
+    "口說回饋",
+    "語音練習"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "AI 口說助教功能",
+      "publisher": "VoiceTube",
+      "url": "https://inbox.voicetube.com/hc/voicetube-help/articles/zd-21275481014425-zh_TW",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://inbox.voicetube.com/hc/voicetube-help/articles/zd-21275481014425-zh_TW",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

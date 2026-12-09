@@ -1,0 +1,62 @@
+{
+  "id": "appier",
+  "name_zh": "沛星互動科技",
+  "name_en": "Appier Group",
+  "headquarters": {
+    "country_code": "JP",
+    "admin_area": "Tokyo",
+    "city": "Tokyo",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software",
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "retail-ai"
+  ],
+  "description": "台灣創立、於東京上市的 AI 行銷科技集團，以日本上市母公司所在地標記，提供廣告、個人化及客戶資料分析工具，亦透過收購擴展生成式創意。",
+  "website": "https://www.appier.com/",
+  "sources": [
+    {
+      "title": "Appier 公司沿革",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/en/about",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Appier 集團公司資料",
+      "publisher": "Stock Analysis",
+      "url": "https://stockanalysis.com/quote/tyo/4180/company/",
+      "published_date": null,
+      "source_type": "other"
+    },
+    {
+      "title": "AIQUA",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/products/aiqua",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Appier 宣布收購 AdCreative.ai 協議",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/press-media/appier-acquires-adcreative.ai-in-strategic-move",
+      "published_date": "2025-02-12",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Appier 整合 AdCreative.ai",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/press-media/adcreative-ai-product-launch",
+      "published_date": "2025-05-07",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "4180",
+  "exchange": "TSE"
+}

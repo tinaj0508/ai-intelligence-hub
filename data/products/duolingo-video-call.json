@@ -1,0 +1,40 @@
+{
+  "id": "duolingo-video-call",
+  "company_id": "duolingo",
+  "name": "Video Call with Lily",
+  "category_ids": [
+    "asr_tts",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "education-ai",
+    "voice-ai"
+  ],
+  "description": "Duolingo Max 的 AI 角色即時語言對話功能。",
+  "features": [
+    "即時對話",
+    "口說練習"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Duocon 2024 AI 產品公告",
+      "publisher": "Duolingo",
+      "url": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-introduces-ai-powered-innovations-duocon-2024",
+      "published_date": "2024-09-24",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Video Call with Lily",
+      "publisher": "Duolingo",
+      "url": "https://blog.duolingo.com/video-call/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-introduces-ai-powered-innovations-duocon-2024",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

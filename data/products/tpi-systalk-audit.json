@@ -1,0 +1,32 @@
+{
+  "id": "tpi-systalk-audit",
+  "company_id": "tpisoftware",
+  "name": "SysTalk.Audit",
+  "category_ids": [
+    "asr_tts",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "企業客服語音質檢方案，使用生成式 AI 輔助服務品質檢核。",
+  "features": [
+    "語音分析",
+    "服務品質檢核"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "SysTalk.Audit 與 Coach 發表",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/media-center/556",
+      "published_date": "2025-10-29",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.tpisoftware.com/media-center/556",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "nscale-acquisition-anyscale",
+  "source_company_id": "nscale",
+  "target_company_id": "anyscale",
+  "relationship_type": "acquisition",
+  "status": "agreement_signed",
+  "event_ids": [
+    "20260730-nscale-anyscale-agreement"
+  ],
+  "description": "已簽署正式協議，交割尚未核實。",
+  "sources": [
+    {
+      "title": "Nscale 收購 Anyscale 協議",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/press-releases/nscale-acquires-anyscale",
+      "published_date": "2026-07-30",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Anyscale 簽署正式協議",
+      "publisher": "Anyscale",
+      "url": "https://www.anyscale.com/blog/anyscale-signs-definitive-agreement-to-join-nscale",
+      "published_date": "2026-07-30",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

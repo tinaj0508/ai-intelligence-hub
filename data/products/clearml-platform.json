@@ -1,0 +1,43 @@
+{
+  "id": "clearml-platform",
+  "company_id": "clearml",
+  "name": "ClearML AI Infrastructure Platform",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "chain_category_ids": [
+    "mlops",
+    "model-training",
+    "model-deployment"
+  ],
+  "description": "支援 AI 研發與生產環境的基礎設施管理平台。",
+  "features": [
+    "實驗追蹤",
+    "算力調度",
+    "工作流程管理"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "ClearML 平台",
+      "publisher": "ClearML",
+      "url": "https://clear.ml/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "ClearML 開發文件",
+      "publisher": "ClearML",
+      "url": "https://clear.ml/docs/latest/docs/getting_started/main",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://clear.ml/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

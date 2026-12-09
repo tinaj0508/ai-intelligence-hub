@@ -1,0 +1,49 @@
+{
+  "id": "anyscale-ray-platform",
+  "company_id": "anyscale",
+  "name": "Anyscale Platform",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "chain_category_ids": [
+    "model-training",
+    "inference-engine",
+    "model-deployment"
+  ],
+  "description": "以 Ray 為基礎的分散式 AI 工作負載開發與運行平台。",
+  "features": [
+    "分散式訓練",
+    "推論",
+    "資料處理"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Anyscale Platform",
+      "publisher": "Anyscale",
+      "url": "https://www.anyscale.com/platform",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Ray 與 Anyscale",
+      "publisher": "Anyscale",
+      "url": "https://docs.anyscale.com/get-started/what-is-ray",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Ray Summit 2024",
+      "publisher": "Anyscale",
+      "url": "https://www.anyscale.com/press/anyscale-unveils-new-products-and-enhances-its-leading-unified-ai-platform",
+      "published_date": "2024-10-01",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.anyscale.com/platform",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

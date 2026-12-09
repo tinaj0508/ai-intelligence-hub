@@ -1,0 +1,31 @@
+{
+  "id": "intercom-fin-copilot",
+  "company_id": "intercom",
+  "name": "Fin AI Copilot",
+  "category_ids": [
+    "ai_agent"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "面向真人客服人員的 AI 工作助理。",
+  "features": [
+    "回覆輔助",
+    "客服知識查詢"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Fin AI Copilot",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/blog/announcing-fin-ai-copilot/",
+      "published_date": "2024-04-10",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.intercom.com/blog/announcing-fin-ai-copilot/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

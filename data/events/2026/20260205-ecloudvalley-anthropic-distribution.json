@@ -1,0 +1,44 @@
+{
+  "id": "20260205-ecloudvalley-anthropic-distribution",
+  "title": "伊雲谷獲 Anthropic 授權經銷 Claude",
+  "event_date": null,
+  "published_date": "2026-02-05",
+  "event_type": "distribution",
+  "company_ids": [
+    "ecloudvalley",
+    "anthropic",
+    "aws"
+  ],
+  "product_ids": [],
+  "summary": "媒體於 2 月 5 日報導伊雲谷取得 Anthropic 授權，可在 AWS Amazon Bedrock 通路為台灣及東南亞企業提供 Claude 採用方案；正式簽約日未公開。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "伊雲谷授權經銷報導",
+      "publisher": "時報資訊",
+      "url": "https://www.nstock.tw/news/article_c?id=20260205-062006210000",
+      "published_date": "2026-02-05",
+      "source_type": "news"
+    },
+    {
+      "title": "伊雲谷獲 Anthropic 授權",
+      "publisher": "CIO Taiwan",
+      "url": "https://www.cio.com.tw/106825/",
+      "published_date": "2026-02-06",
+      "source_type": "news"
+    },
+    {
+      "title": "伊雲谷獲 Anthropic 授權經銷",
+      "publisher": "iThome 廠商新聞稿",
+      "url": "https://www.ithome.com.tw/pr/173818",
+      "published_date": "2026-02-09",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "區域多雲服務商可藉原廠授權與導入能力建立模型採用服務。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "ecloudvalley-distribution-anthropic"
+  ]
+}

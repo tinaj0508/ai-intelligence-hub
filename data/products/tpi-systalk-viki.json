@@ -1,0 +1,33 @@
+{
+  "id": "tpi-systalk-viki",
+  "company_id": "tpisoftware",
+  "name": "SysTalk.VIKI",
+  "category_ids": [
+    "agentic_ai_platform",
+    "rag"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "knowledge-management"
+  ],
+  "description": "企業生成式 AI 應用平台，支援跨部門知識與應用整合。",
+  "features": [
+    "企業知識應用",
+    "生成式 AI 助理"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "SysTalk.VIKI 發表",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/media-center/514",
+      "published_date": "2025-03-05",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.tpisoftware.com/media-center/514",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

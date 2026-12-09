@@ -1,0 +1,45 @@
+{
+  "id": "intercom",
+  "name_zh": null,
+  "name_en": "Intercom",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "客服軟體與 AI Agent 供應商，以 Fin 自動化客服與 AI Copilot 輔助真人客服。",
+  "website": "https://www.intercom.com/",
+  "sources": [
+    {
+      "title": "Fin 2 採用 Claude",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/blog/fin-2-powered-by-anthropic-claude-llm/",
+      "published_date": "2024-10-10",
+      "source_type": "official"
+    },
+    {
+      "title": "Fin AI Copilot",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/blog/announcing-fin-ai-copilot/",
+      "published_date": "2024-04-10",
+      "source_type": "official"
+    },
+    {
+      "title": "Fin AI Agent",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/help/en/articles/9515824-what-is-fin",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

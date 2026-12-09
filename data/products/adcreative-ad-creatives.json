@@ -1,0 +1,40 @@
+{
+  "id": "adcreative-ad-creatives",
+  "company_id": "adcreative-ai",
+  "name": "AI Ad Creatives",
+  "category_ids": [
+    "computer_vision",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "vision-ai"
+  ],
+  "description": "生成廣告視覺素材並支援多版位格式的工具。",
+  "features": [
+    "圖像生成",
+    "多種廣告尺寸",
+    "創意素材最佳化"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "AI Ad Creatives",
+      "publisher": "AdCreative.ai",
+      "url": "https://www.adcreative.ai/ad-creatives",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Ad Maker",
+      "publisher": "AdCreative.ai",
+      "url": "https://www.adcreative.ai/ad-maker",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.adcreative.ai/ad-creatives",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

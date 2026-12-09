@@ -1,0 +1,47 @@
+{
+  "id": "intercom-fin",
+  "company_id": "intercom",
+  "name": "Fin AI Agent",
+  "category_ids": [
+    "ai_agent"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "企業客服 AI Agent，可整合 Intercom 或既有客服系統；2024 年 Fin 2 公告採 Claude。",
+  "features": [
+    "自動客服",
+    "多通路",
+    "客服系統整合"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Fin 2 採用 Claude",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/blog/fin-2-powered-by-anthropic-claude-llm/",
+      "published_date": "2024-10-10",
+      "source_type": "official"
+    },
+    {
+      "title": "Fin AI Agent",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/help/en/articles/9515824-what-is-fin",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.intercom.com/blog/fin-2-powered-by-anthropic-claude-llm/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "models": [
+    {
+      "name": "Claude（Fin 2 發布時）",
+      "provider_company_id": "anthropic",
+      "origin": "third_party"
+    }
+  ],
+  "model_origin": "third_party"
+}

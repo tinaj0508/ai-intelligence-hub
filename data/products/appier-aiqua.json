@@ -1,0 +1,31 @@
+{
+  "id": "appier-aiqua",
+  "company_id": "appier",
+  "name": "AIQUA",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "retail-ai"
+  ],
+  "description": "AI 個人化行銷雲，依客戶資料及互動進行推薦與訊息個人化。",
+  "features": [
+    "個人化推薦",
+    "客戶互動"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "AIQUA",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/products/aiqua",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.appier.com/zh-tw/products/aiqua",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

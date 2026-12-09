@@ -1,0 +1,32 @@
+{
+  "id": "appier-acquisition-adcreative-ai",
+  "source_company_id": "appier",
+  "target_company_id": "adcreative-ai",
+  "relationship_type": "acquisition",
+  "status": "deal_completed",
+  "event_ids": [
+    "20250212-appier-adcreative-agreement",
+    "20250506-appier-adcreative-integration"
+  ],
+  "description": "2025 年 2 月公告簽約，5 月產品公告確認已完成；確切交割日未核實。",
+  "sources": [
+    {
+      "title": "Appier 宣布收購 AdCreative.ai 協議",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/press-media/appier-acquires-adcreative.ai-in-strategic-move",
+      "published_date": "2025-02-12",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Appier 整合 AdCreative.ai",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/press-media/adcreative-ai-product-launch",
+      "published_date": "2025-05-07",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "amount": 38700000,
+  "currency": "USD"
+}

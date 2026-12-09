@@ -1,0 +1,31 @@
+{
+  "id": "20260903-nscale-figure-partnership",
+  "title": "Nscale 與 Figure 簽署多年策略合作",
+  "event_date": "2026-09-03",
+  "published_date": "2026-09-03",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "nscale",
+    "figure-ai"
+  ],
+  "product_ids": [
+    "nscale-cloud"
+  ],
+  "summary": "公布多年策略合作，以 AI 雲端基礎設施支援人型機器人研發。",
+  "status": "agreement_signed",
+  "sources": [
+    {
+      "title": "Nscale 與 Figure 策略合作",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/press-releases/nscale-and-figure",
+      "published_date": "2026-09-03",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "Physical AI 的模型研發與部署亦需要大規模算力。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "nscale-strategic-partnership-figure-ai"
+  ]
+}

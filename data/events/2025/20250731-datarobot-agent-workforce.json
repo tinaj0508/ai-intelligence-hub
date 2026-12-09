@@ -1,0 +1,28 @@
+{
+  "id": "20250731-datarobot-agent-workforce",
+  "title": "DataRobot 公布 Agent Workforce Platform",
+  "event_date": "2025-07-31",
+  "published_date": "2025-07-31",
+  "event_type": "product_launch",
+  "company_ids": [
+    "datarobot",
+    "nvidia"
+  ],
+  "product_ids": [
+    "datarobot-agent-workforce"
+  ],
+  "summary": "宣布以 NVIDIA AI Factory 為基礎的 Agent 開發、營運及治理平台。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Agent Workforce Platform",
+      "publisher": "DataRobot",
+      "url": "https://www.datarobot.com/newsroom/press/datarobot-announces-agent-workforce-platform-built-with-nvidia/",
+      "published_date": "2025-07-31",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "MLOps 平台的管理範圍逐步延伸至 Agent 生命週期。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

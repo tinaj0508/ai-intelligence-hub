@@ -1,0 +1,66 @@
+{
+  "id": "tpisoftware",
+  "name_zh": "昕力資訊",
+  "name_en": "TPIsoftware",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "內湖區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software",
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "knowledge-management",
+    "voice-ai",
+    "education-ai",
+    "system-integration"
+  ],
+  "description": "企業數位轉型軟體與資訊服務商，SysTalk 生態涵蓋客服、生成式 AI 應用、語音質檢及企業培訓。",
+  "website": "https://www.tpisoftware.com/",
+  "sources": [
+    {
+      "title": "昕力資訊公司介紹",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/about-us",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "總部地址",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/hr/resume",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "SysTalk.Chat",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/products/systalk-chat",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "SysTalk.VIKI 發表",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/media-center/514",
+      "published_date": "2025-03-05",
+      "source_type": "official"
+    },
+    {
+      "title": "SysTalk.Audit 與 Coach 發表",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/media-center/556",
+      "published_date": "2025-10-29",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "7781",
+  "exchange": "TPEx"
+}

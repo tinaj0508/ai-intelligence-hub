@@ -1,0 +1,32 @@
+{
+  "id": "20250506-appier-adcreative-integration",
+  "title": "Appier 公布 AdCreative.ai 產品整合",
+  "event_date": "2025-05-06",
+  "published_date": "2025-05-07",
+  "event_type": "product_update",
+  "company_ids": [
+    "appier",
+    "adcreative-ai"
+  ],
+  "product_ids": [
+    "adcreative-ad-creatives",
+    "appier-aiqua"
+  ],
+  "summary": "5 月 6 日活動公布 AdCreative.ai 加入三大 AI 產品陣容，5 月 7 日官網發布，並確認年初收購已完成。確切交割日期未載明。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Appier 整合 AdCreative.ai",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/press-media/adcreative-ai-product-launch",
+      "published_date": "2025-05-07",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "收購後整合將創意生成與個人化行銷能力連接。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "appier-acquisition-adcreative-ai"
+  ]
+}

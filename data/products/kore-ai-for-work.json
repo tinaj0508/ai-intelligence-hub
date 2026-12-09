@@ -1,0 +1,41 @@
+{
+  "id": "kore-ai-for-work",
+  "company_id": "kore-ai",
+  "name": "AI for Work",
+  "category_ids": [
+    "agentic_ai_platform",
+    "rag"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "knowledge-management"
+  ],
+  "description": "企業員工工作 AI 平台，支援低程式碼 Agent 與工作流程。",
+  "features": [
+    "企業搜尋",
+    "工作流程",
+    "Agent 建立"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "AI for Work 發表",
+      "publisher": "Kore.ai",
+      "url": "https://www.kore.ai/news/ai-for-work-by-kore-ai-accelerates-ai-adoption-and-business-outcomes-across-users-teams-and-the-enterprise",
+      "published_date": "2024-12-04",
+      "source_type": "press_release"
+    },
+    {
+      "title": "AI for Work",
+      "publisher": "Kore.ai",
+      "url": "https://www.kore.ai/ai-for-work",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.kore.ai/news/ai-for-work-by-kore-ai-accelerates-ai-adoption-and-business-outcomes-across-users-teams-and-the-enterprise",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

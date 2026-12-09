@@ -1,0 +1,27 @@
+{
+  "id": "20241001-anyscale-ray-summit",
+  "title": "Anyscale 在 Ray Summit 公布平台更新",
+  "event_date": "2024-10-01",
+  "published_date": "2024-10-01",
+  "event_type": "product_update",
+  "company_ids": [
+    "anyscale"
+  ],
+  "product_ids": [
+    "anyscale-ray-platform"
+  ],
+  "summary": "於年度開發者會議公布統一 AI 平台的新產品與功能。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Ray Summit 2024",
+      "publisher": "Anyscale",
+      "url": "https://www.anyscale.com/press/anyscale-unveils-new-products-and-enhances-its-leading-unified-ai-platform",
+      "published_date": "2024-10-01",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "分散式運算軟體將模型工程與底層資源調度串接。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

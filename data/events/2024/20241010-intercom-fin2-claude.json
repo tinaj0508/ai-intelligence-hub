@@ -1,0 +1,31 @@
+{
+  "id": "20241010-intercom-fin2-claude",
+  "title": "Intercom 公布 Fin 2 採用 Anthropic Claude",
+  "event_date": "2024-10-10",
+  "published_date": "2024-10-10",
+  "event_type": "product_update",
+  "company_ids": [
+    "intercom",
+    "anthropic"
+  ],
+  "product_ids": [
+    "intercom-fin"
+  ],
+  "summary": "Intercom 公布新一代 Fin AI Agent 採用 Anthropic Claude 模型。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Fin 2 採用 Claude",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/blog/fin-2-powered-by-anthropic-claude-llm/",
+      "published_date": "2024-10-10",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "應用層業者可使用第三方模型提供專門的企業客服流程。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "anthropic-model-provider-intercom"
+  ]
+}

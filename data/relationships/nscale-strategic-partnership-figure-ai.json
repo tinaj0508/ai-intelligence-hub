@@ -1,0 +1,22 @@
+{
+  "id": "nscale-strategic-partnership-figure-ai",
+  "source_company_id": "nscale",
+  "target_company_id": "figure-ai",
+  "relationship_type": "strategic_partnership",
+  "status": "agreement_signed",
+  "event_ids": [
+    "20260903-nscale-figure-partnership"
+  ],
+  "description": "多年 AI 算力策略合作。",
+  "sources": [
+    {
+      "title": "Nscale 與 Figure 策略合作",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/press-releases/nscale-and-figure",
+      "published_date": "2026-09-03",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

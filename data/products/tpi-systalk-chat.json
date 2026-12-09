@@ -1,0 +1,32 @@
+{
+  "id": "tpi-systalk-chat",
+  "company_id": "tpisoftware",
+  "name": "SysTalk.Chat",
+  "category_ids": [
+    "ai_agent"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "交談式 AI 智能客服系統，結合意圖辨識、生成式 AI 與人工客服。",
+  "features": [
+    "對話服務",
+    "流程操作",
+    "維運工具"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "SysTalk.Chat",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/products/systalk-chat",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.tpisoftware.com/products/systalk-chat",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

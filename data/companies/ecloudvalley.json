@@ -1,0 +1,59 @@
+{
+  "id": "ecloudvalley",
+  "name_zh": "伊雲谷數位科技",
+  "name_en": "eCloudvalley Digital Technology",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "三重區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services",
+    "telecom_cloud"
+  ],
+  "chain_category_ids": [
+    "distribution",
+    "system-integration",
+    "ai-consulting",
+    "technical-integration",
+    "managed-services"
+  ],
+  "description": "多雲服務與企業 AI 導入商，透過 AWS 等雲端原廠服務提供雲端架構、模型採用、PoC、部署及代管。",
+  "website": "https://www.ecloudvalley.com/tw/",
+  "sources": [
+    {
+      "title": "伊雲谷獲 Anthropic 授權經銷",
+      "publisher": "iThome 廠商新聞稿",
+      "url": "https://www.ithome.com.tw/pr/173818",
+      "published_date": "2026-02-09",
+      "source_type": "press_release"
+    },
+    {
+      "title": "伊雲谷獲 Anthropic 授權",
+      "publisher": "CIO Taiwan",
+      "url": "https://www.cio.com.tw/106825/",
+      "published_date": "2026-02-06",
+      "source_type": "news"
+    },
+    {
+      "title": "伊雲谷公司登記資料",
+      "publisher": "台灣認證黃頁",
+      "url": "https://www.cnca.com.tw/registration/54359763/",
+      "published_date": null,
+      "source_type": "other"
+    },
+    {
+      "title": "伊雲谷取得 Agentic AI 顧問認證",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/5640/9585324?from=edn_editorrelated_story",
+      "published_date": null,
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "6689",
+  "exchange": "TWSE"
+}

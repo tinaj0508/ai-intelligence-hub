@@ -1,0 +1,62 @@
+{
+  "id": "anyscale",
+  "name_zh": null,
+  "name_en": "Anyscale",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": "San Francisco",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "telecom_cloud"
+  ],
+  "chain_category_ids": [
+    "model-training",
+    "model-deployment",
+    "inference-engine"
+  ],
+  "description": "Ray 開源分散式運算生態的商業平台公司；2026 年 7 月公布被 Nscale 收購的正式協議，交割尚待確認。",
+  "website": "https://www.anyscale.com/",
+  "sources": [
+    {
+      "title": "Anyscale Platform",
+      "publisher": "Anyscale",
+      "url": "https://www.anyscale.com/platform",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Ray 與 Anyscale",
+      "publisher": "Anyscale",
+      "url": "https://docs.anyscale.com/get-started/what-is-ray",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Ray Summit 2024",
+      "publisher": "Anyscale",
+      "url": "https://www.anyscale.com/press/anyscale-unveils-new-products-and-enhances-its-leading-unified-ai-platform",
+      "published_date": "2024-10-01",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Nscale 收購 Anyscale 協議",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/press-releases/nscale-acquires-anyscale",
+      "published_date": "2026-07-30",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Anyscale 簽署正式協議",
+      "publisher": "Anyscale",
+      "url": "https://www.anyscale.com/blog/anyscale-signs-definitive-agreement-to-join-nscale",
+      "published_date": "2026-07-30",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

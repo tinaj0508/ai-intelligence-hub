@@ -1,0 +1,27 @@
+{
+  "id": "20251105-sierra-agent-os2",
+  "title": "Sierra 公布 Agent OS 2.0",
+  "event_date": "2025-11-05",
+  "published_date": "2025-11-05",
+  "event_type": "product_update",
+  "company_ids": [
+    "sierra"
+  ],
+  "product_ids": [
+    "sierra-agent-platform"
+  ],
+  "summary": "Sierra Summit 公布 Agent OS 2.0，強調跨通路互動、記憶與執行能力。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Sierra 產品發布紀錄",
+      "publisher": "Sierra",
+      "url": "https://sierra.ai/blog/product",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "客服 Agent 由回答問題走向具備上下文的任務執行。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

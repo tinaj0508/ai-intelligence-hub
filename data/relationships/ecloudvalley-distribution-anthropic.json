@@ -1,0 +1,29 @@
+{
+  "id": "ecloudvalley-distribution-anthropic",
+  "source_company_id": "ecloudvalley",
+  "target_company_id": "anthropic",
+  "relationship_type": "distribution",
+  "status": "announced",
+  "event_ids": [
+    "20260205-ecloudvalley-anthropic-distribution"
+  ],
+  "description": "獲授權透過 AWS Bedrock 通路經銷 Claude。",
+  "sources": [
+    {
+      "title": "伊雲谷授權經銷報導",
+      "publisher": "時報資訊",
+      "url": "https://www.nstock.tw/news/article_c?id=20260205-062006210000",
+      "published_date": "2026-02-05",
+      "source_type": "news"
+    },
+    {
+      "title": "伊雲谷獲 Anthropic 授權經銷",
+      "publisher": "iThome 廠商新聞稿",
+      "url": "https://www.ithome.com.tw/pr/173818",
+      "published_date": "2026-02-09",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

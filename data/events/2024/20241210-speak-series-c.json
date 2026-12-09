@@ -1,0 +1,30 @@
+{
+  "id": "20241210-speak-series-c",
+  "title": "Speak 宣布 7,800 萬美元 C 輪融資",
+  "event_date": "2024-12-10",
+  "published_date": "2024-12-10",
+  "event_type": "funding",
+  "company_ids": [
+    "speak"
+  ],
+  "product_ids": [
+    "speak-ai-tutor",
+    "speak-for-business"
+  ],
+  "summary": "宣布 C 輪募資由 Accel 領投，既有投資者包括 OpenAI Startup Fund 等；並介紹企業英語學習方案。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Speak Series C",
+      "publisher": "Speak",
+      "url": "https://www.speak.com/blog/series-c",
+      "published_date": "2024-12-10",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "語言學習 AI 同時發展消費與企業培訓市場。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "amount": 78000000,
+  "currency": "USD"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "nscale",
+  "name_zh": null,
+  "name_en": "Nscale",
+  "headquarters": {
+    "country_code": "GB",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "chain_category_ids": [
+    "gpu-cloud",
+    "idc"
+  ],
+  "description": "AI 雲端基礎設施供應商，提供 GPU 叢集、資料中心及整合運算服務；公布收購 Anyscale 的協議。",
+  "website": "https://www.nscale.com/",
+  "sources": [
+    {
+      "title": "Nscale AI Cloud",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/service-overview",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Nscale 收購 Anyscale 協議",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/press-releases/nscale-acquires-anyscale",
+      "published_date": "2026-07-30",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Nscale 與 Figure 策略合作",
+      "publisher": "Nscale",
+      "url": "https://www.nscale.com/press-releases/nscale-and-figure",
+      "published_date": "2026-09-03",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

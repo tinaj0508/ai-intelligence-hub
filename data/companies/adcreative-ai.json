@@ -1,0 +1,52 @@
+{
+  "id": "adcreative-ai",
+  "name_zh": null,
+  "name_en": "AdCreative.ai",
+  "headquarters": {
+    "country_code": "FR",
+    "admin_area": "Île-de-France",
+    "city": "Paris",
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "vision-ai"
+  ],
+  "description": "生成式廣告創意及成效分析平台公司，2025 年被 Appier 收購。",
+  "website": "https://www.adcreative.ai/",
+  "sources": [
+    {
+      "title": "AI Ad Creatives",
+      "publisher": "AdCreative.ai",
+      "url": "https://www.adcreative.ai/ad-creatives",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Ad Maker",
+      "publisher": "AdCreative.ai",
+      "url": "https://www.adcreative.ai/ad-maker",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Appier 宣布收購 AdCreative.ai 協議",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/press-media/appier-acquires-adcreative.ai-in-strategic-move",
+      "published_date": "2025-02-12",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Appier 整合 AdCreative.ai",
+      "publisher": "Appier",
+      "url": "https://www.appier.com/zh-tw/press-media/adcreative-ai-product-launch",
+      "published_date": "2025-05-07",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

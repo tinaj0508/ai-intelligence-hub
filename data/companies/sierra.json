@@ -1,0 +1,38 @@
+{
+  "id": "sierra",
+  "name_zh": null,
+  "name_en": "Sierra",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "企業對話式 AI 平台供應商，提供面向客戶服務的 Agent 開發與營運。",
+  "website": "https://sierra.ai/",
+  "sources": [
+    {
+      "title": "Introducing Sierra",
+      "publisher": "Sierra",
+      "url": "https://sierra.ai/blog/introducing-sierra",
+      "published_date": "2024-02-13",
+      "source_type": "official"
+    },
+    {
+      "title": "Sierra 產品發布紀錄",
+      "publisher": "Sierra",
+      "url": "https://sierra.ai/blog/product",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

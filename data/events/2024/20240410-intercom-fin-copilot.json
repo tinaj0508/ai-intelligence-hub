@@ -1,0 +1,27 @@
+{
+  "id": "20240410-intercom-fin-copilot",
+  "title": "Intercom 發表 Fin AI Copilot",
+  "event_date": "2024-04-10",
+  "published_date": "2024-04-10",
+  "event_type": "product_launch",
+  "company_ids": [
+    "intercom"
+  ],
+  "product_ids": [
+    "intercom-fin-copilot"
+  ],
+  "summary": "推出面向真人客服人員的 AI 助理。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Fin AI Copilot",
+      "publisher": "Intercom",
+      "url": "https://www.intercom.com/blog/announcing-fin-ai-copilot/",
+      "published_date": "2024-04-10",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "客服自動化與真人輔助可形成互補產品。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

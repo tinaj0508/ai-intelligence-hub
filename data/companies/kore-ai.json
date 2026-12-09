@@ -1,0 +1,39 @@
+{
+  "id": "kore-ai",
+  "name_zh": null,
+  "name_en": "Kore.ai",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "knowledge-management"
+  ],
+  "description": "企業 AI Agent 平台供應商，提供工作流程編排、企業搜尋與員工助理。",
+  "website": "https://www.kore.ai/",
+  "sources": [
+    {
+      "title": "AI for Work 發表",
+      "publisher": "Kore.ai",
+      "url": "https://www.kore.ai/news/ai-for-work-by-kore-ai-accelerates-ai-adoption-and-business-outcomes-across-users-teams-and-the-enterprise",
+      "published_date": "2024-12-04",
+      "source_type": "press_release"
+    },
+    {
+      "title": "AI for Work",
+      "publisher": "Kore.ai",
+      "url": "https://www.kore.ai/ai-for-work",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

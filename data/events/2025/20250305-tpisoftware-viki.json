@@ -1,0 +1,27 @@
+{
+  "id": "20250305-tpisoftware-viki",
+  "title": "昕力資訊推出 SysTalk.VIKI",
+  "event_date": "2025-03-05",
+  "published_date": "2025-03-05",
+  "event_type": "product_launch",
+  "company_ids": [
+    "tpisoftware"
+  ],
+  "product_ids": [
+    "tpi-systalk-viki"
+  ],
+  "summary": "宣布企業生成式 AI 應用平台，面向跨部門資訊與知識應用。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "SysTalk.VIKI 發表",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/media-center/514",
+      "published_date": "2025-03-05",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "本土軟體商由對話客服延伸至企業生成式 AI 應用。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

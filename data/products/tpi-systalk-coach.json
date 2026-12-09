@@ -1,0 +1,31 @@
+{
+  "id": "tpi-systalk-coach",
+  "company_id": "tpisoftware",
+  "name": "SysTalk.Coach",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "education-ai"
+  ],
+  "description": "企業 AI 培訓教練產品，面向人才訓練與服務能力改善。",
+  "features": [
+    "培訓",
+    "情境練習"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "SysTalk.Audit 與 Coach 發表",
+      "publisher": "昕力資訊",
+      "url": "https://www.tpisoftware.com/media-center/556",
+      "published_date": "2025-10-29",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.tpisoftware.com/media-center/556",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

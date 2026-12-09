@@ -1,0 +1,27 @@
+{
+  "id": "20241204-kore-ai-for-work",
+  "title": "Kore.ai 公布 AI for Work",
+  "event_date": "2024-12-04",
+  "published_date": "2024-12-04",
+  "event_type": "product_launch",
+  "company_ids": [
+    "kore-ai"
+  ],
+  "product_ids": [
+    "kore-ai-for-work"
+  ],
+  "summary": "宣布企業工作 AI 平台，以資訊整合與工作流程提升員工體驗。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "AI for Work 發表",
+      "publisher": "Kore.ai",
+      "url": "https://www.kore.ai/news/ai-for-work-by-kore-ai-accelerates-ai-adoption-and-business-outcomes-across-users-teams-and-the-enterprise",
+      "published_date": "2024-12-04",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "Agent 平台的應用從客服延伸至內部員工流程。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "domino-enterprise-ai",
+  "company_id": "domino-data-lab",
+  "name": "Domino Enterprise AI Platform",
+  "category_ids": [
+    "ai_developer_tools",
+    "ai_governance",
+    "agentic_ai_platform"
+  ],
+  "chain_category_ids": [
+    "mlops",
+    "model-deployment",
+    "ai-governance",
+    "ai-agent"
+  ],
+  "description": "整合模型研發、協作、部署與治理的企業 AI 平台。",
+  "features": [
+    "MLOps",
+    "協作",
+    "Agent 營運"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "Domino Enterprise AI Platform",
+      "publisher": "Domino Data Lab",
+      "url": "https://domino.ai/platform",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Domino 2026 Winter Release",
+      "publisher": "Domino Data Lab",
+      "url": "https://explore.domino.ai/press-releases/winter-release-2026",
+      "published_date": "2026-02-26",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://domino.ai/platform",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "speak-for-business",
+  "company_id": "speak",
+  "name": "Speak for Business",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "education-ai"
+  ],
+  "description": "面向企業員工的 AI 英語學習方案。",
+  "features": [
+    "企業英語培訓",
+    "AI 教學"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Speak Series C",
+      "publisher": "Speak",
+      "url": "https://www.speak.com/blog/series-c",
+      "published_date": "2024-12-10",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.speak.com/blog/series-c",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

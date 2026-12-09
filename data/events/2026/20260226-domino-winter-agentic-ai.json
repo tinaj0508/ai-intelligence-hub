@@ -1,0 +1,27 @@
+{
+  "id": "20260226-domino-winter-agentic-ai",
+  "title": "Domino 發布企業 Agentic AI 平台更新",
+  "event_date": "2026-02-26",
+  "published_date": "2026-02-26",
+  "event_type": "product_update",
+  "company_ids": [
+    "domino-data-lab"
+  ],
+  "product_ids": [
+    "domino-enterprise-ai"
+  ],
+  "summary": "公布整合企業 Agentic AI 營運及治理能力的重大平台更新。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Domino 2026 Winter Release",
+      "publisher": "Domino Data Lab",
+      "url": "https://explore.domino.ai/press-releases/winter-release-2026",
+      "published_date": "2026-02-26",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "企業模型平台可將既有治理流程延伸至 Agent。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

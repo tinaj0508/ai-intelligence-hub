@@ -1,0 +1,27 @@
+{
+  "id": "20240924-duolingo-video-call",
+  "title": "Duolingo 在 Duocon 2024 公布 Video Call with Lily",
+  "event_date": "2024-09-24",
+  "published_date": "2024-09-24",
+  "event_type": "product_launch",
+  "company_ids": [
+    "duolingo"
+  ],
+  "product_ids": [
+    "duolingo-video-call"
+  ],
+  "summary": "公布以 AI 角色提供口說對話練習的產品功能。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Duocon 2024 AI 產品公告",
+      "publisher": "Duolingo",
+      "url": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-introduces-ai-powered-innovations-duocon-2024",
+      "published_date": "2024-09-24",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "語言學習平台以即時互動補足傳統課程的口說練習。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}
