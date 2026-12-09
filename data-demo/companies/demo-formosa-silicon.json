@@ -17,6 +17,10 @@
   "industry_ids": [
     "semiconductor"
   ],
+  "chain_category_ids": [
+    "ic-design",
+    "edge-ai"
+  ],
   "description": "【示範資料】福爾摩沙矽晶（示範） 為虛構的展示用企業，主要業務為AI 推論晶片與 NPU IP 設計。此內容僅用於開發測試，不代表任何真實公司。",
   "core_business": [
     "AI 推論晶片與 NPU IP 設計"

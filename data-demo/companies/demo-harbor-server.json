@@ -18,6 +18,11 @@
     "ai_server",
     "ai_cooling_infra"
   ],
+  "chain_category_ids": [
+    "ai-server",
+    "data-center-cooling",
+    "server-rack"
+  ],
   "description": "【示範資料】港灣伺服器（示範） 為虛構的展示用企業，主要業務為GPU 伺服器與液冷機櫃整合。此內容僅用於開發測試，不代表任何真實公司。",
   "core_business": [
     "GPU 伺服器與液冷機櫃整合"

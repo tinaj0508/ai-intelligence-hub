@@ -11,6 +11,7 @@
     "name": { "$ref": "common.schema.json#/$defs/shortText" },
     "aliases": { "$ref": "common.schema.json#/$defs/stringList" },
     "category_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "minItems": 1, "uniqueItems": true },
+    "chain_category_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "uniqueItems": true, "description": "此產品在產業鏈中的實際功能與定位（industry_chain_categories 的 ID）。選填；不得直接套用母公司的全部分類。可多選。" },
     "description": { "$ref": "common.schema.json#/$defs/nullableText" },
     "problems_solved": { "$ref": "common.schema.json#/$defs/stringList" },
     "features": { "$ref": "common.schema.json#/$defs/stringList" },

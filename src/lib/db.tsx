@@ -11,6 +11,7 @@ import type {
   Relationship,
 } from '../types/data'
 import { mutedColor } from '../utils/color'
+import { buildChainIndex, type ChainIndex } from './chain'
 
 export interface DataIndex {
   db: Database
@@ -33,6 +34,8 @@ export interface DataIndex {
   companyColor: (c: Company) => string
   /** muted display colour of an industry group */
   groupColor: (groupId: string) => string
+  /** industry-chain dimension (see lib/chain.ts) */
+  chain: ChainIndex
 }
 
 type State = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; data: DataIndex }
@@ -104,6 +107,7 @@ export function buildIndex(db: Database): DataIndex {
     techByCompany,
     companyColor,
     groupColor,
+    chain: buildChainIndex(db),
   }
 }
 

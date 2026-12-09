@@ -176,6 +176,7 @@ export interface ValidateOptions {
 export function validateRepo(repo: Repo, opts: ValidateOptions): Issue[] {
   const issues: Issue[] = [...repo.parseErrors]
   const err = (file: string, message: string) => issues.push({ level: 'error', file, message })
+  const missing = (file: string, what: string, id: string) => err(file, `參照不存在的${what}：${id}`)
   const warn = (file: string, message: string) => issues.push({ level: 'warning', file, message })
   const today = opts.today ?? new Date().toISOString().slice(0, 10)
 
@@ -187,6 +188,28 @@ export function validateRepo(repo: Repo, opts: ValidateOptions): Issue[] {
   const productCatIds = new Set(repo.categories.product_categories.map((c) => c.id))
   for (const i of repo.categories.industries)
     if (!groupIds.has(i.group_id)) err('data/categories.json', `industry ${i.id} 的 group_id ${i.group_id} 不存在`)
+
+  // industry chain taxonomy: unique ids across groups + sub-categories, valid parent links
+  const chainGroups = repo.categories.industry_chain_groups ?? []
+  const chainCats = repo.categories.industry_chain_categories ?? []
+  const chainGroupIds = new Set<string>()
+  const chainCatIds = new Set<string>()
+  for (const g of chainGroups) {
+    if (chainGroupIds.has(g.id)) err('data/categories.json', `產業鏈大分類 id「${g.id}」重複`)
+    chainGroupIds.add(g.id)
+  }
+  for (const c of chainCats) {
+    if (chainCatIds.has(c.id)) err('data/categories.json', `產業鏈細分類 id「${c.id}」重複`)
+    if (chainGroupIds.has(c.id)) err('data/categories.json', `產業鏈細分類 id「${c.id}」與大分類 id 相同，請使用不同 id`)
+    if (!chainGroupIds.has(c.group_id)) err('data/categories.json', `產業鏈細分類 ${c.id} 的 group_id ${c.group_id} 不存在`)
+    chainCatIds.add(c.id)
+  }
+  const checkChain = (file: string, ids: string[] | undefined) =>
+    ids?.forEach((id) => {
+      if (chainCatIds.has(id)) return
+      if (chainGroupIds.has(id)) err(file, `chain_category_ids 只能填細分類 ID，「${id}」是大分類，請改填其下的細分類`)
+      else missing(file, '產業鏈細分類', id)
+    })
 
   const all: [EntityKind, Loaded<Record<string, unknown>>[]][] = [
     ['company', repo.companies as never],
@@ -220,10 +243,10 @@ export function validateRepo(repo: Repo, opts: ValidateOptions): Issue[] {
   const products = new Map(repo.products.map((p) => [p.record.id, p.record]))
   const events = new Map(repo.events.map((e) => [e.record.id, e.record]))
   const relationships = new Map(repo.relationships.map((r) => [r.record.id, r.record]))
-  const missing = (file: string, what: string, id: string) => err(file, `參照不存在的${what}：${id}`)
 
   for (const { record: c, file } of repo.companies) {
     c.industry_ids?.forEach((i) => industryIds.has(i) || missing(file, '產業分類', i))
+    checkChain(file, c.chain_category_ids)
     const coll = findCompanyNameCollisions(c, repo.companies.map((x) => x.record))
     for (const hit of coll) err(file, `公司名稱／別名／股票代號與 ${hit.id} 重複（${hit.key}），可能是同一家公司`)
     if (c.headquarters?.country_code === 'TW' && !c.headquarters.admin_area)
@@ -236,6 +259,7 @@ export function validateRepo(repo: Repo, opts: ValidateOptions): Issue[] {
   for (const { record: p, file } of repo.products) {
     if (!companies.has(p.company_id)) missing(file, '公司', p.company_id)
     p.category_ids?.forEach((c) => productCatIds.has(c) || missing(file, '產品分類', c))
+    checkChain(file, p.chain_category_ids)
     p.competitor_product_ids?.forEach((id) => products.has(id) || missing(file, '競品', id))
     p.models?.forEach((m) => m.provider_company_id && !companies.has(m.provider_company_id) && missing(file, '模型供應商公司', m.provider_company_id))
   }

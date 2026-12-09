@@ -7,7 +7,7 @@ import { companyDisplayName, countryName } from '../../lib/format'
 import { FilterBar } from '../../components/FilterBar'
 import { TaiwanMap, WorldMap } from './Maps'
 import { PRECISION_LABEL, placeCompany, twCounty } from './geo'
-import { CompanyPreview } from './CompanyPreview'
+import { CompanyPreview } from '../../components/CompanyPreview'
 
 type Selection = { kind: 'country'; key: string } | { kind: 'county'; key: string } | null
 
@@ -20,6 +20,7 @@ export function MapExplorer() {
 
   const companies = useMemo(() => filterCompanies(idx.db.companies, filters, idx), [idx, filters])
   const previewCompany = preview ? idx.company.get(preview.id) : undefined
+  const previewPlace = previewCompany ? placeCompany(previewCompany, previewCompany.headquarters.country_code === 'TW' ? 'taiwan' : 'world') : null
   const closePreview = useCallback(() => setPreview(null), [])
 
   const tw = useMemo(() => companies.filter((c) => c.headquarters.country_code === 'TW'), [companies])
@@ -161,7 +162,14 @@ export function MapExplorer() {
           </div>
         </div>
 
-        {previewCompany && <CompanyPreview company={previewCompany} onClose={closePreview} align={preview?.from === 'taiwan' ? 'right' : 'left'} />}
+        {previewCompany && (
+          <CompanyPreview
+            company={previewCompany}
+            onClose={closePreview}
+            placement={preview?.from === 'taiwan' ? 'map-right' : 'map-left'}
+            locationNote={previewPlace ? PRECISION_LABEL[previewPlace.precision] : '所在地尚未確認'}
+          />
+        )}
       </div>
 
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs text-muted">

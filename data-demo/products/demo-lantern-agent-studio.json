@@ -7,6 +7,9 @@
     "agentic_ai_platform",
     "ai_agent"
   ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
   "description": "【示範資料】Lantern Agent Studio（示範） 為虛構的展示用產品，用於呈現產品頁版面與資料關聯。",
   "problems_solved": [
     "示範：降低企業導入 AI 的門檻"

@@ -75,6 +75,7 @@ data/
 | `founded_year` | int \| null | |
 | `company_type` | enum | `public_company`、`private_company`、`startup`、`subsidiary`、`government`、`research_institute`、`nonprofit`、`other` |
 | `industry_ids` | id[] | 來自 `categories.json` 的 `industries`。第一個決定地圖標記顏色。 |
+| `chain_category_ids` | id[]（選填） | 企業**實際參與**的產業鏈細分類，可多選。規則見 §12。未填＝「待分類」。 |
 | `description` | text \| null | 公司簡介（事實） |
 | `core_business`、`representative_products`、`target_customers` | string[] | |
 | `website` | url \| null | |
@@ -90,6 +91,7 @@ data/
 |---|---|
 | `id` | 建議 `<company-id>-<產品名>`，例如 `phison-aidaptiv` |
 | `category_ids` | 來自 `categories.json` 的 `product_categories`，可多選 |
+| `chain_category_ids` | 選填。**此產品本身**在產業鏈中的功能與定位（§12），可多選；不可直接複製母公司的分類。 |
 | `problems_solved`、`features`、`target_customers`、`use_cases` | string[] |
 | `models[]` | `{ name, provider_company_id, provider_name, origin }`；`origin`：`in_house`、`third_party`、`open_source`、`undisclosed`。供應商若已收錄，填 `provider_company_id` 會自動連結。 |
 | `model_origin` | `in_house`、`third_party`、`hybrid`、`undisclosed`、`null` |
@@ -290,7 +292,8 @@ git push -u origin data/2026-12-09
 
 - 每個檔案符合 JSON Schema（型別、必填、列舉、日期與 URL 格式、不允許多餘欄位）。
 - 檔名＝id、事件放在正確年份資料夾。
-- 所有引用存在：公司、產品、事件、關係、產業分類、產品分類、模型供應商、競品。
+- 所有引用存在：公司、產品、事件、關係、產業分類、產品分類、產業鏈細分類、模型供應商、競品。
+- 產業鏈分類：大分類與細分類 id 不可重複、細分類的 `group_id` 必須存在；`chain_category_ids` 只能填細分類 id（填大分類 id 會報錯）。
 - 台灣縣市名稱存在於地圖資料。
 - `company_roles` 的公司必須在 `company_ids`；投資關係必填 `investor_kind`；個人投資必填 `individual_name`；金額與幣別成對。
 - 文字欄位不得含 HTML 標籤、事件屬性、`javascript:`、`data:text/html`。
@@ -305,4 +308,128 @@ git push -u origin data/2026-12-09
 - [ ] ID 符合命名規則，且沒有更改既有 ID
 - [ ] 日期為 `YYYY-MM-DD`，區分 `event_date` 與 `published_date`
 - [ ] 沒有 HTML／Markdown／腳本，沒有私人或內部資訊，沒有憑證
+- [ ] 產業鏈分類（`chain_category_ids`）有公開來源支持；產品沒有直接複製母公司的分類；不確定就不填
 - [ ] `npm run ingest -- batch.json --dry-run` 顯示 0 個錯誤
+
+## 12. 產業鏈分類（Industry Chain）
+
+「產業鏈地圖」（網站 `/#/industry-chain`）以**產業角色與技術領域**瀏覽企業與產品。它是與 `industry_ids`／`category_ids` **並行的獨立維度**，不取代既有分類。分類是產業知識架構，不代表 AI 系統必須依序經過八個階段。
+
+### 12.1 ID 對照表
+
+分類定義在 `data/categories.json` 的 `industry_chain_groups`（大分類）與 `industry_chain_categories`（細分類）。**記錄只引用細分類 ID**；大分類由細分類的 `group_id` 推得。
+
+| 大分類 | 大分類 ID | 細分類 | 細分類 ID |
+|---|---|---|---|
+| **01 半導體與晶片** | `semiconductor` | | |
+| | | 晶圓代工（Foundry） | `foundry` |
+| | | IC 設計（IC Design） | `ic-design` |
+| | | EDA（EDA） | `eda` |
+| | | IP（Semiconductor IP） | `semiconductor-ip` |
+| | | 先進封裝（Advanced Packaging） | `advanced-packaging` |
+| | | HBM（High Bandwidth Memory） | `hbm` |
+| **02 AI 基礎設施** | `ai-infrastructure` | | |
+| | | 伺服器（AI Servers） | `ai-server` |
+| | | 儲存（AI Storage） | `ai-storage` |
+| | | 網通（AI Networking） | `ai-networking` |
+| | | 散熱（Thermal & Cooling） | `data-center-cooling` |
+| | | 電源（Power） | `data-center-power` |
+| | | 機櫃（Racks & Enclosures） | `server-rack` |
+| **03 算力與雲端** | `compute-cloud` | | |
+| | | GPU Cloud（GPU Cloud） | `gpu-cloud` |
+| | | IDC（Data Center Colocation） | `idc` |
+| | | 電信（Telecom） | `telecom` |
+| | | 主權 AI（Sovereign AI） | `sovereign-ai` |
+| **04 模型與 AI 工程** | `models-engineering` | | |
+| | | LLM（Large Language Models） | `llm` |
+| | | 推論引擎（Inference Engines） | `inference-engine` |
+| | | 模型訓練（Model Training） | `model-training` |
+| | | 模型部署（Model Deployment） | `model-deployment` |
+| | | AI Gateway（AI Gateway） | `ai-gateway` |
+| | | MLOps（MLOps） | `mlops` |
+| | | 模型評估與可觀測性（Evaluation & Observability） | `model-evaluation-observability` |
+| **05 企業 AI 平台** | `enterprise-ai-platform` | | |
+| | | Agent（AI Agents） | `ai-agent` |
+| | | RAG（Retrieval-Augmented Generation） | `rag` |
+| | | GenBI（Generative BI） | `genbi` |
+| | | 知識管理（Knowledge Management） | `knowledge-management` |
+| | | AI 治理（AI Governance） | `ai-governance` |
+| **06 垂直產業應用** | `vertical-ai` | | |
+| | | 語音（Voice AI） | `voice-ai` |
+| | | 影像（Vision AI） | `vision-ai` |
+| | | 金融（Finance AI） | `finance-ai` |
+| | | 醫療（Healthcare AI） | `healthcare-ai` |
+| | | 教育（Education AI） | `education-ai` |
+| | | 零售（Retail AI） | `retail-ai` |
+| **07 Physical AI** | `physical-ai` | | |
+| | | 機器人（Robotics） | `robotics` |
+| | | 自駕車（Autonomous Vehicles） | `autonomous-vehicles` |
+| | | Edge AI（Edge AI） | `edge-ai` |
+| | | 智慧製造（Smart Manufacturing） | `smart-manufacturing` |
+| **08 AI 導入與服務** | `ai-services` | | |
+| | | SI（System Integration） | `system-integration` |
+| | | 顧問（AI Consulting） | `ai-consulting` |
+| | | 代理商（Distribution & Resale） | `distribution` |
+| | | 技術整合（Technical Integration） | `technical-integration` |
+| | | 維運（Managed Services & Operations） | `managed-services` |
+
+新增分類：在 `categories.json` 加一列（`id`、`group_id`、`name_zh`、`name_en`、`description`、`sort_order`），網站會自動顯示，不需改程式。**已被引用的 ID 不得刪除或改名**；要改顯示名稱只改 `name_zh`／`name_en`。
+
+### 12.2 標記規則
+
+1. **企業** `chain_category_ids`：企業**實際有營運、產品或營收**的環節。可多選，例如群聯 → `ai-storage`、`model-deployment`；台達電 → `data-center-power`、`data-center-cooling`。
+2. **產品** `chain_category_ids`：**這個產品本身**的功能與定位，例如 Wren AI → `genbi`。**不得**把母公司的全部分類套到旗下每個產品。
+3. **依據**：需有公開來源（官網產品頁、年報、新聞稿等）支持，來源放在該筆記錄的 `sources`。不確定就不填，讓它維持「待分類」。
+4. 既有的 `industry_ids`／`category_ids` 只能當作**候選線索**（見 12.4），不可直接轉換成正式分類。
+5. 只寫細分類 ID；不要寫大分類 ID（例如寫 `ai-storage`，不要寫 `ai-infrastructure`）。
+
+### 12.3 網站如何使用（統計規則）
+
+- **產品**出現在某細分類 ⇔ 產品本身標記該細分類。
+- **企業**出現在某細分類 ⇔ 企業本身標記，**或**旗下任一產品標記該細分類（頁面會註明「依旗下產品歸類」）。
+- 同一企業在同一大分類只計一次；可同時出現在不同大分類。全站企業總數依不重複 ID 計算，**不可把各分類數字相加**。
+- **產業動態**：事件若連結了已分類的產品（`product_ids`），只依那些產品判斷是否屬於該分類；事件未連結已分類產品時，才依參與企業歸入，並標示為「企業動態」。
+- 沒有任何分類的企業與產品列為「待分類」，仍可在企業知識庫與 AI 產品頁正常瀏覽。
+
+### 12.4 候選線索（僅供研究參考，不是自動對應）
+
+| 既有分類 | 可能相關的產業鏈細分類 |
+|---|---|
+| `semiconductor` | `foundry`、`ic-design`、`eda`、`semiconductor-ip`、`advanced-packaging`、`hbm` |
+| `electronics_components` | `data-center-power`、`data-center-cooling`、`ai-networking`、`server-rack` |
+| `ai_server` | `ai-server`、`server-rack` |
+| `ai_storage` | `ai-storage` |
+| `ai_networking` | `ai-networking` |
+| `ai_cooling_infra` | `data-center-cooling`、`data-center-power`、`server-rack`、`idc` |
+| `ai_model` | `llm`、`inference-engine`、`model-training`、`model-deployment` |
+| `enterprise_software` | `ai-agent`、`rag`、`genbi`、`knowledge-management`、`ai-governance` |
+| `it_services` | `system-integration`、`ai-consulting`、`distribution`、`technical-integration`、`managed-services` |
+| `telecom_cloud` | `telecom`、`gpu-cloud`、`idc`、`sovereign-ai` |
+| `fintech`／`healthcare_ai`／`vertical_ai` | `finance-ai`／`healthcare-ai`／`voice-ai`、`vision-ai`、`education-ai`、`retail-ai` |
+| `smart_manufacturing`／`robotics` | `smart-manufacturing`／`robotics`、`autonomous-vehicles`、`edge-ai` |
+| 產品 `llm_foundation_model`、`ai_gateway`、`rag`、`genbi_text_to_sql` | `llm`、`ai-gateway`、`rag`、`genbi` |
+| 產品 `ai_agent`、`agentic_ai_platform` | `ai-agent` |
+| 產品 `ai_developer_tools`、`ai_infrastructure` | `mlops`、`model-evaluation-observability`、`inference-engine`、`model-deployment`、`gpu-cloud`（視產品而定） |
+| 產品 `asr_tts`、`computer_vision`、`video_generation` | `voice-ai`、`vision-ai` |
+| 產品 `edge_ai`、`ai_pc`、`physical_ai` | `edge-ai`、`robotics`、`autonomous-vehicles` |
+
+### 12.5 範例
+
+```json
+{
+  "id": "phison",
+  "industry_ids": ["ai_storage"],
+  "chain_category_ids": ["ai-storage", "model-deployment"]
+}
+```
+
+```json
+{
+  "id": "canner-wren-ai",
+  "company_id": "canner",
+  "category_ids": ["genbi_text_to_sql"],
+  "chain_category_ids": ["genbi"]
+}
+```
+
+（以上只示範欄位位置；實際標記仍需依公開來源確認。）

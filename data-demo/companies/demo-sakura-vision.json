@@ -21,6 +21,10 @@
     "vertical_ai",
     "smart_manufacturing"
   ],
+  "chain_category_ids": [
+    "vision-ai",
+    "smart-manufacturing"
+  ],
   "description": "【示範資料】Sakura Vision (Demo) 為虛構的展示用企業，主要業務為工業視覺與邊緣 AI。此內容僅用於開發測試，不代表任何真實公司。",
   "core_business": [
     "工業視覺與邊緣 AI"

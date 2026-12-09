@@ -6,6 +6,7 @@ import { COMPANY_TYPE_LABEL, RELATIONSHIP_LABEL, STATUS_LABEL } from '../lib/lab
 import { companyDisplayName, countryName, fmtAmount, fmtDate, hostOf, hqLabel } from '../lib/format'
 import { AnalysisBlock, EmptyState, Field, SafeLink, SectionTitle, SourceList } from '../components/ui'
 import { Timeline } from '../features/timeline/Timeline'
+import { ChainTags } from '../components/ChainTags'
 import { NotFound } from './NotFound'
 
 // Reading order: identity → timeline (core) → products → relationships → background → analysis → sources
@@ -29,6 +30,8 @@ export function CompanyPage() {
   const rels = idx.relationshipsByCompany.get(c.id) ?? []
   const hq = c.headquarters
   const place = hqLabel(c, countryName)
+  const directChain = idx.chain.directCatsByCompany.get(c.id) ?? new Set<string>()
+  const viaProducts = [...(idx.chain.catsByCompany.get(c.id) ?? [])].filter((cid) => !directChain.has(cid))
   const counts: Record<string, number> = { timeline: events.length, products: products.length, relationships: rels.length }
 
   return (
@@ -79,6 +82,16 @@ export function CompanyPage() {
                 </Meta>
               )}
             </dl>
+            <div className="mt-3 flex flex-wrap items-baseline gap-x-3 gap-y-1 border-t border-line-soft pt-2.5 text-sm" role="group" aria-label="產業鏈定位">
+              <span className="kicker">產業鏈定位</span>
+              {(directChain.size > 0 || viaProducts.length === 0) && <ChainTags ids={directChain} />}
+              {viaProducts.length > 0 && (
+                <span className="inline-flex flex-wrap items-baseline gap-x-1.5 text-xs">
+                  <span className="text-faint">依旗下產品：</span>
+                  <ChainTags ids={viaProducts} />
+                </span>
+              )}
+            </div>
           </div>
         </div>
       </header>

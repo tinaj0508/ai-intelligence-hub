@@ -20,6 +20,9 @@
   "industry_ids": [
     "ai_model"
   ],
+  "chain_category_ids": [
+    "llm"
+  ],
   "description": "【示範資料】Redwood Models (Demo) 為虛構的展示用企業，主要業務為基礎模型與 API 平台。此內容僅用於開發測試，不代表任何真實公司。",
   "core_business": [
     "基礎模型與 API 平台"

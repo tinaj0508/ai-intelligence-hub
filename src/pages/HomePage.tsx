@@ -6,6 +6,7 @@ import { useData } from '../lib/db'
 import { site } from '../lib/site'
 import { EmptyState, SectionTitle } from '../components/ui'
 import { fmtDate } from '../lib/format'
+import { companiesInScope, groupNo, scopeCats } from '../lib/chain'
 
 // Map geometry (~250 KB) is split into its own chunk.
 const MapExplorer = lazy(() => import('../features/map/MapExplorer').then((m) => ({ default: m.MapExplorer })))
@@ -35,8 +36,43 @@ export function HomePage() {
           <DailyRail />
         </aside>
       </div>
+      <ChainEntry />
       <RecentEvents />
     </div>
+  )
+}
+
+/** Entry to the industry-chain map: the 8 groups with unique company counts. */
+function ChainEntry() {
+  const { chain } = useData()
+  if (!chain.groups.length) return null
+  return (
+    <section aria-labelledby="chain-entry-title">
+      <SectionTitle
+        id="chain-entry-title"
+        aside={
+          <Link to="/industry-chain" className="link text-sm">
+            產業鏈地圖 →
+          </Link>
+        }
+      >
+        依產業鏈瀏覽
+      </SectionTitle>
+      <ol className="grid grid-cols-1 border-t border-line-soft sm:grid-cols-2 lg:grid-cols-4">
+        {chain.groups.map((g) => {
+          const n = companiesInScope(chain, scopeCats(chain, g.id)).size
+          return (
+            <li key={g.id} className="border-b border-line-soft">
+              <Link to={`/industry-chain/${g.id}`} className="group flex items-baseline gap-3 py-2.5 pr-4 text-sm">
+                <span className="num text-xs text-accent">{groupNo(g)}</span>
+                <span className="min-w-0 flex-1 truncate group-hover:text-accent">{g.name_zh}</span>
+                <span className="num text-xs text-faint">{n} 家</span>
+              </Link>
+            </li>
+          )
+        })}
+      </ol>
+    </section>
   )
 }
 

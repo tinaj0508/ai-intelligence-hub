@@ -5,7 +5,7 @@ import { KIND_LABEL, useSearchIndex, type SearchKind } from '../features/search/
 import { fmtDate } from '../lib/format'
 import { EmptyState } from '../components/ui'
 
-const KINDS: SearchKind[] = ['company', 'product', 'event']
+const KINDS: SearchKind[] = ['chain', 'company', 'product', 'event']
 
 export function SearchPage() {
   const [params, setParams] = useSearchParams()
@@ -33,7 +33,7 @@ export function SearchPage() {
           autoFocus
           value={q}
           onChange={(e) => update({ q: e.target.value })}
-          placeholder="公司名稱、股票代號、產品、技術、新聞關鍵字"
+          placeholder="公司名稱、股票代號、產品、產業鏈分類、新聞關鍵字"
           className="h-11 w-full rounded-md border border-line bg-surface pr-4 pl-11 text-base focus:border-accent focus:outline-none"
         />
       </form>

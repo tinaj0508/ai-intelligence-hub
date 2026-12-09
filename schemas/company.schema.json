@@ -44,6 +44,7 @@
       "enum": ["public_company", "private_company", "startup", "subsidiary", "government", "research_institute", "nonprofit", "other"]
     },
     "industry_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "minItems": 1, "uniqueItems": true },
+    "chain_category_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "uniqueItems": true, "description": "此企業實際參與的產業鏈細分類 ID（industry_chain_categories）。選填；未填寫時網站列為「待分類」。可多選。" },
     "description": { "$ref": "common.schema.json#/$defs/nullableText" },
     "core_business": { "$ref": "common.schema.json#/$defs/stringList" },
     "representative_products": { "$ref": "common.schema.json#/$defs/stringList" },

@@ -18,6 +18,10 @@
     "robotics",
     "smart_manufacturing"
   ],
+  "chain_category_ids": [
+    "robotics",
+    "smart-manufacturing"
+  ],
   "description": "【示範資料】蘭花機器人（示範） 為虛構的展示用企業，主要業務為協作機器人與工廠 Physical AI。此內容僅用於開發測試，不代表任何真實公司。",
   "core_business": [
     "協作機器人與工廠 Physical AI"

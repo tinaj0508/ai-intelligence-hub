@@ -20,6 +20,9 @@
   "industry_ids": [
     "ai_networking"
   ],
+  "chain_category_ids": [
+    "ai-networking"
+  ],
   "description": "【示範資料】Rhine Netzwerk (Demo) 為虛構的展示用企業，主要業務為AI 資料中心交換器與光通訊。此內容僅用於開發測試，不代表任何真實公司。",
   "core_business": [
     "AI 資料中心交換器與光通訊"

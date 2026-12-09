@@ -18,6 +18,10 @@
     "ai_storage",
     "semiconductor"
   ],
+  "chain_category_ids": [
+    "ai-storage",
+    "model-deployment"
+  ],
   "description": "【示範資料】玉山儲存科技（示範） 為虛構的展示用企業，主要業務為SSD 控制晶片與 AI 訓練儲存加速。此內容僅用於開發測試，不代表任何真實公司。",
   "core_business": [
     "SSD 控制晶片與 AI 訓練儲存加速"

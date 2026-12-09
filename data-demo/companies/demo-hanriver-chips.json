@@ -17,6 +17,9 @@
   "industry_ids": [
     "semiconductor"
   ],
+  "chain_category_ids": [
+    "hbm"
+  ],
   "description": "【示範資料】Han River Chips (Demo) 為虛構的展示用企業，主要業務為HBM 記憶體與先進封裝。此內容僅用於開發測試，不代表任何真實公司。",
   "core_business": [
     "HBM 記憶體與先進封裝"

@@ -27,6 +27,12 @@ if (errors > 0) {
   console.error('\n✖ 資料驗證失敗，已中止。')
   process.exit(1)
 }
+// industry-chain tagging progress (informational; untagged records are shown as 「待分類」)
+{
+  const co = repo.companies.filter((x) => x.record.chain_category_ids?.length).length
+  const pr = repo.products.filter((x) => x.record.chain_category_ids?.length).length
+  console.log(`▸ 產業鏈分類：企業 ${co}/${repo.companies.length}、產品 ${pr}/${repo.products.length} 已標記（其餘列為待分類）`)
+}
 if (checkOnly) {
   console.log('✔ 資料驗證通過')
   process.exit(0)

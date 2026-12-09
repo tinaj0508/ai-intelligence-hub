@@ -4,19 +4,37 @@
   "title": "Taxonomy",
   "type": "object",
   "additionalProperties": false,
-  "required": ["industry_groups", "industries", "product_categories"],
+  "required": [
+    "industry_groups",
+    "industries",
+    "product_categories"
+  ],
   "properties": {
     "industry_groups": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name_zh", "name_en", "color"],
+        "required": [
+          "id",
+          "name_zh",
+          "name_en",
+          "color"
+        ],
         "properties": {
-          "id": { "$ref": "common.schema.json#/$defs/id" },
-          "name_zh": { "type": "string" },
-          "name_en": { "type": "string" },
-          "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name_zh": {
+            "type": "string"
+          },
+          "name_en": {
+            "type": "string"
+          },
+          "color": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          }
         }
       }
     },
@@ -25,12 +43,25 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name_zh", "name_en", "group_id"],
+        "required": [
+          "id",
+          "name_zh",
+          "name_en",
+          "group_id"
+        ],
         "properties": {
-          "id": { "$ref": "common.schema.json#/$defs/id" },
-          "name_zh": { "type": "string" },
-          "name_en": { "type": "string" },
-          "group_id": { "$ref": "common.schema.json#/$defs/id" }
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name_zh": {
+            "type": "string"
+          },
+          "name_en": {
+            "type": "string"
+          },
+          "group_id": {
+            "$ref": "common.schema.json#/$defs/id"
+          }
         }
       }
     },
@@ -39,12 +70,107 @@
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "name_zh", "name_en"],
+        "required": [
+          "id",
+          "name_zh",
+          "name_en"
+        ],
         "properties": {
-          "id": { "$ref": "common.schema.json#/$defs/id" },
-          "name_zh": { "type": "string" },
-          "name_en": { "type": "string" },
-          "description": { "type": ["string", "null"] }
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name_zh": {
+            "type": "string"
+          },
+          "name_en": {
+            "type": "string"
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    },
+    "industry_chain_groups": {
+      "description": "產業鏈大分類（獨立於 industry_groups 的另一個分類維度）。選填，以維持舊資料相容。",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name_zh",
+          "name_en",
+          "sort_order"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name_zh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 300
+          },
+          "sort_order": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      }
+    },
+    "industry_chain_categories": {
+      "description": "產業鏈細分類。企業與產品的 chain_category_ids 只能引用這裡的 id。",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "group_id",
+          "name_zh",
+          "name_en",
+          "sort_order"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "group_id": {
+            "$ref": "common.schema.json#/$defs/id"
+          },
+          "name_zh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "name_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "maxLength": 300
+          },
+          "sort_order": {
+            "type": "integer",
+            "minimum": 0
+          }
         }
       }
     }

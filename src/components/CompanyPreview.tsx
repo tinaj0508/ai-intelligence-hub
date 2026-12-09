@@ -1,26 +1,33 @@
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, X } from "lucide-react";
-import type { Company } from "../../types/data";
-import { useData } from "../../lib/db";
-import { companyDisplayName, countryName, fmtDate } from "../../lib/format";
-import { EventTypeBadge } from "../../components/ui";
-import { PRECISION_LABEL, hqLabel, placeCompany } from "./geo";
+import type { Company } from "../types/data";
+import { useData } from "../lib/db";
+import { companyDisplayName, countryName, fmtDate, hqLabel } from "../lib/format";
+import { EventTypeBadge } from "./ui";
 
 const INITIAL = 5;
 
+export type PreviewPlacement = "map-left" | "map-right" | "page";
+
 /**
- * Quick look at a company's AI timeline without leaving the map.
- * Desktop: panel floating inside the map area. Mobile: bottom sheet.
- * The full profile opens in a new tab so the map state (zoom, pan, filters) is untouched.
+ * Quick look at a company's AI timeline without leaving the current view
+ * (geo map, industry-chain page).
+ * Desktop: "map-*" floats inside the (relative) map area; "page" docks to the
+ * right edge of the viewport. Mobile: bottom sheet.
+ * The full profile opens in a new tab so zoom, pan and filters are untouched.
+ * Kept free of map/atlas imports so non-map pages don't pull in geometry.
  */
 export function CompanyPreview({
   company,
   onClose,
-  align,
+  placement,
+  locationNote,
 }: {
   company: Company;
   onClose: () => void;
-  align: "left" | "right";
+  placement: PreviewPlacement;
+  /** e.g. map precision ("概略位置（縣市代表點）"); omitted on non-map pages */
+  locationNote?: string | null;
 }) {
   const idx = useData();
   const [showAll, setShowAll] = useState(false);
@@ -46,10 +53,6 @@ export function CompanyPreview({
     ),
   );
   const shown = showAll ? events : events.slice(0, INITIAL);
-  const place = placeCompany(
-    company,
-    company.headquarters.country_code === "TW" ? "taiwan" : "world",
-  );
   const industries = company.industry_ids
     .map((i) => idx.industry.get(i)?.name_zh ?? i)
     .join("／");
@@ -70,9 +73,12 @@ export function CompanyPreview({
           "sheet-in z-50 flex flex-col overflow-hidden border border-line bg-surface",
           // mobile: bottom sheet above the bottom nav
           "fixed inset-x-0 bottom-[calc(56px+env(safe-area-inset-bottom))] max-h-[70dvh] rounded-t-lg border-b-0",
-          // desktop: floating panel inside the map area
-          "lg:absolute lg:inset-x-auto lg:top-0 lg:bottom-0 lg:max-h-none lg:w-[min(420px,58%)] lg:rounded-md lg:border-b",
-          align === "right" ? "lg:right-0" : "lg:left-0",
+          placement === "page"
+            ? // desktop: docked panel at the right edge, below the header
+              "lg:z-30 lg:inset-x-auto lg:top-[4.25rem] lg:right-4 lg:bottom-4 lg:max-h-none lg:w-[420px] lg:rounded-md lg:border-b"
+            : // desktop: floating panel inside the map area
+              "lg:absolute lg:inset-x-auto lg:top-0 lg:bottom-0 lg:max-h-none lg:w-[min(420px,58%)] lg:rounded-md lg:border-b",
+          placement === "map-right" ? "lg:right-0" : placement === "map-left" ? "lg:left-0" : "",
         ].join(" ")}
         style={{ boxShadow: "var(--shadow-pop)" }}
       >
@@ -107,11 +113,9 @@ export function CompanyPreview({
                 <dt className="w-12 shrink-0 text-faint">總公司</dt>
                 <dd>
                   {hqLabel(company, countryName)}
-                  <span className="ml-1.5 text-faint">
-                    {place
-                      ? PRECISION_LABEL[place.precision]
-                      : "所在地尚未確認"}
-                  </span>
+                  {locationNote && (
+                    <span className="ml-1.5 text-faint">{locationNote}</span>
+                  )}
                 </dd>
               </div>
             </dl>

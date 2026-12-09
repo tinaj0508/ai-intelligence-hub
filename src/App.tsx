@@ -11,6 +11,8 @@ import { ProductPage } from './pages/ProductPage'
 import { SearchPage } from './pages/SearchPage'
 import { AboutPage } from './pages/AboutPage'
 import { NotFound } from './pages/NotFound'
+import { IndustryChainPage } from './pages/IndustryChainPage'
+import { ChainCategoryPage } from './pages/ChainCategoryPage'
 import { site } from './lib/site'
 
 function DataGate() {
@@ -34,6 +36,9 @@ function DataGate() {
     <Routes>
       <Route element={<Layout />}>
         <Route index element={<HomePage />} />
+        <Route path="industry-chain" element={<IndustryChainPage />} />
+        <Route path="industry-chain/:groupId" element={<ChainCategoryPage />} />
+        <Route path="industry-chain/:groupId/:categoryId" element={<ChainCategoryPage />} />
         <Route path="companies" element={<CompaniesPage />} />
         <Route path="companies/:id" element={<CompanyPage />} />
         <Route path="products" element={<ProductsPage />} />

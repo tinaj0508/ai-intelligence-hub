@@ -5,6 +5,7 @@ import { companyDisplayName, fmtDate, hostOf, safeUrl } from '../lib/format'
 import { DEPLOYMENT_LABEL, LIFECYCLE_LABEL, MODEL_ORIGIN_LABEL } from '../lib/labels'
 import { EventTypeBadge, Field, SafeLink, SectionTitle, SourceList } from '../components/ui'
 import { NotFound } from './NotFound'
+import { ChainTags } from '../components/ChainTags'
 
 const list = (xs?: string[] | null) => (xs && xs.length ? xs.join('、') : null)
 
@@ -35,6 +36,10 @@ export function ProductPage() {
             </Link>
           ))}
         </div>
+        <p className="mt-2 flex flex-wrap items-baseline gap-x-3 gap-y-1 text-sm">
+          <span className="kicker">產業鏈定位</span>
+          <ChainTags ids={p.chain_category_ids ?? []} />
+        </p>
         {p.description ? <p className="prose-text mt-4 leading-relaxed">{p.description}</p> : <p className="mt-4 text-faint">尚無產品說明。</p>}
         {p.official_url && (
           <SafeLink href={p.official_url} className="mt-3 inline-flex items-center gap-1 text-sm text-accent hover:underline">

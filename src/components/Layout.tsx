@@ -1,6 +1,6 @@
 import { NavLink, Link, Outlet, useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
-import { Building2, Cpu, Home, Moon, Newspaper, Search, Sun } from 'lucide-react'
+import { Building2, Cpu, Home, Layers, Moon, Newspaper, Search, Sun } from 'lucide-react'
 import { site } from '../lib/site'
 import { useData } from '../lib/db'
 import { useTheme } from '../hooks/useTheme'
@@ -10,6 +10,7 @@ import { fmtDate } from '../lib/format'
 
 const NAV = [
   { to: '/', label: '情報大廳', icon: Home, end: true },
+  { to: '/industry-chain', label: '產業鏈地圖', icon: Layers },
   { to: '/companies', label: '企業知識庫', icon: Building2 },
   { to: '/products', label: 'AI 產品', icon: Cpu },
   { to: '/daily', label: '每日情報', icon: Newspaper },
@@ -96,13 +97,13 @@ export function Layout() {
       </footer>
 
       {/* mobile bottom navigation */}
-      <nav aria-label="行動版導覽" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] md:hidden">
+      <nav aria-label="行動版導覽" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] md:hidden">
         {NAV.map((n) => (
           <NavLink
             key={n.to}
             to={n.to}
             end={n.end}
-            className={({ isActive }) => `flex h-14 flex-col items-center justify-center gap-0.5 text-[11px] ${isActive ? 'text-accent' : 'text-muted'}`}
+            className={({ isActive }) => `flex h-14 min-w-0 flex-col items-center justify-center gap-0.5 text-[11px] whitespace-nowrap ${isActive ? 'text-accent' : 'text-muted'}`}
           >
             <n.icon size={18} strokeWidth={1.75} aria-hidden />
             {n.label}
