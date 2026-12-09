@@ -1,0 +1,42 @@
+{
+  "id": "cohere-command-r",
+  "company_id": "cohere",
+  "name": "Command R 系列",
+  "category_ids": [
+    "llm_foundation_model",
+    "rag"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "rag"
+  ],
+  "description": "面向企業檢索增強生成及工具使用的語言模型系列，包含 Command R 與 R+；版本生命週期另依官方文件。",
+  "features": [
+    "RAG",
+    "工具使用",
+    "企業資料問答"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Command R",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/command-r",
+      "published_date": "2024-03-11",
+      "source_type": "official"
+    },
+    {
+      "title": "Command R+",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/command-r-plus-microsoft-azure",
+      "published_date": "2024-04-04",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://cohere.com/blog/command-r",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house"
+}

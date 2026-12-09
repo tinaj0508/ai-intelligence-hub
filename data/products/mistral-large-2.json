@@ -1,0 +1,36 @@
+{
+  "id": "mistral-large-2",
+  "company_id": "mistral-ai",
+  "name": "Mistral Large 2",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "2024 年發布的 123B 參數語言模型，支援長上下文、多語及工具呼叫。",
+  "features": [
+    "128K 上下文",
+    "多語言",
+    "函式呼叫"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Mistral Large 2",
+      "publisher": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-large-2407/",
+      "published_date": "2024-07-24",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://mistral.ai/news/mistral-large-2407/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house",
+  "business_model": "發布時權重採研究授權；商用自行部署須取得商業授權，另提供 API。",
+  "launch_date": "2024-07-24"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "salesforce-agentforce",
+  "company_id": "salesforce",
+  "name": "Agentforce",
+  "category_ids": [
+    "agentic_ai_platform",
+    "ai_agent"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "企業 CRM 工作流程 Agent 套件及低程式碼開發工具。",
+  "features": [
+    "客服與銷售 Agent",
+    "低程式碼開發",
+    "第三方動作整合"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Agentforce announcement",
+      "publisher": "Salesforce",
+      "url": "https://investor.salesforce.com/news/news-details/2024/Salesforce-Unveils-AgentforceWhat-AI-Was-Meant-to-Be/default.aspx",
+      "published_date": "2024-09-12",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://investor.salesforce.com/news/news-details/2024/Salesforce-Unveils-AgentforceWhat-AI-Was-Meant-to-Be/default.aspx",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

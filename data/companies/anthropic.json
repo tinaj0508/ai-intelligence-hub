@@ -1,0 +1,39 @@
+{
+  "id": "anthropic",
+  "name_zh": null,
+  "name_en": "Anthropic",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_model"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "ai-agent"
+  ],
+  "description": "Claude 模型及應用開發商，提供模型 API 及工具使用能力，並透過雲端合作平台提供模型。",
+  "website": "https://www.anthropic.com/",
+  "sources": [
+    {
+      "title": "Claude 3.5 Sonnet",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "published_date": "2024-06-21",
+      "source_type": "official"
+    },
+    {
+      "title": "Computer use and new Claude models",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "published_date": "2024-10-22",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

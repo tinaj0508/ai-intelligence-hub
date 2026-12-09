@@ -1,0 +1,33 @@
+{
+  "id": "servicenow",
+  "name_zh": null,
+  "name_en": "ServiceNow",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "企業數位工作流程平台，提供 Agent 開發與跨系統任務編排工具，整合 IT 與業務流程。",
+  "website": "https://www.servicenow.com/",
+  "sources": [
+    {
+      "title": "AI Agent Orchestrator and AI Agent Studio",
+      "publisher": "ServiceNow",
+      "url": "https://www.servicenow.com/jp/company/media/press-room/ai-agents-studio.html",
+      "published_date": "2025-01-29",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "NOW",
+  "exchange": "NYSE"
+}

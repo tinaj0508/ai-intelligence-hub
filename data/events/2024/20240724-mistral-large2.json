@@ -1,0 +1,27 @@
+{
+  "id": "20240724-mistral-large2",
+  "title": "Mistral AI 發布 Mistral Large 2",
+  "event_date": "2024-07-24",
+  "published_date": "2024-07-24",
+  "event_type": "product_launch",
+  "company_ids": [
+    "mistral-ai"
+  ],
+  "product_ids": [
+    "mistral-large-2"
+  ],
+  "summary": "推出 123B 模型，支援 128K 上下文、多語言及函式呼叫，並提供 API 與研究用途權重。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Mistral Large 2",
+      "publisher": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-large-2407/",
+      "published_date": "2024-07-24",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "模型權重與商業授權並存，提供不同企業部署選項。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

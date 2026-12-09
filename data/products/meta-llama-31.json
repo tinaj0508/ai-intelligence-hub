@@ -1,0 +1,36 @@
+{
+  "id": "meta-llama-31",
+  "company_id": "meta",
+  "name": "Llama 3.1",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "2024 年發布的開放權重語言模型系列，包含 8B、70B、405B 規模。",
+  "features": [
+    "128K 上下文",
+    "多語言",
+    "公開權重"
+  ],
+  "deployment": [
+    "on_premise",
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Llama 3.1",
+      "publisher": "Meta",
+      "url": "https://ai.meta.com/blog/meta-llama-3-1",
+      "published_date": "2024-07-23",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://ai.meta.com/blog/meta-llama-3-1",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house",
+  "business_model": "依 Llama 3.1 專屬授權條款使用。",
+  "launch_date": "2024-07-23"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "cohere",
+  "name_zh": null,
+  "name_en": "Cohere",
+  "headquarters": {
+    "country_code": "CA",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_model",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "rag",
+    "ai-agent",
+    "ai-governance"
+  ],
+  "description": "以企業 AI 為主的模型及平台供應商，提供 Command 系列語言模型、檢索模型及 North 企業平台。",
+  "website": "https://cohere.com/",
+  "sources": [
+    {
+      "title": "About Cohere",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/about",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Command R",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/command-r",
+      "published_date": "2024-03-11",
+      "source_type": "official"
+    },
+    {
+      "title": "Command R+",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/command-r-plus-microsoft-azure",
+      "published_date": "2024-04-04",
+      "source_type": "official"
+    },
+    {
+      "title": "North 2",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/north",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "20250129-servicenow-agent-orchestration",
+  "title": "ServiceNow 公布 AI Agent Orchestrator 與 Studio",
+  "event_date": "2025-01-29",
+  "published_date": "2025-01-29",
+  "event_type": "product_launch",
+  "company_ids": [
+    "servicenow"
+  ],
+  "product_ids": [
+    "servicenow-agent-orchestrator",
+    "servicenow-agent-studio"
+  ],
+  "summary": "宣布跨 Agent 協作及 Agent 建置工具，當時預定 2025 年 3 月提供。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "AI Agent Orchestrator and AI Agent Studio",
+      "publisher": "ServiceNow",
+      "url": "https://www.servicenow.com/jp/company/media/press-room/ai-agents-studio.html",
+      "published_date": "2025-01-29",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "企業流程平台將 AI 能力整合到跨系統的任務協調。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

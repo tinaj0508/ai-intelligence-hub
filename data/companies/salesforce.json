@@ -1,0 +1,33 @@
+{
+  "id": "salesforce",
+  "name_zh": null,
+  "name_en": "Salesforce",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "企業 CRM 與雲端應用供應商，透過 Agentforce 將 AI Agent 接入客服、銷售、行銷與商務流程。",
+  "website": "https://www.salesforce.com/",
+  "sources": [
+    {
+      "title": "Agentforce announcement",
+      "publisher": "Salesforce",
+      "url": "https://investor.salesforce.com/news/news-details/2024/Salesforce-Unveils-AgentforceWhat-AI-Was-Meant-to-Be/default.aspx",
+      "published_date": "2024-09-12",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "CRM",
+  "exchange": "NYSE"
+}

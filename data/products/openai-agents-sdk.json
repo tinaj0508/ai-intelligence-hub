@@ -1,0 +1,35 @@
+{
+  "id": "openai-agents-sdk",
+  "company_id": "openai",
+  "name": "Agents SDK",
+  "category_ids": [
+    "ai_developer_tools",
+    "agentic_ai_platform"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "model-evaluation-observability"
+  ],
+  "description": "Agent 編排開發工具，提供代理間交接及追蹤等功能。",
+  "features": [
+    "Agent 編排",
+    "交接",
+    "執行追蹤"
+  ],
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "New tools for building agents",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/new-tools-for-building-agents/",
+      "published_date": "2025-03-11",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://openai.com/index/new-tools-for-building-agents/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "architecture": "SDK 可由開發者自行執行；所呼叫的模型與工具可能為遠端服務。"
+}

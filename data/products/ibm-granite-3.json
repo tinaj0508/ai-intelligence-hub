@@ -1,0 +1,41 @@
+{
+  "id": "ibm-granite-3",
+  "company_id": "ibm",
+  "name": "Granite 3.0",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "2024 年推出的企業語言模型系列，包含 2B、8B 指令模型及安全模型。",
+  "features": [
+    "開放權重",
+    "企業用途",
+    "Apache 2.0 授權的相關模型"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "IBM introduces Granite 3.0",
+      "publisher": "IBM",
+      "url": "https://newsroom.ibm.com/2024-10-21-ibm-introduces-granite-3-0-high-performing-ai-models-built-for-business",
+      "published_date": "2024-10-21",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Granite 3.0 enterprise models",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/new/announcements/ibm-granite-3-0-open-state-of-the-art-enterprise-models",
+      "published_date": "2024-10-21",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://newsroom.ibm.com/2024-10-21-ibm-introduces-granite-3-0-high-performing-ai-models-built-for-business",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house"
+}

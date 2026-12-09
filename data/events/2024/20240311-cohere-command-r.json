@@ -1,0 +1,27 @@
+{
+  "id": "20240311-cohere-command-r",
+  "title": "Cohere 發布 Command R",
+  "event_date": "2024-03-11",
+  "published_date": "2024-03-11",
+  "event_type": "product_launch",
+  "company_ids": [
+    "cohere"
+  ],
+  "product_ids": [
+    "cohere-command-r"
+  ],
+  "summary": "推出面向企業 RAG 與工具使用的模型，搭配檢索相關模型及服務。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Command R",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/command-r",
+      "published_date": "2024-03-11",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "企業模型競爭重點包含資料檢索及工具使用能力。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

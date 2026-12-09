@@ -1,0 +1,39 @@
+{
+  "id": "20250728-cloudmile-google-agentspace",
+  "title": "萬里雲宣布成為 Google 企業 Agent 首波導入夥伴",
+  "event_date": "2025-07-28",
+  "published_date": "2025-07-28",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "cloudmile",
+    "google"
+  ],
+  "product_ids": [],
+  "summary": "萬里雲公告取得 Google 企業 Agent 產品首波導入夥伴身分，並提及零售、電商與科技業導入案例。公告現行文字將產品稱為 Gemini Enterprise（原 Agentspace）。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Gemini Enterprise 首波導入夥伴",
+      "publisher": "CloudMile",
+      "url": "https://cloudmile.ai/tw/resource_media/CloudMile-officially-joins-Google-Agent-space-as-one-of-the-first-implementation-partners",
+      "published_date": "2025-07-28",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "區域導入商透過原廠平台及顧問能力建立交付市場。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "cloudmile-integration-partner-google"
+  ],
+  "company_roles": [
+    {
+      "company_id": "cloudmile",
+      "role": "primary"
+    },
+    {
+      "company_id": "google",
+      "role": "partner"
+    }
+  ]
+}

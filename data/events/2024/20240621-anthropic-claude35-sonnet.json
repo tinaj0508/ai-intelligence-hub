@@ -1,0 +1,27 @@
+{
+  "id": "20240621-anthropic-claude35-sonnet",
+  "title": "Anthropic 發布 Claude 3.5 Sonnet",
+  "event_date": "2024-06-21",
+  "published_date": "2024-06-21",
+  "event_type": "product_launch",
+  "company_ids": [
+    "anthropic"
+  ],
+  "product_ids": [
+    "anthropic-claude-35"
+  ],
+  "summary": "官網公告模型可透過 Claude、原廠 API、Amazon Bedrock 與 Google Vertex AI 使用。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Claude 3.5 Sonnet",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "published_date": "2024-06-21",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "多雲供應管道增加企業導入選擇。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

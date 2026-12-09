@@ -1,0 +1,28 @@
+{
+  "id": "20250311-openai-agent-tools",
+  "title": "OpenAI 推出 Responses API 與 Agents SDK",
+  "event_date": "2025-03-11",
+  "published_date": "2025-03-11",
+  "event_type": "product_launch",
+  "company_ids": [
+    "openai"
+  ],
+  "product_ids": [
+    "openai-responses-api",
+    "openai-agents-sdk"
+  ],
+  "summary": "公布 Agent 開發工具，包含 API、內建搜尋與檔案搜尋等工具，以及代理編排 SDK。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "New tools for building agents",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/new-tools-for-building-agents/",
+      "published_date": "2025-03-11",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "模型供應商向應用編排與工具基礎設施延伸。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

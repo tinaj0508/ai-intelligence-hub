@@ -1,0 +1,27 @@
+{
+  "id": "20250120-deepseek-r1-release",
+  "title": "DeepSeek 發布 R1 推理模型",
+  "event_date": "2025-01-20",
+  "published_date": "2025-01-20",
+  "event_type": "product_launch",
+  "company_ids": [
+    "deepseek"
+  ],
+  "product_ids": [
+    "deepseek-r1"
+  ],
+  "summary": "官方發布 DeepSeek-R1 推理模型公告，提供模型與 API 相關資訊。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "DeepSeek-R1 release",
+      "publisher": "DeepSeek",
+      "url": "https://deepseek.com/en/news/deepseek-r1/",
+      "published_date": "2025-01-20",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "推理模型與公開權重供應增加企業選型空間。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

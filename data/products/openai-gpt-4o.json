@@ -1,0 +1,33 @@
+{
+  "id": "openai-gpt-4o",
+  "company_id": "openai",
+  "name": "GPT-4o",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "2024 年發布的多模態模型，涵蓋文字、影像及音訊；此紀錄為歷史模型，不代表當前可用版本。",
+  "features": [
+    "多模態輸入與輸出",
+    "文字及視覺推理"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Hello GPT-4o",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/hello-gpt-4o/",
+      "published_date": "2024-05-13",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://openai.com/index/hello-gpt-4o/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house",
+  "launch_date": "2024-05-13"
+}

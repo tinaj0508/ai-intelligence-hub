@@ -1,0 +1,28 @@
+{
+  "id": "20240404-cohere-command-r-plus",
+  "title": "Cohere 發布 Command R+ 並布局 Azure",
+  "event_date": "2024-04-04",
+  "published_date": "2024-04-04",
+  "event_type": "product_launch",
+  "company_ids": [
+    "cohere",
+    "microsoft"
+  ],
+  "product_ids": [
+    "cohere-command-r"
+  ],
+  "summary": "公布 Command R+ 模型與 Azure AI 供應合作方向。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Command R+",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/command-r-plus-microsoft-azure",
+      "published_date": "2024-04-04",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "模型原廠可利用雲端平台接觸既有企業客戶。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "sap-joule",
+  "company_id": "sap",
+  "name": "Joule",
+  "category_ids": [
+    "ai_agent"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "整合 SAP 業務應用的 AI 助理及協作式 Agent。",
+  "features": [
+    "跨業務流程協作",
+    "企業應用整合"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Joule collaborative AI agents",
+      "publisher": "SAP",
+      "url": "https://news.sap.com/2024/10/generative-ai-joule-collaborative-ai-agents/",
+      "published_date": "2024-10-09",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://news.sap.com/2024/10/generative-ai-joule-collaborative-ai-agents/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

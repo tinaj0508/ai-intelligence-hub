@@ -1,0 +1,27 @@
+{
+  "id": "20241022-anthropic-computer-use",
+  "title": "Anthropic 公布 Computer Use 公開測試",
+  "event_date": "2024-10-22",
+  "published_date": "2024-10-22",
+  "event_type": "product_update",
+  "company_ids": [
+    "anthropic"
+  ],
+  "product_ids": [
+    "anthropic-claude-35"
+  ],
+  "summary": "公布更新版 Claude 3.5 Sonnet 與實驗性電腦操作能力，供開發者測試。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Computer use and new Claude models",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "published_date": "2024-10-22",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "模型工具使用開始延伸至既有圖形化軟體操作。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

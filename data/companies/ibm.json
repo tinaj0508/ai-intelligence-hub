@@ -1,0 +1,45 @@
+{
+  "id": "ibm",
+  "name_zh": "IBM",
+  "name_en": "International Business Machines",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model",
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "model-deployment",
+    "ai-agent",
+    "ai-governance"
+  ],
+  "description": "企業 IT 與 AI 技術服務商，提供 Granite 模型及 watsonx 模型與應用平台。",
+  "website": "https://www.ibm.com/",
+  "sources": [
+    {
+      "title": "IBM introduces Granite 3.0",
+      "publisher": "IBM",
+      "url": "https://newsroom.ibm.com/2024-10-21-ibm-introduces-granite-3-0-high-performing-ai-models-built-for-business",
+      "published_date": "2024-10-21",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Granite 3.0 enterprise models",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/new/announcements/ibm-granite-3-0-open-state-of-the-art-enterprise-models",
+      "published_date": "2024-10-21",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "IBM",
+  "exchange": "NYSE"
+}

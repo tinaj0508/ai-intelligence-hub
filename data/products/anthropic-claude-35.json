@@ -1,0 +1,41 @@
+{
+  "id": "anthropic-claude-35",
+  "company_id": "anthropic",
+  "name": "Claude 3.5 Sonnet",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "2024 年推出的 Claude 歷史模型，支援視覺理解與文字生成，後續版本加入實驗性電腦操作能力。",
+  "features": [
+    "200K token 上下文（發布時）",
+    "視覺理解",
+    "工具使用"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Claude 3.5 Sonnet",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+      "published_date": "2024-06-21",
+      "source_type": "official"
+    },
+    {
+      "title": "Computer use and new Claude models",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use",
+      "published_date": "2024-10-22",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.anthropic.com/news/claude-3-5-sonnet",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house",
+  "launch_date": "2024-06-21"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "glean-agents",
+  "company_id": "glean",
+  "name": "Glean Agents",
+  "category_ids": [
+    "agentic_ai_platform",
+    "ai_governance"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "knowledge-management",
+    "ai-governance"
+  ],
+  "description": "面向企業的 Agent 建立、部署、編排與治理環境。",
+  "features": [
+    "企業資料整合",
+    "Agent 建立與部署",
+    "治理"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Glean Agents introduction",
+      "publisher": "Glean",
+      "url": "https://www.glean.com/press/glean-makes-horizontal-ai-agents-for-enterprises-expands-work-ai-with-glean-agents",
+      "published_date": "2025-02-12",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Glean Agents general availability",
+      "publisher": "Glean",
+      "url": "https://www.glean.com/press/glean-expands-horizontal-agent-platform-delivers-dozens-of-agents-and-open-interoperability-across-the-enterprise",
+      "published_date": "2025-05-20",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Glean data and AI governance",
+      "publisher": "Glean",
+      "url": "https://www.glean.com/blog/data-gov-product-blog",
+      "published_date": "2025-02-12",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.glean.com/press/glean-makes-horizontal-ai-agents-for-enterprises-expands-work-ai-with-glean-agents",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

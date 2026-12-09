@@ -1,0 +1,48 @@
+{
+  "id": "acer-aeb",
+  "name_zh": "宏碁資訊",
+  "name_en": "Acer e-Enabling Service Business",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "ai-consulting",
+    "technical-integration",
+    "managed-services"
+  ],
+  "description": "企業及政府 IT 服務商，提供多雲架構、資料治理、LLM、RAG 與 Agentic AI 導入、應用開發及維運服務。",
+  "website": "https://www.aceraeb.com/",
+  "sources": [
+    {
+      "title": "宏碁資訊公司簡介",
+      "publisher": "宏碁資訊",
+      "url": "https://www.aceraeb.com/about/page/1",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "總公司聯絡資訊",
+      "publisher": "宏碁資訊",
+      "url": "https://www.aceraeb.com/contactus",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "宏碁資訊企業資料",
+      "publisher": "經濟部 FINDIT",
+      "url": "https://findit.sme.gov.tw/tw/Startup/VmZMWk5xWmRRVXFTcE5sSkkxeVhSUT09/Basic",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

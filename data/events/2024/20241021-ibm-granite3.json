@@ -1,0 +1,28 @@
+{
+  "id": "20241021-ibm-granite3",
+  "title": "IBM 發布 Granite 3.0 與 watsonx 更新",
+  "event_date": "2024-10-21",
+  "published_date": "2024-10-21",
+  "event_type": "product_launch",
+  "company_ids": [
+    "ibm"
+  ],
+  "product_ids": [
+    "ibm-granite-3",
+    "ibm-watsonx-ai"
+  ],
+  "summary": "宣布 Granite 3.0 模型系列，部分模型於 watsonx 提供商用，另公布 AI 應用及 Agent 工具更新。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "IBM introduces Granite 3.0",
+      "publisher": "IBM",
+      "url": "https://newsroom.ibm.com/2024-10-21-ibm-introduces-granite-3-0-high-performing-ai-models-built-for-business",
+      "published_date": "2024-10-21",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "企業模型與部署平台可以形成整合式產品線。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

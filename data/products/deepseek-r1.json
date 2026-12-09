@@ -1,0 +1,41 @@
+{
+  "id": "deepseek-r1",
+  "company_id": "deepseek",
+  "name": "DeepSeek-R1",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "2025 年發布的推理模型，提供公開權重及 API 存取方向。",
+  "features": [
+    "推理能力",
+    "模型權重"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "DeepSeek-R1 release",
+      "publisher": "DeepSeek",
+      "url": "https://deepseek.com/en/news/deepseek-r1/",
+      "published_date": "2025-01-20",
+      "source_type": "official"
+    },
+    {
+      "title": "API updates",
+      "publisher": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://deepseek.com/en/news/deepseek-r1/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house",
+  "launch_date": "2025-01-20"
+}

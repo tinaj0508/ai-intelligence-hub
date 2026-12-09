@@ -1,0 +1,40 @@
+{
+  "id": "mistral-ai",
+  "name_zh": null,
+  "name_en": "Mistral AI",
+  "headquarters": {
+    "country_code": "FR",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_model"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "model-training",
+    "model-deployment"
+  ],
+  "description": "模型與 AI 平台開發商，提供語言模型、API、自行部署及模型微調方案，不同模型授權條件各異。",
+  "website": "https://mistral.ai/",
+  "sources": [
+    {
+      "title": "Mistral Large 2",
+      "publisher": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-large-2407/",
+      "published_date": "2024-07-24",
+      "source_type": "official"
+    },
+    {
+      "title": "About Mistral",
+      "publisher": "Mistral AI",
+      "url": "https://mistral.ai/about/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

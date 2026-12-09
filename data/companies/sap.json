@@ -1,0 +1,33 @@
+{
+  "id": "sap",
+  "name_zh": null,
+  "name_en": "SAP",
+  "headquarters": {
+    "country_code": "DE",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "企業 ERP 及業務應用供應商，透過 Joule 將協作式 AI Agent 納入企業流程。",
+  "website": "https://www.sap.com/",
+  "sources": [
+    {
+      "title": "Joule collaborative AI agents",
+      "publisher": "SAP",
+      "url": "https://news.sap.com/2024/10/generative-ai-joule-collaborative-ai-agents/",
+      "published_date": "2024-10-09",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "SAP",
+  "exchange": "NYSE"
+}

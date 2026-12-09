@@ -1,0 +1,56 @@
+{
+  "id": "cloudmile",
+  "name_zh": "萬里雲",
+  "name_en": "CloudMile",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "it_services",
+    "telecom_cloud"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "ai-consulting",
+    "technical-integration",
+    "managed-services"
+  ],
+  "description": "AI 與雲端服務集團，設北亞台北與東南亞新加坡雙總部；提供雲端架構、資料中台、AI 應用導入及代管。現有地圖欄位標記台北。",
+  "website": "https://cloudmile.ai/tw",
+  "sources": [
+    {
+      "title": "集團介紹與雙總部",
+      "publisher": "CloudMile",
+      "url": "https://group.cloudmile.ai/tw/about",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "全球合作夥伴",
+      "publisher": "CloudMile",
+      "url": "https://cloudmile.ai/tw/about_partner",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Gemini Enterprise 首波導入夥伴",
+      "publisher": "CloudMile",
+      "url": "https://cloudmile.ai/tw/resource_media/CloudMile-officially-joins-Google-Agent-space-as-one-of-the-first-implementation-partners",
+      "published_date": "2025-07-28",
+      "source_type": "official"
+    },
+    {
+      "title": "MileData 數據中台",
+      "publisher": "CloudMile",
+      "url": "https://cloudmile.ai/tw/service_mileData",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

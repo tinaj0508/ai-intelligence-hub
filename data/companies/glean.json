@@ -1,0 +1,47 @@
+{
+  "id": "glean",
+  "name_zh": null,
+  "name_en": "Glean",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "knowledge-management",
+    "ai-agent",
+    "ai-governance"
+  ],
+  "description": "企業工作 AI 平台供應商，以企業資料搜尋、Agent 開發與治理支援跨部門工作。",
+  "website": "https://www.glean.com/",
+  "sources": [
+    {
+      "title": "Glean Agents introduction",
+      "publisher": "Glean",
+      "url": "https://www.glean.com/press/glean-makes-horizontal-ai-agents-for-enterprises-expands-work-ai-with-glean-agents",
+      "published_date": "2025-02-12",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Glean Agents general availability",
+      "publisher": "Glean",
+      "url": "https://www.glean.com/press/glean-expands-horizontal-agent-platform-delivers-dozens-of-agents-and-open-interoperability-across-the-enterprise",
+      "published_date": "2025-05-20",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Glean data and AI governance",
+      "publisher": "Glean",
+      "url": "https://www.glean.com/blog/data-gov-product-blog",
+      "published_date": "2025-02-12",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "openai",
+  "name_zh": null,
+  "name_en": "OpenAI",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": "San Francisco",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_model",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "ai-agent",
+    "model-deployment"
+  ],
+  "description": "AI 研究及產品部署公司，提供 GPT 系列模型、ChatGPT 與開發者 API；Agent 工具讓應用呼叫搜尋與其他能力。",
+  "website": "https://openai.com/",
+  "sources": [
+    {
+      "title": "Hello GPT-4o",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/hello-gpt-4o/",
+      "published_date": "2024-05-13",
+      "source_type": "official"
+    },
+    {
+      "title": "New tools for building agents",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/new-tools-for-building-agents/",
+      "published_date": "2025-03-11",
+      "source_type": "official"
+    },
+    {
+      "title": "San Francisco headquarters",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/careers/global-candidate-experience-manager-san-francisco/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

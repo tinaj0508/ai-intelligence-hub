@@ -1,0 +1,32 @@
+{
+  "id": "servicenow-agent-studio",
+  "company_id": "servicenow",
+  "name": "AI Agent Studio",
+  "category_ids": [
+    "agentic_ai_platform",
+    "ai_developer_tools"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "供企業建立自訂 AI Agent 的開發環境。",
+  "features": [
+    "Agent 建立",
+    "企業流程整合"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "AI Agent Orchestrator and AI Agent Studio",
+      "publisher": "ServiceNow",
+      "url": "https://www.servicenow.com/jp/company/media/press-room/ai-agents-studio.html",
+      "published_date": "2025-01-29",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.servicenow.com/jp/company/media/press-room/ai-agents-studio.html",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ibm-watsonx-ai",
+  "company_id": "ibm",
+  "name": "watsonx.ai",
+  "category_ids": [
+    "ai_developer_tools",
+    "agentic_ai_platform"
+  ],
+  "chain_category_ids": [
+    "model-deployment",
+    "ai-agent"
+  ],
+  "description": "供企業建置與部署 AI 模型及 Agent 應用的平台。",
+  "features": [
+    "模型存取",
+    "AI 應用開發",
+    "部署工具"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "IBM introduces Granite 3.0",
+      "publisher": "IBM",
+      "url": "https://newsroom.ibm.com/2024-10-21-ibm-introduces-granite-3-0-high-performing-ai-models-built-for-business",
+      "published_date": "2024-10-21",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Granite 3.0 enterprise models",
+      "publisher": "IBM",
+      "url": "https://www.ibm.com/new/announcements/ibm-granite-3-0-open-state-of-the-art-enterprise-models",
+      "published_date": "2024-10-21",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://newsroom.ibm.com/2024-10-21-ibm-introduces-granite-3-0-high-performing-ai-models-built-for-business",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

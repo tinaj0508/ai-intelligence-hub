@@ -1,0 +1,27 @@
+{
+  "id": "20240723-meta-llama31",
+  "title": "Meta 發布 Llama 3.1",
+  "event_date": "2024-07-23",
+  "published_date": "2024-07-23",
+  "event_type": "product_launch",
+  "company_ids": [
+    "meta"
+  ],
+  "product_ids": [
+    "meta-llama-31"
+  ],
+  "summary": "發布包含 405B 模型在內的 Llama 3.1 家族，擴大上下文並加強多語言支援。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Llama 3.1",
+      "publisher": "Meta",
+      "url": "https://ai.meta.com/blog/meta-llama-3-1",
+      "published_date": "2024-07-23",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "公開權重模型提供自行部署與微調的選擇，仍需遵守授權。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}
