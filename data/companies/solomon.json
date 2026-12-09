@@ -1,0 +1,31 @@
+{
+  "id": "solomon",
+  "name_zh": "所羅門",
+  "name_en": "Solomon",
+  "stock_code": "2359",
+  "exchange": "TWSE",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "robotics",
+    "smart_manufacturing"
+  ],
+  "description": "供應 AI 影像檢測、3D 視覺與機器人取放整合方案，面向工業自動化。",
+  "website": "https://www.solomon-3d.com/",
+  "sources": [
+    {
+      "title": "COMPUTEX 2024 NVIDIA Isaac 合作",
+      "publisher": "所羅門",
+      "url": "https://www.solomon-3d.com/news-events/press-releases/solomon-nvidia-isaac-robotics-computex-2024/",
+      "published_date": "2024-06-03",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

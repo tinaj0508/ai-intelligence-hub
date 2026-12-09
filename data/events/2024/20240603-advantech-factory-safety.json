@@ -1,0 +1,31 @@
+{
+  "id": "20240603-advantech-factory-safety",
+  "title": "研華與 NVIDIA 開發工廠邊緣 AI 安全方案",
+  "event_date": "2024-06-03",
+  "published_date": "2024-06-03",
+  "event_type": "enterprise_adoption",
+  "company_ids": [
+    "advantech",
+    "nvidia"
+  ],
+  "summary": "研華宣布與 NVIDIA 合作，於自身工廠的工業電腦板波焊設備建置 AI 安全防護方案。",
+  "technical_details": "使用 Jetson Platform Services 與 JetPack 6 的預建軟體服務，在邊緣部署生成式 AI。",
+  "strategic_analysis": "以自家工廠作為工業 AI 整合的實證場域。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "工廠生成式 AI 安全方案",
+      "publisher": "研華",
+      "url": "https://www.advantech.com/en-us/resources/news/advantech-builds-ai-safety-solution-for-its-factory-with-nvidia-jetson-platform-services-and-generative-ai",
+      "published_date": "2024-06-03",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "advantech-technology-partnership-nvidia"
+  ],
+  "company_context": "研華供應工業邊緣運算平台；NVIDIA 提供 Jetson 與加速運算軟體。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

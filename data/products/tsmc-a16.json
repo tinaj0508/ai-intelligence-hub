@@ -1,0 +1,26 @@
+{
+  "id": "tsmc-a16",
+  "company_id": "tsmc",
+  "name": "TSMC A16",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "結合奈米片電晶體與背面電軌的半導體製程技術。",
+  "features": [
+    "改善邏輯密度與效能"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "2024 北美技術論壇",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/chinese/news/3136",
+      "published_date": "2024-04-24",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "solomon-technology-partnership-nvidia",
+  "source_company_id": "solomon",
+  "target_company_id": "nvidia",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20240603-solomon-isaac",
+    "20250107-solomon-cumotion"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20251022-advantech-jetson-thor",
+  "title": "研華推出 Jetson Thor 邊緣 AI 方案",
+  "event_date": "2025-10-22",
+  "published_date": "2025-10-22",
+  "event_type": "product_launch",
+  "company_ids": [
+    "advantech",
+    "nvidia"
+  ],
+  "summary": "研華推出以 Jetson Thor 為基礎的應用型邊緣 AI 方案，涵蓋機器人、醫療及資料智慧。",
+  "technical_details": "醫療方案 AIMB-294、EPC-T5294 結合 Holoscan 與 MONAI 等 SDK。",
+  "strategic_analysis": "通用邊緣運算設備向垂直產業的軟硬體整合延伸。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Jetson Thor Edge AI 解決方案",
+      "publisher": "研華",
+      "url": "https://www.advantech.com/zh-tw/resources/news/advantech-unveils-edge-ai-solutions-accelerated-by-nvidia-jetson-thor-for-robotics-medical-ai-and-data-intelligence?tapeID=adv03XqAZf",
+      "published_date": "2025-10-22",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "advantech-technology-partnership-nvidia"
+  ],
+  "company_context": "研華提供工業與醫療運算平台；NVIDIA 提供 Jetson 及 AI SDK。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "advantech-mic-ai",
+  "company_id": "advantech",
+  "name": "MIC-AI",
+  "category_ids": [
+    "edge_ai",
+    "computer_vision"
+  ],
+  "description": "以 Jetson Orin 為基礎的工業邊緣運算系統系列。",
+  "features": [
+    "支援 GMSL 影像傳輸",
+    "支援機器人與車載視覺工作負載"
+  ],
+  "deployment": [
+    "edge",
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "MIC-AI 支援 GMSL",
+      "publisher": "研華",
+      "url": "https://www.advantech.com/en-us/resources/news/advantech-enhances-mic-ai-systems-powered-by-nvidia-jetson-orin-system-on-m",
+      "published_date": "2025-02-13",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

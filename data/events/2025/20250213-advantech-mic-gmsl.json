@@ -1,0 +1,33 @@
+{
+  "id": "20250213-advantech-mic-gmsl",
+  "title": "研華 MIC-AI 系統增加 GMSL 支援",
+  "event_date": "2025-02-13",
+  "published_date": "2025-02-13",
+  "event_type": "product_update",
+  "company_ids": [
+    "advantech",
+    "nvidia"
+  ],
+  "summary": "研華公告 MIC-711、MIC-713、MIC-732、MIC-733 等 Jetson Orin 系統支援 GMSL，面向自主移動機器人與車載應用。",
+  "technical_details": "GMSL 支援高速影像與感測資料傳輸，Jetson Orin 負責邊緣 AI 運算。",
+  "strategic_analysis": "工業邊緣 AI 平台的競爭除了算力，也包含相機及感測器整合。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "MIC-AI 支援 GMSL",
+      "publisher": "研華",
+      "url": "https://www.advantech.com/en-us/resources/news/advantech-enhances-mic-ai-systems-powered-by-nvidia-jetson-orin-system-on-m",
+      "published_date": "2025-02-13",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [
+    "advantech-mic-ai"
+  ],
+  "relationship_ids": [
+    "advantech-technology-partnership-nvidia"
+  ],
+  "company_context": "研華提供工業電腦；NVIDIA 提供 Jetson 運算模組。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "nvidia-dgx-spark",
+  "company_id": "nvidia",
+  "name": "DGX Spark",
+  "category_ids": [
+    "ai_pc",
+    "ai_infrastructure"
+  ],
+  "description": "個人 AI 超級電腦，搭載 GB10。",
+  "features": [
+    "本地模型原型設計",
+    "微調",
+    "推論"
+  ],
+  "deployment": [
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "DGX Spark 即將上市",
+      "publisher": "聯發科",
+      "url": "https://www.mediatek.com/zh-tw/press-room/newly-launched-nvidia-dgx-spark-features-gb10-superchip-co-designed-by-mediatek",
+      "published_date": "2025-10-14",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

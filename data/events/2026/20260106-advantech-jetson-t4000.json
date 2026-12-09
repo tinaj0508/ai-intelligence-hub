@@ -1,0 +1,31 @@
+{
+  "id": "20260106-advantech-jetson-t4000",
+  "title": "研華發表 Jetson T4000 AI Brain 平台",
+  "event_date": "2026-01-06",
+  "published_date": "2026-01-06",
+  "event_type": "product_launch",
+  "company_ids": [
+    "advantech",
+    "nvidia"
+  ],
+  "summary": "研華宣布以 Jetson T4000 支援工業機器人、醫療影像及其他實體 AI 工作負載。",
+  "technical_details": "結合 JetPack、CUDA、TensorRT 與 Holoscan；不同場景搭配 MONAI、Triton、Metropolis 等工具。",
+  "strategic_analysis": "工業 AI 平台逐步整合領域專用推論及裝置管理能力。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Jetson T4000 AI Brain Platform",
+      "publisher": "研華",
+      "url": "https://www.advantech.com/emt/resources/news/advantech-unveils-a-new-ai-brain-platform-powered-by-nvidia-jetson-t4000-to-scale-the-next-era-of-physical-intelligence",
+      "published_date": "2026-01-06",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "advantech-technology-partnership-nvidia"
+  ],
+  "company_context": "研華提供工業邊緣設備；NVIDIA 提供運算模組與 AI 軟體。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

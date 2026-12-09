@@ -1,0 +1,31 @@
+{
+  "id": "20250319-advantech-edge-llm",
+  "title": "研華展示 NVIDIA 加速的開源 LLM 邊緣部署平台",
+  "event_date": "2025-03-19",
+  "published_date": "2025-03-19",
+  "event_type": "product_update",
+  "company_ids": [
+    "advantech",
+    "nvidia"
+  ],
+  "summary": "研華公布面向開源 LLM 部署的邊緣運算平台，涵蓋不同工作負載所需的運算硬體。",
+  "technical_details": "平台包含使用 NVIDIA GPU 的工業運算系統；例如 SKY-602E3 配置 AMD EPYC 與兩張 RTX 4500 Ada。",
+  "strategic_analysis": "將工業電腦能力延伸到企業本地生成式 AI 的部署場景。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "NVIDIA 加速 Edge AI 平台部署開源 LLM",
+      "publisher": "研華",
+      "url": "https://www.advantech.com/emt/resources/news/nvidia%E5%8A%A9%E5%8A%9B%EF%BC%81%E7%A0%94%E8%8F%AF%E9%9D%A9%E6%96%B0%E9%96%8B%E6%BA%90ai%E6%A8%A1%E5%9E%8B%E9%83%A8%E7%BD%B2%E6%95%88%E7%8E%87",
+      "published_date": "2025-03-19",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "advantech-technology-partnership-nvidia"
+  ],
+  "company_context": "研華為工業運算設備供應商；NVIDIA 提供 GPU 與 AI 平台。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -5,7 +5,9 @@
   "relationship_type": "technology_partnership",
   "status": "announced",
   "event_ids": [
-    "20240319-mediatek-dimensity-auto"
+    "20240319-mediatek-dimensity-auto",
+    "20250106-mediatek-gb10",
+    "20251014-mediatek-dgx-spark"
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09"

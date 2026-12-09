@@ -1,0 +1,33 @@
+{
+  "id": "20250107-solomon-cumotion",
+  "title": "所羅門於 CES 展示 AccuPick 與 NVIDIA cuMotion",
+  "event_date": "2025-01-07",
+  "published_date": "2025-01-07",
+  "event_type": "product_update",
+  "company_ids": [
+    "solomon",
+    "nvidia"
+  ],
+  "summary": "所羅門宣布於 CES 2025 展示整合 Isaac Manipulator 的機器人創新技術。",
+  "technical_details": "AccuPick 使用 CUDA 加速的 cuMotion 函式庫進行運動規劃。",
+  "strategic_analysis": "延續先前合作，將運動規劃能力整合進既有取放產品。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "CES 2025 機器人技術展示",
+      "publisher": "所羅門",
+      "url": "https://www.solomon-3d.com/news-events/press-releases/solomon-advances-robotics-with-nvidia-isaac-at-ces-2025/",
+      "published_date": "2025-01-07",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [
+    "solomon-accupick"
+  ],
+  "relationship_ids": [
+    "solomon-technology-partnership-nvidia"
+  ],
+  "company_context": "所羅門提供 AI 3D 視覺與機器人整合；NVIDIA 提供加速運算函式庫。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

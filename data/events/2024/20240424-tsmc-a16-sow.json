@@ -1,0 +1,30 @@
+{
+  "id": "20240424-tsmc-a16-sow",
+  "title": "台積電發表 A16 與系統級晶圓技術",
+  "event_date": "2024-04-24",
+  "published_date": "2024-04-24",
+  "event_type": "research_milestone",
+  "company_ids": [
+    "tsmc"
+  ],
+  "summary": "台積電於北美技術論壇公開 A16 製程與 SoW 晶圓級整合技術，目標支援 AI 與高效能運算需求。",
+  "technical_details": "A16 採奈米片與背面電軌；SoW 著重晶圓層級整合。公告當時預計 A16 於 2026 年量產，並非本次已量產。",
+  "strategic_analysis": "先進製程與整合封裝共同成為大型 AI 系統的效能與功耗競爭要素。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "2024 北美技術論壇",
+      "publisher": "台積電",
+      "url": "https://pr.tsmc.com/chinese/news/3136",
+      "published_date": "2024-04-24",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [
+    "tsmc-a16"
+  ],
+  "relationship_ids": [],
+  "company_context": "台積電為晶圓代工與先進封裝供應商。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

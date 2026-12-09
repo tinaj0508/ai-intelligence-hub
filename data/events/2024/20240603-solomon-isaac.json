@@ -1,0 +1,33 @@
+{
+  "id": "20240603-solomon-isaac",
+  "title": "所羅門宣布整合 NVIDIA Isaac 機器人平台",
+  "event_date": "2024-06-03",
+  "published_date": "2024-06-03",
+  "event_type": "technology_partnership",
+  "company_ids": [
+    "solomon",
+    "nvidia"
+  ],
+  "summary": "所羅門於 COMPUTEX 公布與 NVIDIA 合作，把 Isaac 技術導入 3D 視覺與機器人控制產品。",
+  "technical_details": "AccuPick 辨識物件，Isaac ROS 的 Manipulator 加速函式庫輔助取放路徑規劃。",
+  "strategic_analysis": "視覺辨識與運動規劃的整合有機會縮短工業機器人導入流程。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "COMPUTEX 2024 NVIDIA Isaac 合作",
+      "publisher": "所羅門",
+      "url": "https://www.solomon-3d.com/news-events/press-releases/solomon-nvidia-isaac-robotics-computex-2024/",
+      "published_date": "2024-06-03",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [
+    "solomon-accupick"
+  ],
+  "relationship_ids": [
+    "solomon-technology-partnership-nvidia"
+  ],
+  "company_context": "所羅門為工業視覺及機器人方案商；NVIDIA 提供加速運算及 Isaac 平台。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

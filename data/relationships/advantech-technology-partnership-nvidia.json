@@ -1,0 +1,16 @@
+{
+  "id": "advantech-technology-partnership-nvidia",
+  "source_company_id": "advantech",
+  "target_company_id": "nvidia",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20240603-advantech-factory-safety",
+    "20250213-advantech-mic-gmsl",
+    "20250319-advantech-edge-llm",
+    "20251022-advantech-jetson-thor",
+    "20260106-advantech-jetson-t4000"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

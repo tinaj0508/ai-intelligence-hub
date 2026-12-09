@@ -1,0 +1,28 @@
+{
+  "id": "gss-vital-crm-ai-copilot",
+  "company_id": "gss",
+  "name": "Vital CRM AI Copilot",
+  "category_ids": [
+    "ai_agent",
+    "vertical_ai_application"
+  ],
+  "description": "企業 CRM 的 LLM 輔助模組，利用內部知識與客戶歷史資料提供業務及客服建議。",
+  "features": [
+    "提案草稿",
+    "客服回覆草稿"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "Vital CRM AI Copilot 發表",
+      "publisher": "叡揚資訊",
+      "url": "https://www.gss.com.tw/focus/news-center/4377-20250617-1-AICopilot",
+      "published_date": "2025-06-18",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

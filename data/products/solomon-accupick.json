@@ -1,0 +1,35 @@
+{
+  "id": "solomon-accupick",
+  "company_id": "solomon",
+  "name": "AccuPick",
+  "category_ids": [
+    "robotics",
+    "computer_vision"
+  ],
+  "description": "3D 視覺結合機器人控制的料箱取放方案。",
+  "features": [
+    "物件辨識",
+    "取放路徑規劃"
+  ],
+  "deployment": [
+    "edge"
+  ],
+  "sources": [
+    {
+      "title": "COMPUTEX 2024 NVIDIA Isaac 合作",
+      "publisher": "所羅門",
+      "url": "https://www.solomon-3d.com/news-events/press-releases/solomon-nvidia-isaac-robotics-computex-2024/",
+      "published_date": "2024-06-03",
+      "source_type": "press_release"
+    },
+    {
+      "title": "CES 2025 機器人技術展示",
+      "publisher": "所羅門",
+      "url": "https://www.solomon-3d.com/news-events/press-releases/solomon-advances-robotics-with-nvidia-isaac-at-ces-2025/",
+      "published_date": "2025-01-07",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

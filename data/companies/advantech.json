@@ -1,0 +1,38 @@
+{
+  "id": "advantech",
+  "name_zh": "研華",
+  "name_en": "Advantech",
+  "stock_code": "2395",
+  "exchange": "TWSE",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "smart_manufacturing",
+    "electronics_components"
+  ],
+  "description": "工業電腦、物聯網及邊緣運算平台供應商，營運總部位於台北內湖。",
+  "website": "https://www.advantech.com/",
+  "sources": [
+    {
+      "title": "公司治理與營運總部",
+      "publisher": "研華",
+      "url": "https://esg.advantech.com/zh-tw/operation-and-governance/corporate-operations-and-governance",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "工廠生成式 AI 安全方案",
+      "publisher": "研華",
+      "url": "https://www.advantech.com/en-us/resources/news/advantech-builds-ai-safety-solution-for-its-factory-with-nvidia-jetson-platform-services-and-generative-ai",
+      "published_date": "2024-06-03",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "20250106-mediatek-gb10",
+  "title": "聯發科與 NVIDIA 共同設計 GB10 超級晶片",
+  "event_date": "2025-01-06",
+  "published_date": "2025-01-06",
+  "event_type": "technology_partnership",
+  "company_ids": [
+    "mediatek",
+    "nvidia"
+  ],
+  "summary": "雙方宣布合作設計 GB10 Grace Blackwell 超級晶片，供 Project DIGITS 個人 AI 超級電腦採用。",
+  "technical_details": "聯發科提供 Arm SoC 設計與 CPU 能效專長，結合 NVIDIA 加速運算技術。",
+  "strategic_analysis": "聯發科從消費與車載 SoC 延伸到個人 AI 運算平台。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "聯發科與 NVIDIA 共同設計 GB10",
+      "publisher": "聯發科",
+      "url": "https://www.mediatek.com/zh-tw/press-room/mediatek-collaborates-with-nvidia-on-the-new-nvidia-gb10-grace-blackwell-superchip-powering-the-nvidia-project-digits-personal-ai-supercomputer",
+      "published_date": "2025-01-06",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [
+    "nvidia-gb10"
+  ],
+  "relationship_ids": [
+    "mediatek-technology-partnership-nvidia"
+  ],
+  "company_context": "聯發科為台灣 IC 設計商；NVIDIA 為美國 GPU 與加速運算平台商。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

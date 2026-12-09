@@ -1,0 +1,30 @@
+{
+  "id": "20250618-gss-vital-crm-copilot",
+  "title": "叡揚資訊發表 Vital CRM AI Copilot",
+  "event_date": null,
+  "published_date": "2025-06-18",
+  "event_type": "product_launch",
+  "company_ids": [
+    "gss"
+  ],
+  "summary": "叡揚於未來商務展公開 Vital CRM 的 AI Copilot 模組，供業務、客服及行銷人員使用。",
+  "technical_details": "使用 LLM 及內部知識庫、成交與歷史紀錄，生成提案或客服回覆草稿；模型名稱與部署細節未確認。",
+  "strategic_analysis": "既有 CRM 資料與工作流程形成企業 AI 的應用入口。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Vital CRM AI Copilot 發表",
+      "publisher": "叡揚資訊",
+      "url": "https://www.gss.com.tw/focus/news-center/4377-20250617-1-AICopilot",
+      "published_date": "2025-06-18",
+      "source_type": "press_release"
+    }
+  ],
+  "product_ids": [
+    "gss-vital-crm-ai-copilot"
+  ],
+  "relationship_ids": [],
+  "company_context": "叡揚為企業軟體及雲端服務商。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}
