@@ -17,11 +17,9 @@ const NAV = [
 
 function Logo() {
   return (
-    <svg viewBox="0 0 64 64" width="26" height="26" aria-hidden>
-      <rect width="64" height="64" rx="14" fill="var(--surface-3)" />
-      <circle cx="32" cy="32" r="17" fill="none" stroke="var(--accent)" strokeWidth="3" />
-      <path d="M15 32h34M32 15c6 5 6 29 0 34M32 15c-6 5-6 29 0 34" fill="none" stroke="var(--accent)" strokeWidth="2.2" opacity=".7" />
-      <circle cx="41" cy="24" r="4" fill="var(--accent-2)" />
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden>
+      <rect x="1" y="1" width="22" height="22" rx="3" fill="none" stroke="var(--accent)" strokeWidth="1.6" />
+      <path d="M6 17V9M10.5 17V6M15 17v-5M19 17v-8" stroke="var(--accent)" strokeWidth="1.8" strokeLinecap="square" />
     </svg>
   )
 }
@@ -40,21 +38,21 @@ export function Layout() {
         跳到主要內容
       </a>
       {idx.db.manifest.demo && <DemoBanner />}
-      <header className="sticky top-0 z-40 border-b border-line bg-bg/85 backdrop-blur-md">
+      <header className="sticky top-0 z-40 border-b border-line bg-bg">
         <div className="mx-auto flex h-14 max-w-[1600px] items-center gap-4 px-4 lg:px-6">
-          <Link to="/" className="flex shrink-0 items-center gap-2 font-semibold tracking-tight">
+          <Link to="/" className="flex shrink-0 items-center gap-2 text-[15px] font-semibold">
             <Logo />
             <span className="hidden sm:inline">{site.name}</span>
             <span className="sm:hidden">{site.short_name}</span>
           </Link>
-          <nav aria-label="主要導覽" className="hidden items-center gap-1 md:flex">
+          <nav aria-label="主要導覽" className="ml-4 hidden h-full items-stretch gap-5 md:flex">
             {NAV.map((n) => (
               <NavLink
                 key={n.to}
                 to={n.to}
                 end={n.end}
                 className={({ isActive }) =>
-                  `rounded-lg px-3 py-1.5 text-sm transition-colors ${isActive ? 'bg-accent-soft text-accent' : 'text-muted hover:text-ink'}`
+                  `flex items-center border-b-2 pt-0.5 text-sm transition-colors ${isActive ? 'border-accent text-ink' : 'border-transparent text-muted hover:text-ink'}`
                 }
               >
                 {n.label}
@@ -65,13 +63,13 @@ export function Layout() {
             <div className="hidden w-full max-w-md sm:block">
               <HeaderSearch />
             </div>
-            <Link to="/search" className="rounded-lg p-2 text-muted hover:text-ink sm:hidden" aria-label="搜尋">
+            <Link to="/search" className="rounded-md p-2 text-muted hover:text-ink sm:hidden" aria-label="搜尋">
               <Search size={18} />
             </Link>
             <button
               type="button"
               onClick={toggle}
-              className="rounded-lg p-2 text-muted hover:bg-surface-2 hover:text-ink"
+              className="rounded-md p-2 text-muted hover:bg-surface-2 hover:text-ink"
               aria-label={theme === 'dark' ? '切換為淺色模式' : '切換為深色模式'}
             >
               {theme === 'dark' ? <Sun size={18} /> : <Moon size={18} />}
@@ -80,7 +78,7 @@ export function Layout() {
         </div>
       </header>
 
-      <main id="main" className="mx-auto w-full max-w-[1600px] flex-1 px-4 pt-4 pb-24 md:pb-10 lg:px-6">
+      <main id="main" className="mx-auto w-full max-w-[1600px] flex-1 px-4 pt-5 pb-24 md:pb-12 lg:px-6">
         <Outlet />
       </main>
 
@@ -98,15 +96,15 @@ export function Layout() {
       </footer>
 
       {/* mobile bottom navigation */}
-      <nav aria-label="行動版導覽" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-line bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden">
+      <nav aria-label="行動版導覽" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t border-line bg-bg pb-[env(safe-area-inset-bottom)] md:hidden">
         {NAV.map((n) => (
           <NavLink
             key={n.to}
             to={n.to}
             end={n.end}
-            className={({ isActive }) => `flex flex-col items-center gap-0.5 py-2 text-[11px] ${isActive ? 'text-accent' : 'text-muted'}`}
+            className={({ isActive }) => `flex h-14 flex-col items-center justify-center gap-0.5 text-[11px] ${isActive ? 'text-accent' : 'text-muted'}`}
           >
-            <n.icon size={19} aria-hidden />
+            <n.icon size={18} strokeWidth={1.75} aria-hidden />
             {n.label}
           </NavLink>
         ))}

@@ -21,16 +21,16 @@ export function ProductPage() {
       <Link to="/products" className="inline-flex items-center gap-1 text-sm text-muted hover:text-ink">
         <ArrowLeft size={14} /> AI 產品圖鑑
       </Link>
-      <header className="card p-5 sm:p-6">
+      <header className="border-b border-line pb-5">
         {co && (
           <Link to={`/companies/${co.id}`} className="text-sm text-accent hover:underline">
             {companyDisplayName(co)}
           </Link>
         )}
-        <h1 className="mt-1 text-2xl font-semibold tracking-tight">{p.name}</h1>
+        <h1 className="mt-1 text-2xl font-semibold">{p.name}</h1>
         <div className="mt-2 flex flex-wrap gap-1.5">
           {p.category_ids.map((c) => (
-            <Link key={c} to={`/products?category=${c}`} className="rounded-md bg-surface-2 px-2 py-0.5 text-xs text-muted hover:text-accent">
+            <Link key={c} to={`/products?category=${c}`} className="rounded-sm border border-line px-1.5 py-px text-xs text-muted hover:border-accent hover:text-ink">
               {idx.productCategory.get(c)?.name_zh ?? c}
             </Link>
           ))}
@@ -43,7 +43,7 @@ export function ProductPage() {
         )}
       </header>
 
-      <section className="card p-5 sm:p-6">
+      <section>
         <SectionTitle>產品規格與定位</SectionTitle>
         <dl className="grid gap-x-6 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
           <Field label="解決的企業問題" unknown={!list(p.problems_solved)}>{list(p.problems_solved)}</Field>
@@ -81,7 +81,7 @@ export function ProductPage() {
           </Field>
         </dl>
         {p.architecture && (
-          <div className="mt-5 rounded-xl bg-surface-2 p-4">
+          <div className="mt-5 border-l-2 border-line pl-4">
             <div className="mb-1 text-xs font-semibold text-faint">技術架構</div>
             <p className="prose-text text-sm leading-relaxed">{p.architecture}</p>
           </div>
@@ -91,7 +91,7 @@ export function ProductPage() {
       {(p.images?.length ?? 0) > 0 && (
         <div className="grid gap-3 sm:grid-cols-2">
           {p.images!.filter((img) => safeUrl(img.url)).map((img) => (
-            <figure key={img.url} className="card m-0 overflow-hidden">
+            <figure key={img.url} className="m-0 overflow-hidden border border-line">
               <img src={img.url} alt={img.alt} loading="lazy" referrerPolicy="no-referrer" className="w-full bg-surface-2 object-contain" />
               <figcaption className="px-3 py-2 text-xs text-faint">{img.alt} · 來源：<SafeLink href={img.source_url} className="text-accent">{img.credit}</SafeLink></figcaption>
             </figure>
@@ -99,7 +99,7 @@ export function ProductPage() {
         </div>
       )}
 
-      <section className="card p-5 sm:p-6">
+      <section>
         <SectionTitle>相關新聞與歷史事件</SectionTitle>
         {events.length === 0 ? (
           <p className="text-sm text-faint">尚無相關事件。</p>
@@ -116,7 +116,7 @@ export function ProductPage() {
         )}
       </section>
 
-      <section className="card p-5 sm:p-6">
+      <section>
         <SectionTitle>資料來源</SectionTitle>
         <SourceList sources={p.sources} />
         <p className="mt-4 text-xs text-faint">最後更新 {fmtDate(p.updated_at)} · ID <code className="font-mono">{p.id}</code></p>

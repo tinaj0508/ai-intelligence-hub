@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { CalendarDays, ChevronLeft, ChevronRight, Newspaper } from 'lucide-react'
+import { ChevronLeft, ChevronRight } from 'lucide-react'
 import { useData } from '../../lib/db'
 import { fmtDateLong } from '../../lib/format'
 import { EventCard } from '../../components/EventCard'
@@ -14,19 +14,18 @@ export function DailyRail() {
   const brief = idx.db.daily[i]
 
   return (
-    <section aria-labelledby="daily-title" className="card flex min-h-0 flex-col">
-      <header className="border-b border-line p-4 pb-3">
+    <section aria-labelledby="daily-title" className="flex h-full min-h-0 flex-col">
+      <header className="border-b border-line pb-2">
         <div className="flex items-center gap-2">
-          <Newspaper size={18} className="text-accent" aria-hidden />
-          <h2 id="daily-title" className="font-semibold">
+          <h2 id="daily-title" className="text-[15px] font-semibold tracking-wide">
             每日情報
           </h2>
-          <Link to={brief ? `/daily/${brief.date}` : '/daily'} className="ml-auto text-xs text-accent hover:underline">
+          <Link to={brief ? `/daily/${brief.date}` : '/daily'} className="link ml-auto text-xs">
             歷史回顧
           </Link>
         </div>
         {brief && (
-          <div className="mt-3 flex items-center gap-1">
+          <div className="mt-2 flex items-center gap-1 border border-line">
             <button
               type="button"
               className="rounded-md p-1 text-muted hover:bg-surface-2 hover:text-ink disabled:opacity-30"
@@ -37,10 +36,9 @@ export function DailyRail() {
               <ChevronLeft size={18} />
             </button>
             <label className="relative flex flex-1 items-center justify-center gap-1.5 text-sm">
-              <CalendarDays size={14} className="text-faint" aria-hidden />
               <span className="sr-only">選擇日報日期</span>
               <select
-                className="cursor-pointer appearance-none bg-transparent text-center font-medium text-ink focus:outline-none"
+                className="num cursor-pointer appearance-none bg-transparent py-1 text-center text-sm font-medium text-ink focus:outline-none"
                 value={brief.date}
                 onChange={(e) => setI(dates.indexOf(e.target.value))}
               >
@@ -63,15 +61,17 @@ export function DailyRail() {
           </div>
         )}
       </header>
-      <div className="scrollbar-thin min-h-0 flex-1 space-y-2.5 overflow-y-auto p-3">
-        {!brief && <EmptyState title="尚未發布每日情報">日報資料匯入後會自動顯示於此。</EmptyState>}
+      <div className="scrollbar-thin min-h-0 flex-1 overflow-y-auto">
+        {!brief && <div className="pt-3"><EmptyState title="尚未發布每日情報">日報資料匯入後會自動顯示於此。</EmptyState></div>}
         {brief && (
           <>
-            <p className="px-1 text-sm leading-relaxed text-muted">{brief.summary}</p>
+            <p className="border-b border-line-soft py-3 text-sm leading-relaxed text-muted">{brief.summary}</p>
+            <div className="divide-y divide-line-soft">
             {brief.event_ids.map((id, n) => {
               const e = idx.event.get(id)
               return e ? <EventCard key={id} event={e} rank={n + 1} /> : null
             })}
+            </div>
           </>
         )}
       </div>

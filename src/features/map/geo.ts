@@ -95,22 +95,63 @@ export interface Placement {
 }
 
 export const PRECISION_LABEL: Record<Precision, string> = {
-  exact: '已查證座標',
-  admin: '縣市層級位置',
-  country: '國家層級位置',
+  exact: '總公司位置（已查證座標）',
+  admin: '概略位置（縣市代表點）',
+  country: '概略位置（國家代表點）',
+}
+
+/** Is this company's HQ in Taiwan with a recognised county/city? */
+export function twCounty(c: Company): string | null {
+  const hq = c.headquarters
+  if (hq.country_code !== 'TW' || !hq.admin_area) return null
+  return countyFeature(hq.admin_area) ? normalizeCounty(hq.admin_area) : null
 }
 
 /**
- * Where to draw a company. Never invents coordinates: uses verified coordinates when present,
- * otherwise the centroid of its county (Taiwan map) or country.
+ * Where to draw a company. Never invents coordinates.
+ *  1. verified HQ coordinates → exact position
+ *  2. Taiwan county only     → county representative point (approximate)
+ *  3. country only           → Taiwan map: not drawn (listed as "location unconfirmed");
+ *                              world map: country representative point (approximate)
  */
 export function placeCompany(c: Company, map: 'world' | 'taiwan'): Placement | null {
   const hq = c.headquarters
   if (hq.coordinates) return { lngLat: [hq.coordinates.lng, hq.coordinates.lat], precision: 'exact' }
-  if (map === 'taiwan' && hq.country_code === 'TW' && hq.admin_area) {
-    const a = countyAnchor(hq.admin_area)
+  const county = twCounty(c)
+  if (county) {
+    const a = countyAnchor(county)
     if (a) return { lngLat: a, precision: 'admin' }
   }
+  if (map === 'taiwan') return null
   const a = countryAnchor(hq.country_code)
   return a ? { lngLat: a, precision: 'country' } : null
 }
+
+export { hqLabel } from '../../lib/format'
+
+/** Main-polygon feature (drops far-off islands) — used for label points and region bounds. */
+export function mainPolygonFeature(f: Feature<Geometry>): Feature<Geometry> {
+  const g = f.geometry
+  if (g?.type !== 'MultiPolygon') return f
+  let best: Polygon | null = null
+  let bestA = -1
+  for (const coords of (g as MultiPolygon).coordinates) {
+    const p: Polygon = { type: 'Polygon', coordinates: coords }
+    const a = geoArea(p)
+    if (a > bestA) {
+      bestA = a
+      best = p
+    }
+  }
+  return best ? { ...f, geometry: best } : f
+}
+
+/** Region presets for quick zoom on the Taiwan map. */
+export const TW_REGIONS: { id: string; label: string; counties: string[] }[] = [
+  { id: 'north', label: '北北基桃', counties: ['台北市', '新北市', '基隆市', '桃園市'] },
+  { id: 'hsinchu', label: '竹竹苗', counties: ['新竹市', '新竹縣', '苗栗縣'] },
+  { id: 'central', label: '中彰投', counties: ['台中市', '彰化縣', '南投縣'] },
+  { id: 'yunchianan', label: '雲嘉南', counties: ['雲林縣', '嘉義市', '嘉義縣', '台南市'] },
+  { id: 'kaoping', label: '高屏', counties: ['高雄市', '屏東縣'] },
+  { id: 'east', label: '宜花東', counties: ['宜蘭縣', '花蓮縣', '台東縣'] },
+]

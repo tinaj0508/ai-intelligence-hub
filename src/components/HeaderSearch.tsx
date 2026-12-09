@@ -73,11 +73,11 @@ export function HeaderSearch() {
           aria-expanded={open && results.length > 0}
           aria-controls="global-search-results"
           aria-activedescendant={open && results[active] ? `gsr-${active}` : undefined}
-          className="h-9 w-full rounded-lg border border-line bg-surface-2 pr-3 pl-9 text-sm text-ink placeholder:text-faint focus:border-accent focus:outline-none"
+          className="h-9 w-full rounded-md border border-line bg-surface pr-3 pl-9 text-sm text-ink placeholder:text-faint focus:border-accent focus:outline-none"
         />
       </form>
       {open && q.trim() && (
-        <ul id="global-search-results" role="listbox" className="absolute inset-x-0 top-full z-50 mt-1.5 max-h-[60vh] overflow-y-auto rounded-xl border border-line bg-surface p-1 shadow-xl">
+        <ul id="global-search-results" role="listbox" style={{ boxShadow: 'var(--shadow-pop)' }} className="absolute inset-x-0 top-full z-50 mt-1 max-h-[60vh] overflow-y-auto rounded-md border border-line bg-surface p-1">
           {results.length === 0 && <li className="px-3 py-2.5 text-sm text-faint">找不到符合「{q}」的資料</li>}
           {results.map((r, i) => (
             <li
@@ -90,7 +90,7 @@ export function HeaderSearch() {
                 e.preventDefault()
                 go(r.href)
               }}
-              className={`flex cursor-pointer items-center gap-2 rounded-lg px-3 py-2 ${i === active ? 'bg-surface-2' : ''}`}
+              className={`flex cursor-pointer items-center gap-2 rounded-md px-3 py-2 ${i === active ? 'bg-surface-2' : ''}`}
             >
               <span className="w-16 shrink-0 text-[11px] text-faint">{KIND_LABEL[r.kind]}</span>
               <span className="min-w-0">

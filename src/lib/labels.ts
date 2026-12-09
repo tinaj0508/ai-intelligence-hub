@@ -34,13 +34,13 @@ export const EVENT_FAMILY: Record<EventType, EventFamily> = {
   ai_infrastructure: 'deployment',
   other: 'other',
 }
-/** Tailwind classes per family (works in both themes). */
-export const FAMILY_STYLE: Record<EventFamily, { dot: string; badge: string; label: string }> = {
-  product: { dot: 'bg-cyan-400', badge: 'bg-cyan-500/10 text-cyan-700 dark:text-cyan-300 ring-cyan-500/30', label: '產品' },
-  capital: { dot: 'bg-amber-400', badge: 'bg-amber-500/10 text-amber-700 dark:text-amber-300 ring-amber-500/30', label: '資本' },
-  partnership: { dot: 'bg-violet-400', badge: 'bg-violet-500/10 text-violet-700 dark:text-violet-300 ring-violet-500/30', label: '合作' },
-  deployment: { dot: 'bg-emerald-400', badge: 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 ring-emerald-500/30', label: '導入／基礎設施' },
-  other: { dot: 'bg-slate-400', badge: 'bg-slate-500/10 text-slate-700 dark:text-slate-300 ring-slate-500/30', label: '其他' },
+/** Colour token + label per event family (desaturated, theme-aware via CSS variables). */
+export const FAMILY_STYLE: Record<EventFamily, { color: string; label: string }> = {
+  product: { color: 'var(--fam-product)', label: '產品' },
+  capital: { color: 'var(--fam-capital)', label: '資本' },
+  partnership: { color: 'var(--fam-partnership)', label: '合作' },
+  deployment: { color: 'var(--fam-deployment)', label: '導入／基礎設施' },
+  other: { color: 'var(--fam-other)', label: '其他' },
 }
 
 export const STATUS_LABEL: Record<Status, string> = {

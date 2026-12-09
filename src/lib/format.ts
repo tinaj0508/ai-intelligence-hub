@@ -65,3 +65,12 @@ export function hostOf(url: string): string {
     return url
   }
 }
+
+/** Human-readable HQ location, e.g. "台灣 · 臺北市". */
+export function hqLabel(c: { headquarters: { country_code: string; admin_area?: string | null; city?: string | null } }, cn: (cc: string) => string = countryName): string {
+  const hq = c.headquarters
+  return [cn(hq.country_code), hq.admin_area, hq.city]
+    .filter(Boolean)
+    .filter((v, i, a) => a.indexOf(v) === i)
+    .join(' · ')
+}

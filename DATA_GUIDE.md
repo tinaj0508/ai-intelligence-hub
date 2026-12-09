@@ -42,7 +42,8 @@ data/
 | 金額 | `amount`（數字，原始單位，例如 1200 萬美元 → `12000000`）＋ `currency`（ISO 4217，例如 `USD`、`TWD`）。兩者必須同時有值或同時為 `null`。 |
 | 國家 | ISO 3166-1 alpha-2，例如 `TW`、`US`、`JP`。 |
 | 台灣縣市 | `headquarters.admin_area` 填正式縣市名，例如 `臺北市`、`新竹縣`、`新竹市`（「臺」或「台」皆可）。縣市名稱錯誤會驗證失敗。 |
-| 座標 | 只有在有來源可查證時才填 `{ "lat": 25.03, "lng": 121.56 }`；否則 `null`，網站會以縣市或國家中心顯示並標示精度。 |
+| 座標 | 只有在有來源可查證「總公司」位置時才填 `{ "lat": 25.03, "lng": 121.56 }`（不可用工廠、分公司座標）；否則 `null`。 |
+| 地圖顯示規則 | 有座標 → 顯示於實際位置；只有縣市 → 顯示於縣市代表點並標示「概略位置」；台灣企業只有國家 → **不畫在台灣地圖上**，列入「所在地尚未確認」清單（世界地圖仍以國家代表點顯示）。補上 `admin_area` 後重新部署即會出現在對應縣市。 |
 | `created_at` / `updated_at` | 使用 `npm run ingest` 時會自動填寫，可省略。手動編輯檔案時請自行更新 `updated_at`。 |
 | 來源 `sources[]` | `{ title, publisher, url, published_date, source_type }`；`source_type`：`official`、`press_release`、`news`、`regulatory_filing`、`analyst_report`、`other`。 |
 | 圖片 `images[]` / `logo` | 只能使用有合法來源的圖片：`{ url, alt, credit, source_url, license }`。不確定授權就不要放。 |

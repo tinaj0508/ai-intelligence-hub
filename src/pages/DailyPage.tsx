@@ -25,9 +25,9 @@ export function DailyPage() {
   return (
     <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1fr)_260px]">
       <div className="min-w-0 space-y-4">
-        <header className="card p-5">
+        <header className="border-b border-line pb-4">
           <p className="text-xs font-medium tracking-wide text-accent">每日情報 · {brief.event_ids.length} 則</p>
-          <h1 className="mt-1 text-2xl font-semibold tracking-tight">{brief.title ?? `${fmtDateLong(brief.date)} AI 產業日報`}</h1>
+          <h1 className="mt-1 text-2xl font-semibold">{brief.title ?? `${fmtDateLong(brief.date)} AI 產業日報`}</h1>
           {brief.title && <p className="text-sm text-muted">{fmtDateLong(brief.date)}</p>}
           <p className="prose-text mt-3 leading-relaxed">{brief.summary}</p>
           <div className="mt-4 flex justify-between text-sm">
@@ -57,13 +57,13 @@ export function DailyPage() {
       </div>
       <aside aria-label="日報歷史" className="lg:sticky lg:top-[4.5rem] lg:self-start">
         <h2 className="mb-2 text-sm font-semibold text-muted">歷史回顧</h2>
-        <ul className="scrollbar-thin card max-h-[70vh] divide-y divide-line overflow-y-auto">
+        <ul className="scrollbar-thin max-h-[70vh] divide-y divide-line-soft overflow-y-auto border-y border-line">
           {all.map((d) => (
             <li key={d.date}>
               <Link
                 to={`/daily/${d.date}`}
                 aria-current={d.date === brief.date ? 'page' : undefined}
-                className={`flex items-center justify-between px-3 py-2 text-sm ${d.date === brief.date ? 'bg-accent-soft text-accent' : 'hover:bg-surface-2'}`}
+                className={`flex items-center justify-between px-3 py-2 text-sm ${d.date === brief.date ? 'bg-accent-soft text-ink' : 'text-muted hover:bg-surface-2 hover:text-ink'}`}
               >
                 <span className="font-mono">{fmtDate(d.date)}</span>
                 <span className="text-xs text-faint">{d.event_ids.length} 則</span>

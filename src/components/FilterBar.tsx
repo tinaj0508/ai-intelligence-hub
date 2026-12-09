@@ -6,8 +6,7 @@ import { countryName } from '../lib/format'
 import { EMPTY_FILTERS, hasFilters, type CompanyFilters } from '../lib/filters'
 import type { CompanyType } from '../types/data'
 
-const selectCls =
-  'h-9 min-w-0 rounded-lg border border-line bg-surface-2 px-2.5 text-sm text-ink focus:border-accent focus:outline-none'
+const selectCls = 'field h-8 w-full text-sm'
 
 export function FilterBar({ value, onChange, compact }: { value: CompanyFilters; onChange: (f: CompanyFilters) => void; compact?: boolean }) {
   const idx = useData()
@@ -74,7 +73,7 @@ export function FilterBar({ value, onChange, compact }: { value: CompanyFilters;
           <button
             type="button"
             onClick={() => onChange(EMPTY_FILTERS)}
-            className="inline-flex h-9 shrink-0 items-center gap-1 rounded-lg border border-line px-2.5 text-sm text-muted hover:text-ink"
+            className="inline-flex h-8 shrink-0 items-center gap-1 rounded-md border border-line px-2 text-sm text-muted hover:text-ink"
             aria-label="清除篩選"
           >
             <X size={14} />

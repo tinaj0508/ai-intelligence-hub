@@ -10,6 +10,7 @@ import type {
   ProductCategory,
   Relationship,
 } from '../types/data'
+import { mutedColor } from '../utils/color'
 
 export interface DataIndex {
   db: Database
@@ -28,8 +29,10 @@ export interface DataIndex {
   dailyByEvent: Map<string, string[]>
   /** product category ids offered by each company (for "technology" filtering) */
   techByCompany: Map<string, Set<string>>
-  /** marker colour of a company = colour of its first industry's group */
+  /** marker colour of a company = (muted) colour of its first industry's group */
   companyColor: (c: Company) => string
+  /** muted display colour of an industry group */
+  groupColor: (groupId: string) => string
 }
 
 type State = { status: 'loading' } | { status: 'error'; message: string } | { status: 'ready'; data: DataIndex }
@@ -74,9 +77,13 @@ export function buildIndex(db: Database): DataIndex {
   const dailyByEvent = new Map<string, string[]>()
   for (const d of db.daily) for (const id of d.event_ids) push(dailyByEvent, id, d.date)
 
+  const groupColor = (groupId: string) => {
+    const g = group.get(groupId)
+    return g ? mutedColor(g.color) : 'var(--fam-other)'
+  }
   const companyColor = (c: Company) => {
     const ind = industry.get(c.industry_ids[0])
-    return (ind && group.get(ind.group_id)?.color) ?? '#94a3b8'
+    return ind ? groupColor(ind.group_id) : 'var(--fam-other)'
   }
 
   return {
@@ -96,6 +103,7 @@ export function buildIndex(db: Database): DataIndex {
     dailyByEvent,
     techByCompany,
     companyColor,
+    groupColor,
   }
 }
 

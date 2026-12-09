@@ -9,10 +9,10 @@ export function AboutPage() {
   return (
     <article className="mx-auto max-w-3xl space-y-5">
       <header>
-        <h1 className="text-2xl font-semibold tracking-tight">關於 {site.name}</h1>
+        <h1 className="text-xl font-semibold">關於 {site.name}</h1>
         <p className="mt-1 text-muted">{site.description}</p>
       </header>
-      <section className="card space-y-3 p-5 text-sm leading-relaxed">
+      <section className="border-t border-line pt-5 space-y-3 text-sm leading-relaxed">
         <h2 className="text-base font-semibold">資料原則</h2>
         <ul className="list-disc space-y-1.5 pl-5">
           <li>每一則事件、企業關係與產品資料都附原始來源連結；沒有來源的資訊不會收錄。</li>
@@ -23,7 +23,7 @@ export function AboutPage() {
           <li>同一事件只有一筆資料，每日情報、企業時間軸、產品頁與企業關係皆引用同一筆事件。</li>
         </ul>
       </section>
-      <section className="card space-y-3 p-5 text-sm leading-relaxed">
+      <section className="border-t border-line pt-5 space-y-3 text-sm leading-relaxed">
         <h2 className="text-base font-semibold">安全與隱私</h2>
         <ul className="list-disc space-y-1.5 pl-5">
           <li>本站為純靜態網站，不串接任何 AI／LLM API，訪客無法觸發 AI 研究、生成新聞或寫入資料。</li>
@@ -32,7 +32,7 @@ export function AboutPage() {
           <li>資料由管理者於私人環境研究、驗證後提交，並經自動化驗證才部署。</li>
         </ul>
       </section>
-      <section className="card p-5 text-sm">
+      <section className="border-t border-line pt-5 text-sm">
         <h2 className="mb-2 text-base font-semibold">資料版本</h2>
         <dl className="grid grid-cols-2 gap-y-1.5 sm:grid-cols-3">
           <dt className="text-faint">資料更新</dt>
