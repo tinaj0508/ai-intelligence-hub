@@ -262,6 +262,18 @@ export function validateRepo(repo: Repo, opts: ValidateOptions): Issue[] {
     checkChain(file, p.chain_category_ids)
     p.competitor_product_ids?.forEach((id) => products.has(id) || missing(file, '競品', id))
     p.models?.forEach((m) => m.provider_company_id && !companies.has(m.provider_company_id) && missing(file, '模型供應商公司', m.provider_company_id))
+    for (const f of p.not_applicable_fields ?? []) {
+      const v = (p as unknown as Record<string, unknown>)[f]
+      if (Array.isArray(v) ? v.length > 0 : v != null)
+        err(file, `not_applicable_fields 把「${f}」標為不適用，但此欄位仍有資料；請擇一（不適用就清空，有資料就移除標記）`)
+      if (f === 'technical_principle' && p.technical_principle_basis != null)
+        err(file, 'technical_principle 標為不適用時，technical_principle_basis 應為 null')
+    }
+    if (p.technical_principle && !p.technical_principle_basis)
+      warn(file, '已填 technical_principle，建議同時填 technical_principle_basis（official／mixed／general）標明依據')
+    if (p.workflow_steps?.length === 1) warn(file, 'workflow_steps 只有 1 步，產品頁不會顯示流程圖（至少需要 2 步）')
+    if (p.feature_details?.length && new Set(p.feature_details.map((f) => f.name.trim())).size !== p.feature_details.length)
+      err(file, 'feature_details 有重複的功能名稱')
   }
 
   const allEvents = repo.events.map((e) => e.record)

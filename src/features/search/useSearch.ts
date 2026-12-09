@@ -2,6 +2,7 @@ import { useMemo } from 'react'
 import Fuse from 'fuse.js'
 import { useData, type DataIndex } from '../../lib/db'
 import { countryName } from '../../lib/format'
+import { productSearchText } from '../../lib/product'
 
 export type SearchKind = 'company' | 'product' | 'event' | 'chain'
 export interface SearchDoc {
@@ -66,7 +67,7 @@ function buildDocs(idx: DataIndex): SearchDoc[] {
       id: p.id,
       title: p.name,
       subtitle: co ? (co.name_zh ?? co.name_en) : '',
-      text: [p.description, ...(p.features ?? []), ...(p.use_cases ?? [])].filter(Boolean).join(' '),
+      text: productSearchText(p),
       keys: [p.name, ...(p.aliases ?? []), ...p.category_ids.map((c) => idx.productCategory.get(c)?.name_zh), ...chainNames(p.chain_category_ids ?? []), co?.name_en, co?.name_zh].filter(Boolean).join(' '),
       date: p.launch_date ?? null,
       href: `/products/${p.id}`,

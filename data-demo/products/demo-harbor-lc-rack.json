@@ -12,6 +12,7 @@
     "data-center-cooling"
   ],
   "description": "【示範資料】Harbor LC Rack（示範） 為虛構的展示用產品，用於呈現產品頁版面與資料關聯。",
+  "product_overview": "【示範資料，虛構產品】Harbor LC Rack 是一款整合液冷管路的 AI 伺服器機櫃，用於部署高功耗 GPU 伺服器。它把冷卻液分配單元（CDU）、分歧管與漏液偵測整合在機櫃內，讓資料中心不必大幅改建即可導入液冷，解決傳統氣冷在高密度機櫃上散熱不足的問題。",
   "problems_solved": [
     "示範：降低企業導入 AI 的門檻"
   ],
@@ -19,9 +20,35 @@
     "示範功能 A",
     "示範功能 B"
   ],
+  "feature_details": [
+    {
+      "name": "機櫃內建分歧管",
+      "description": "冷卻液經分歧管直接送到每台伺服器的冷板，取代部分風扇散熱。"
+    },
+    {
+      "name": "漏液偵測",
+      "description": "管路接頭設有感測器，偵測到漏液時發出告警並可自動關閉對應迴路。"
+    }
+  ],
   "models": [],
   "model_origin": null,
   "architecture": null,
+  "technical_principle": "【示範】GPU 與 CPU 上方裝有金屬冷板，冷卻液流經冷板吸收晶片熱量後回到機櫃底部的 CDU。CDU 透過熱交換器把熱量轉移到資料中心的冷卻水系統，再把降溫後的冷卻液送回伺服器，形成封閉迴路。這種直接液冷方式的熱傳效率高於空氣，因此單一機櫃可以承載更高功率的 AI 伺服器。",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    {
+      "title": "吸收晶片熱量",
+      "description": "冷卻液流經 GPU／CPU 冷板，帶走運算時產生的熱。"
+    },
+    {
+      "title": "CDU 熱交換",
+      "description": "回流的熱液在 CDU 中與設施冷卻水交換熱量。"
+    },
+    {
+      "title": "送回低溫冷卻液",
+      "description": "降溫後的冷卻液經分歧管送回各伺服器，持續循環。"
+    }
+  ],
   "deployment": [
     "on_premise",
     "appliance"
@@ -40,6 +67,10 @@
   "lifecycle": "ga",
   "official_url": "https://example.com/demo/demo-harbor-lc-rack",
   "images": [],
+  "not_applicable_fields": [
+    "model_origin",
+    "models"
+  ],
   "sources": [
     {
       "title": "[DEMO] Harbor LC Rack（示範） 產品頁",

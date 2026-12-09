@@ -13,8 +13,23 @@
     "category_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "minItems": 1, "uniqueItems": true },
     "chain_category_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "uniqueItems": true, "description": "此產品在產業鏈中的實際功能與定位（industry_chain_categories 的 ID）。選填；不得直接套用母公司的全部分類。可多選。" },
     "description": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "product_overview": { "type": ["string", "null"], "maxLength": 3000, "description": "完整產品介紹（建議 150–300 字）：定位、主要用途、目標使用者、解決的問題、與既有企業系統的關係。選填；未填時產品頁以 description 備援。" },
     "problems_solved": { "$ref": "common.schema.json#/$defs/stringList" },
     "features": { "$ref": "common.schema.json#/$defs/stringList" },
+    "feature_details": {
+      "type": "array",
+      "maxItems": 20,
+      "description": "核心功能及解說，優先於 features 顯示。每項以 1–3 句說明用途與使用方式。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "description"],
+        "properties": {
+          "name": { "$ref": "common.schema.json#/$defs/shortText" },
+          "description": { "type": "string", "minLength": 1, "maxLength": 1000 }
+        }
+      }
+    },
     "models": {
       "type": "array",
       "items": {
@@ -31,6 +46,22 @@
     },
     "model_origin": { "type": ["string", "null"], "enum": ["in_house", "third_party", "hybrid", "undisclosed", null] },
     "architecture": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "technical_principle": { "type": ["string", "null"], "maxLength": 4000, "description": "入門技術原理（建議 150–350 字）：輸入、核心處理、模型／演算法／硬體、重要組件、輸出。較深入的技術架構放 architecture。" },
+    "technical_principle_basis": { "type": ["string", "null"], "enum": ["official", "mixed", "general", null], "description": "technical_principle 的依據。official=原廠公開資料；mixed=原廠資料＋同類技術通用原理（文中須標明哪些是通用原理）；general=原廠未公開實作，內容僅為同類技術通用原理。" },
+    "workflow_steps": {
+      "type": "array",
+      "maxItems": 10,
+      "description": "簡化運作流程，依陣列順序呈現；須有公開資料依據，不可推測。少於 2 步時產品頁不顯示流程圖。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "description"],
+        "properties": {
+          "title": { "type": "string", "minLength": 1, "maxLength": 80 },
+          "description": { "type": "string", "minLength": 1, "maxLength": 600 }
+        }
+      }
+    },
     "deployment": {
       "type": "array",
       "items": { "type": "string", "enum": ["cloud", "saas", "on_premise", "hybrid", "edge", "appliance", "device", "undisclosed"] },
@@ -39,6 +70,22 @@
     "hardware_requirements": { "$ref": "common.schema.json#/$defs/nullableText" },
     "target_customers": { "$ref": "common.schema.json#/$defs/stringList" },
     "use_cases": { "$ref": "common.schema.json#/$defs/stringList" },
+    "use_case_examples": {
+      "type": "array",
+      "maxItems": 12,
+      "description": "應用情境示例。屬假設性情境，產品頁一律標示「情境示例」；真實客戶導入請建立 event 並附來源。",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "scenario", "application"],
+        "properties": {
+          "title": { "$ref": "common.schema.json#/$defs/shortText" },
+          "scenario": { "type": "string", "minLength": 1, "maxLength": 1000 },
+          "application": { "type": "string", "minLength": 1, "maxLength": 1000 },
+          "expected_outcome": { "type": ["string", "null"], "maxLength": 1000 }
+        }
+      }
+    },
     "business_model": { "$ref": "common.schema.json#/$defs/nullableText" },
     "competitor_product_ids": { "$ref": "common.schema.json#/$defs/idList" },
     "competitors": { "$ref": "common.schema.json#/$defs/stringList", "description": "尚未收錄為產品實體的競品名稱。" },
@@ -46,6 +93,12 @@
     "lifecycle": { "type": ["string", "null"], "enum": ["announced", "preview", "beta", "ga", "discontinued", "undisclosed", null] },
     "official_url": { "$ref": "common.schema.json#/$defs/nullableUrl" },
     "images": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/image" } },
+    "not_applicable_fields": {
+      "type": "array",
+      "uniqueItems": true,
+      "description": "對此產品「不適用」的規格欄位（例：散熱、機櫃、電源等硬體不涉及 AI 模型）。與「未公開／尚未核實」不同：只有確定該欄位對此類產品沒有意義時才填，且該欄位應留空。",
+      "items": { "type": "string", "enum": ["problems_solved", "model_origin", "models", "deployment", "hardware_requirements", "target_customers", "business_model", "launch_date", "competitors", "architecture", "technical_principle", "workflow_steps"] }
+    },
     "sources": { "$ref": "common.schema.json#/$defs/sources" },
     "demo": { "$ref": "common.schema.json#/$defs/demo" },
     "created_at": { "$ref": "common.schema.json#/$defs/date" },

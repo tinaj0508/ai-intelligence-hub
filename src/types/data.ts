@@ -94,15 +94,26 @@ export interface Product {
   /** industry-chain sub-category ids describing this product's own role (optional) */
   chain_category_ids?: string[]
   description?: string | null
+  /** full introduction (150–300 chars); falls back to description */
+  product_overview?: string | null
   problems_solved?: string[]
   features?: string[]
+  /** core features with explanations; preferred over `features` */
+  feature_details?: FeatureDetail[]
   models?: { name: string; provider_company_id?: string | null; provider_name?: string | null; origin: ModelOrigin }[]
   model_origin?: 'in_house' | 'third_party' | 'hybrid' | 'undisclosed' | null
   architecture?: string | null
+  /** beginner-level explanation of how it works (architecture = deeper) */
+  technical_principle?: string | null
+  technical_principle_basis?: PrincipleBasis | null
+  /** simplified, sourced workflow; rendered as a flow diagram when ≥ 2 steps */
+  workflow_steps?: WorkflowStep[]
   deployment?: Deployment[]
   hardware_requirements?: string | null
   target_customers?: string[]
   use_cases?: string[]
+  /** hypothetical usage scenarios (always labelled 情境示例, never customer cases) */
+  use_case_examples?: UseCaseExample[]
   business_model?: string | null
   competitor_product_ids?: string[]
   competitors?: string[]
@@ -110,11 +121,41 @@ export interface Product {
   lifecycle?: 'announced' | 'preview' | 'beta' | 'ga' | 'discontinued' | 'undisclosed' | null
   official_url?: string | null
   images?: ImageRef[]
+  /** spec fields that do not apply to this kind of product (≠ undisclosed) */
+  not_applicable_fields?: NotApplicableField[]
   sources: Source[]
   demo?: boolean
   created_at: ISODate
   updated_at: ISODate
 }
+export interface FeatureDetail {
+  name: string
+  description: string
+}
+export interface WorkflowStep {
+  title: string
+  description: string
+}
+export interface UseCaseExample {
+  title: string
+  scenario: string
+  application: string
+  expected_outcome?: string | null
+}
+export type PrincipleBasis = 'official' | 'mixed' | 'general'
+export type NotApplicableField =
+  | 'problems_solved'
+  | 'model_origin'
+  | 'models'
+  | 'deployment'
+  | 'hardware_requirements'
+  | 'target_customers'
+  | 'business_model'
+  | 'launch_date'
+  | 'competitors'
+  | 'architecture'
+  | 'technical_principle'
+  | 'workflow_steps'
 
 export type EventType =
   | 'product_launch'

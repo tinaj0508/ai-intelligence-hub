@@ -1,5 +1,6 @@
 import type { Company, Deployment, IndustryEvent, Product } from '../types/data'
 import type { DataIndex } from './db'
+import { productSearchText } from './product'
 
 export interface CompanyFilters {
   industry: string // industry id or ''
@@ -50,7 +51,7 @@ export function matchChainProduct(p: Product, co: Company | undefined, f: ChainF
   if (!co || !matchChainCompany(co, { ...f, q: '' })) return false
   if (f.deployment && !(p.deployment ?? []).includes(f.deployment as Deployment)) return false
   const q = norm(f.q.trim())
-  return hit(q, [p.name, ...(p.aliases ?? []), p.description, ...(p.features ?? []), co.name_zh, co.name_en])
+  return hit(q, [p.name, ...(p.aliases ?? []), productSearchText(p), co.name_zh, co.name_en])
 }
 
 export function matchChainEvent(e: IndustryEvent, companies: Map<string, Company>, f: ChainFilters): boolean {
@@ -58,4 +59,29 @@ export function matchChainEvent(e: IndustryEvent, companies: Map<string, Company
   if ((f.region || f.country || f.type) && !cos.some((c) => matchChainCompany(c, { ...f, q: '' }))) return false
   const q = norm(f.q.trim())
   return hit(q, [e.title, e.summary, ...(e.tags ?? []), ...cos.flatMap((c) => [c.name_zh, c.name_en])])
+}
+
+// ---------------------------------------------------------------- product encyclopedia
+
+/** Keyword match for the product list: name, company, categories, features and
+ *  the explanation fields. Space-separated words must all match. */
+export function matchProductQuery(p: Product, idx: DataIndex, q: string): boolean {
+  const words = norm(q).split(/\s+/).filter(Boolean)
+  if (!words.length) return true
+  const co = idx.company.get(p.company_id)
+  const hay = norm(
+    [
+      p.name,
+      ...(p.aliases ?? []),
+      co?.name_zh,
+      co?.name_en,
+      ...(co?.aliases ?? []),
+      ...p.category_ids.map((c) => idx.productCategory.get(c)?.name_zh),
+      ...(p.chain_category_ids ?? []).map((c) => idx.chain.category.get(c)?.name_zh),
+      productSearchText(p),
+    ]
+      .filter(Boolean)
+      .join(' '),
+  )
+  return words.every((w) => hay.includes(w))
 }

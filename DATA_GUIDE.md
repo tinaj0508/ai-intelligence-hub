@@ -99,6 +99,13 @@ data/
 | `deployment` | `cloud`、`saas`、`on_premise`、`hybrid`、`edge`、`appliance`、`device`、`undisclosed` |
 | `competitor_product_ids` / `competitors` | 已收錄的競品 id／尚未收錄的競品名稱 |
 | `launch_date`、`lifecycle`（`announced`、`preview`、`beta`、`ga`、`discontinued`、`undisclosed`）、`official_url`、`images` | |
+| `product_overview` | 選填，text \| null（≤3000）。完整產品介紹，建議 150–300 字。未填時產品頁改顯示 `description`。規則見 §13。 |
+| `feature_details[]` | 選填。`{ name, description }`，每項 1–3 句說明用途與使用方式；有填時取代 `features` 顯示。 |
+| `technical_principle` | 選填，text \| null（≤4000）。入門技術原理，建議 150–350 字。`architecture` 則放較深入的技術架構。 |
+| `technical_principle_basis` | 選填：`official`（原廠公開資料）、`mixed`（原廠資料＋同類技術通用原理）、`general`（原廠未公開，僅為通用原理）、`null`。 |
+| `workflow_steps[]` | 選填。`{ title, description }`，依陣列順序畫成「簡化運作流程」；至少 2 步才顯示。 |
+| `use_case_examples[]` | 選填。`{ title, scenario, application, expected_outcome }`（`expected_outcome` 可為 null）；產品頁一律標示「情境示例」。 |
+| `not_applicable_fields` | 選填。對此產品**不適用**的規格欄位名稱，例如機櫃、電源填 `["model_origin", "models"]`。≠ 未公開。 |
 
 ## 5. Event（產業事件／新聞）— `schemas/event.schema.json`
 
@@ -295,6 +302,7 @@ git push -u origin data/2026-12-09
 - 所有引用存在：公司、產品、事件、關係、產業分類、產品分類、產業鏈細分類、模型供應商、競品。
 - 產業鏈分類：大分類與細分類 id 不可重複、細分類的 `group_id` 必須存在；`chain_category_ids` 只能填細分類 id（填大分類 id 會報錯）。
 - 台灣縣市名稱存在於地圖資料。
+- 產品解說欄位：`not_applicable_fields` 標為不適用的欄位必須留空；`feature_details` 功能名稱不可重複。警告：填了 `technical_principle` 卻沒填 `technical_principle_basis`、`workflow_steps` 只有 1 步。
 - `company_roles` 的公司必須在 `company_ids`；投資關係必填 `investor_kind`；個人投資必填 `individual_name`；金額與幣別成對。
 - 文字欄位不得含 HTML 標籤、事件屬性、`javascript:`、`data:text/html`。
 - 正式資料不得含 `demo: true`。
@@ -309,6 +317,8 @@ git push -u origin data/2026-12-09
 - [ ] 日期為 `YYYY-MM-DD`，區分 `event_date` 與 `published_date`
 - [ ] 沒有 HTML／Markdown／腳本，沒有私人或內部資訊，沒有憑證
 - [ ] 產業鏈分類（`chain_category_ids`）有公開來源支持；產品沒有直接複製母公司的分類；不確定就不填
+- [ ] 產品解說（§13）只寫有公開來源的內容；通用原理已標明且 `technical_principle_basis` 設為 `mixed` 或 `general`；情境示例沒有寫成真實客戶案例
+- [ ] 「不適用」只用在對產品類型確實沒有意義的欄位；不知道就留空（顯示為未公開／尚未核實）
 - [ ] `npm run ingest -- batch.json --dry-run` 顯示 0 個錯誤
 
 ## 12. 產業鏈分類（Industry Chain）
@@ -433,3 +443,87 @@ git push -u origin data/2026-12-09
 ```
 
 （以上只示範欄位位置；實際標記仍需依公開來源確認。）
+
+## 13. 產品解說欄位（AI 產品圖鑑）
+
+讓讀者在產品頁看懂：這是什麼、解決什麼問題、核心功能、背後原理、如何導入、在產業鏈中的位置、重要歷史事件。全部欄位**選填**；沒填的產品照舊顯示，不會出現空白區塊。
+
+### 13.1 欄位與產品頁區塊
+
+| 產品頁區塊（依序） | 使用欄位 | 未填時 |
+|---|---|---|
+| 頁首 | `name`、公司、`category_ids`、`chain_category_ids`、`lifecycle`、`official_url` | — |
+| 產品介紹 | `product_overview` | 改顯示 `description` |
+| 核心功能 | `feature_details` | 改列 `features` 名稱，並註明「功能解說尚未補充」；兩者皆空則不顯示 |
+| 技術原理 | `technical_principle`＋`technical_principle_basis` | 顯示一行「尚未整理」；標為不適用則不顯示 |
+| 運作流程 | `workflow_steps`（≥2 步） | 不顯示 |
+| 應用情境 | `use_case_examples` | 改列 `use_cases`；兩者皆空則不顯示 |
+| 產品規格與深入技術架構 | 既有規格欄位＋`architecture` | 有資料的欄位列成表格；其餘集中成一行「未公開／尚未核實」或「不適用於此產品」 |
+| 產品發展時間軸 | 事件的 `product_ids` | 依事件日期由新到舊 |
+| 資料來源 | `sources`、`updated_at` | — |
+
+### 13.2 撰寫規則
+
+1. **只寫有來源的事實**，優先順序：官方技術文件、產品文件、原廠架構圖、發布公告 → 可信媒體。所用來源都放進 `sources`。
+2. `product_overview`（150–300 字）：產品定位、主要用途、目標使用者、解決的問題、與既有企業系統（ERP、資料倉儲、BI、機房設施…）的關係。
+3. `feature_details`：每項是「功能名稱＋1–3 句說明用途與使用方式」，不要只列技術關鍵字。
+4. `technical_principle`（150–350 字）：依序說明輸入資料或資源 → 核心處理方式 → 使用的模型、演算法或硬體 → 重要系統組件 → 輸出或提供的服務。用一般讀者看得懂的句子，不要只堆名詞。
+5. `workflow_steps`：只寫原廠資料能支持的主要步驟（通常 3–6 步），每步一句說明。不可自行推測流程。網站會標示「簡化運作流程」。
+6. `use_case_examples`：說明「可以怎麼用」的假設情境，網站一律標示「情境示例」。**真實客戶導入**請建立 `enterprise_adoption` 事件並附來源，不要寫在這裡。
+7. 文字為純文字，可用換行分段；不可含 HTML、Markdown、連結語法。
+
+### 13.3 依產品類型撰寫
+
+- **軟體與 AI 平台**（GenBI、RAG、Agent、AI Gateway、MLOps）：說明資料流、模型扮演的角色、關鍵組件、應用流程。
+- **AI 模型**（LLM、ASR、TTS、VLA、影像辨識）：說明輸入、輸出、主要能力、已公開的技術特性、實際使用方式。不可用同類模型的通用原理推斷此產品未公開的架構。
+- **硬體與 AI 基礎設施**（GPU 伺服器、儲存、交換器、CDU、UPS）：說明硬體組件、運作方式、在 AI 系統中的角色。不要套用 LLM／Agent 的解說模板；模型相關欄位通常填進 `not_applicable_fields`。
+
+### 13.4 不適用 vs 未公開
+
+| 情況 | 怎麼填 | 網站顯示 |
+|---|---|---|
+| 欄位對這類產品沒有意義（例：液冷機櫃沒有 AI 模型） | 欄位留空，並把欄位名加入 `not_applicable_fields` | 「不適用於此產品」 |
+| 原廠沒公開或還沒查證 | 欄位留空（`null`／`[]`），**不要**加入 `not_applicable_fields` | 「未公開／尚未核實」 |
+| 原廠未公開實作，但可說明同類技術的通用原理 | 在 `technical_principle` 寫明「以下為同類技術的通用原理」，`technical_principle_basis` 設為 `general`（混用則 `mixed`） | 原理區塊上方顯示依據說明 |
+
+`not_applicable_fields` 可填：`problems_solved`、`model_origin`、`models`、`deployment`、`hardware_requirements`、`target_customers`、`business_model`、`launch_date`、`competitors`、`architecture`、`technical_principle`、`workflow_steps`。
+
+### 13.5 範例
+
+軟體產品（只示範欄位格式，內容請依公開來源撰寫）：
+
+```json
+{
+  "product_overview": "……150–300 字的產品介紹……",
+  "feature_details": [
+    { "name": "自然語言轉 SQL", "description": "把使用者的問題轉成對應資料倉儲的 SQL，執行前可檢視生成的查詢。" }
+  ],
+  "technical_principle": "……輸入 → 處理 → 模型／組件 → 輸出……",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    { "title": "提出問題", "description": "使用者以自然語言輸入問題。" },
+    { "title": "生成 SQL", "description": "模型依資料表結構與指標定義生成查詢。" },
+    { "title": "回傳結果", "description": "以表格與圖表呈現查詢結果。" }
+  ],
+  "use_case_examples": [
+    {
+      "title": "業務週報自助查詢",
+      "scenario": "業務主管每週需要各區域業績。",
+      "application": "直接用中文提問，系統產生查詢並畫出趨勢圖。",
+      "expected_outcome": null
+    }
+  ]
+}
+```
+
+硬體產品：
+
+```json
+{
+  "technical_principle": "……冷板吸熱 → CDU 熱交換 → 冷卻液回流……",
+  "technical_principle_basis": "official",
+  "not_applicable_fields": ["model_origin", "models"]
+}
+```
+
+完整的虛構示範請見 `data-demo/products/demo-lantern-askdb.json`（軟體）、`demo-harbor-lc-rack.json`（硬體）、`demo-redwood-r2.json`（通用原理）。
