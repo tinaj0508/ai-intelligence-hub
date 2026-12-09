@@ -1,0 +1,37 @@
+{
+  "id": "infortrend-iec",
+  "company_id": "infortrend",
+  "name": "Infortrend Enterprise Cloud (IEC)",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "整合運算、儲存及容器工作負載管理的企業私有雲。",
+  "features": [
+    "Kubernetes",
+    "GPU 運算",
+    "儲存擴充"
+  ],
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "推出 Infortrend 企業雲",
+      "url": "https://www.infortrend.com/tw/news/20250527/532",
+      "publisher": "普安",
+      "published_date": "2025-05-27",
+      "source_type": "press_release"
+    },
+    {
+      "title": "COMPUTEX 2026 展示預告",
+      "url": "https://www.infortrend.com/tw/news/20260527/540",
+      "publisher": "普安",
+      "published_date": "2026-05-28",
+      "source_type": "press_release"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.infortrend.com/tw/news/20250527/532",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

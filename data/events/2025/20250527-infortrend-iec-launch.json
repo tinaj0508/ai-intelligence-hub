@@ -1,0 +1,27 @@
+{
+  "id": "20250527-infortrend-iec-launch",
+  "title": "普安推出 Infortrend 企業雲",
+  "event_date": "2025-05-27",
+  "published_date": "2025-05-27",
+  "event_type": "product_launch",
+  "company_ids": [
+    "infortrend"
+  ],
+  "product_ids": [
+    "infortrend-iec"
+  ],
+  "summary": "普安宣布推出整合運算、儲存及 AI 工作負載的私有雲方案 IEC。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "推出 Infortrend 企業雲",
+      "url": "https://www.infortrend.com/tw/news/20250527/532",
+      "publisher": "普安",
+      "published_date": "2025-05-27",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "傳統儲存設備商逐步向企業 AI 私有雲整合延伸。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

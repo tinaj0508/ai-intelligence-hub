@@ -1,0 +1,35 @@
+{
+  "id": "weaviate",
+  "name_zh": null,
+  "name_en": "Weaviate",
+  "headquarters": {
+    "country_code": "NL",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "開源向量資料庫供應商，提供雲端管理、向量搜尋及多向量嵌入功能。",
+  "sources": [
+    {
+      "title": "Weaviate Cloud 文件",
+      "url": "https://docs.weaviate.io/cloud",
+      "publisher": "Weaviate",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Weaviate 1.30",
+      "url": "https://weaviate.io/blog/weaviate-1-30-release",
+      "publisher": "Weaviate",
+      "published_date": "2025-04-08",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://weaviate.io/"
+}

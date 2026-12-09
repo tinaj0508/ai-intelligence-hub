@@ -1,0 +1,27 @@
+{
+  "id": "20250408-weaviate-130",
+  "title": "Weaviate 1.30 發布",
+  "event_date": "2025-04-08",
+  "published_date": "2025-04-08",
+  "event_type": "product_update",
+  "company_ids": [
+    "weaviate"
+  ],
+  "product_ids": [
+    "weaviate-cloud"
+  ],
+  "summary": "公布多向量嵌入正式可供生產使用，並增加資料庫使用者 API 管理功能。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Weaviate 1.30",
+      "url": "https://weaviate.io/blog/weaviate-1-30-release",
+      "publisher": "Weaviate",
+      "published_date": "2025-04-08",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "向量檢索產品逐步補強複雜檢索需求及企業管理能力。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

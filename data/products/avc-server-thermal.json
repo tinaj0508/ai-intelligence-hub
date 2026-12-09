@@ -1,0 +1,37 @@
+{
+  "id": "avc-server-thermal",
+  "company_id": "avc",
+  "name": "伺服器液冷與機構方案",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "面向伺服器的熱管理與機箱機櫃產品線。",
+  "features": [
+    "水冷板",
+    "分歧管",
+    "機箱機櫃"
+  ],
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "機箱機櫃",
+      "url": "https://www.avc.co/zh-tw/ProductTechnology/%E6%A9%9F%E7%AE%B1%E6%A9%9F%E6%AB%83",
+      "publisher": "奇鋐",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "台灣散熱廠產品與市場報導",
+      "url": "https://news.tvbs.com.tw/tech/4062780",
+      "publisher": "TVBS",
+      "published_date": "2026-12-09",
+      "source_type": "news"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.avc.co/zh-tw/ProductTechnology/%E6%A9%9F%E7%AE%B1%E6%A9%9F%E6%AB%83",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

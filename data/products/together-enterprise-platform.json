@@ -1,0 +1,32 @@
+{
+  "id": "together-enterprise-platform",
+  "company_id": "together-ai",
+  "name": "Together Enterprise Platform",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "description": "面向企業的生成式 AI 生命週期管理平台。",
+  "features": [
+    "模型訓練與微調",
+    "推論",
+    "效能最佳化"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Together Enterprise Platform",
+      "url": "https://www.together.ai/blog/introducing-the-together-enterprise-platform",
+      "publisher": "Together AI",
+      "published_date": "2024-09-23",
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.together.ai/blog/introducing-the-together-enterprise-platform",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

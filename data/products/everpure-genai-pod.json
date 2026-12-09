@@ -1,0 +1,30 @@
+{
+  "id": "everpure-genai-pod",
+  "company_id": "everpure",
+  "name": "GenAI Pod",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_storage"
+  ],
+  "description": "結合儲存及經驗證的軟硬體設計，簡化企業生成式 AI 基礎設施部署。",
+  "features": [
+    "整合式設計",
+    "NVIDIA AI 軟體生態"
+  ],
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "GenAI Pod 公告",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-introduces-new-genai-pod.html",
+      "publisher": "Pure Storage",
+      "published_date": "2024-11-18",
+      "source_type": "press_release"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-introduces-new-genai-pod.html",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

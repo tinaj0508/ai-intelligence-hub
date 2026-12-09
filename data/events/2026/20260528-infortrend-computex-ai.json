@@ -1,0 +1,27 @@
+{
+  "id": "20260528-infortrend-computex-ai",
+  "title": "普安預告 COMPUTEX 2026 AI 基礎設施展示",
+  "event_date": "2026-05-28",
+  "published_date": "2026-05-28",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "infortrend"
+  ],
+  "product_ids": [
+    "infortrend-iec"
+  ],
+  "summary": "公布從邊緣 AI 到企業雲的基礎設施展示規劃。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "COMPUTEX 2026 展示預告",
+      "url": "https://www.infortrend.com/tw/news/20260527/540",
+      "publisher": "普安",
+      "published_date": "2026-05-28",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "同一產品生態涵蓋企業資料中心與邊緣部署。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

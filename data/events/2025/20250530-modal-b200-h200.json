@@ -1,0 +1,28 @@
+{
+  "id": "20250530-modal-b200-h200",
+  "title": "Modal 公布 B200 與 H200 GPU 可用",
+  "event_date": "2025-05-30",
+  "published_date": "2025-05-30",
+  "event_type": "product_update",
+  "company_ids": [
+    "modal",
+    "nvidia"
+  ],
+  "product_ids": [
+    "modal-gpu-compute"
+  ],
+  "summary": "Modal 宣布平台新增 B200 與 H200 GPU 運算資源。",
+  "status": "commercially_available",
+  "sources": [
+    {
+      "title": "Modal B200與H200上線",
+      "url": "https://modal.com/blog/introducing-b200-h200",
+      "publisher": "Modal",
+      "published_date": "2025-05-30",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "程式化雲端平台將新一代 GPU 能力帶給應用開發者。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

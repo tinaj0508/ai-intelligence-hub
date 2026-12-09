@@ -1,0 +1,42 @@
+{
+  "id": "auras",
+  "name_zh": "雙鴻科技",
+  "name_en": "Auras Technology",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "五股區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "散熱模組及液冷系統供應商，提供伺服器等高密度運算設備熱管理。",
+  "sources": [
+    {
+      "title": "液冷系統",
+      "url": "https://www.auras.com.tw/liquid-cooling-system",
+      "publisher": "雙鴻",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司登記資訊",
+      "url": "https://company.alphakyc.com/zh/16619628",
+      "publisher": "Alpha台灣公司網",
+      "published_date": null,
+      "source_type": "other"
+    },
+    {
+      "title": "台灣散熱廠產品與市場報導",
+      "url": "https://news.tvbs.com.tw/tech/4062780",
+      "publisher": "TVBS",
+      "published_date": "2026-12-09",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.auras.com.tw/"
+}

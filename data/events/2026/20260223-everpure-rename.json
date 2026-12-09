@@ -1,0 +1,25 @@
+{
+  "id": "20260223-everpure-rename",
+  "title": "Pure Storage 宣布更名 Everpure",
+  "event_date": "2026-02-23",
+  "published_date": "2026-02-23",
+  "event_type": "other",
+  "company_ids": [
+    "everpure"
+  ],
+  "product_ids": [],
+  "summary": "公司公布新名稱 Everpure，反映業務由儲存擴展至資料管理。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Pure Storage 更名 Everpure",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-becomes-everpure.html",
+      "publisher": "Everpure",
+      "published_date": "2026-02-23",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "保留歷史品牌別名，避免將新舊公司名稱視為不同企業。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "jentech",
+  "name_zh": "健策精密",
+  "name_en": "Jentech Precision Industrial",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "桃園市",
+    "city": "龜山區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "精密機構及熱管理零組件供應商，提供高熱密度與多熱源環境的水冷散熱模組。",
+  "sources": [
+    {
+      "title": "水冷散熱模組",
+      "url": "https://www.jentech.com.tw/zh/liquid-cooling-module-1-1",
+      "publisher": "健策",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "全球據點",
+      "url": "https://www.jentech.com.tw/zh/location",
+      "publisher": "健策",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.jentech.com.tw/"
+}

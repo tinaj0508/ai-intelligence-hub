@@ -1,0 +1,28 @@
+{
+  "id": "pinecone",
+  "name_zh": null,
+  "name_en": "Pinecone",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "向量資料庫服務供應商，提供受管理的無伺服器向量檢索平台以支援生成式 AI。",
+  "sources": [
+    {
+      "title": "Pinecone Serverless 正式商用",
+      "url": "https://www.pinecone.io/newsroom/pinecone-makes-accurate-fast-scalable-generative-ai-accessible-to-organizations-large-and-small-with-launch-of-its-serverless-vector-database/",
+      "publisher": "Pinecone",
+      "published_date": "2024-05-21",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.pinecone.io/"
+}

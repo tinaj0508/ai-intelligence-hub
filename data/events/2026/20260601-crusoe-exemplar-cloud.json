@@ -1,0 +1,28 @@
+{
+  "id": "20260601-crusoe-exemplar-cloud",
+  "title": "Crusoe Cloud 公布 NVIDIA Exemplar Cloud 驗證",
+  "event_date": "2026-06-01",
+  "published_date": "2026-06-01",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "crusoe",
+    "nvidia"
+  ],
+  "product_ids": [
+    "crusoe-cloud"
+  ],
+  "summary": "Crusoe 宣布以 512 張 B200 GPU 完成大型 AI 訓練工作負載的驗證，測試涵蓋多種模型及精度。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "NVIDIA Exemplar Cloud 驗證",
+      "url": "https://www.crusoe.ai/resources/blog/crusoe-recognized-as-an-nvidia-exemplar-cloud",
+      "publisher": "Crusoe",
+      "published_date": "2026-06-01",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "雲端算力服務除 GPU 數量外，也需證明叢集端到端效能。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

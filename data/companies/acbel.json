@@ -1,0 +1,35 @@
+{
+  "id": "acbel",
+  "name_zh": "康舒科技",
+  "name_en": "AcBel Polytech",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "淡水區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "電源供應及能源管理產品商，AI 資料中心布局包括 PSU、集中式供電模組、電池備援模組及側掛電源機櫃。",
+  "sources": [
+    {
+      "title": "AI電源產品布局",
+      "url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=7fc79e56-1361-4547-8f10-6c1d1e82522b",
+      "publisher": "MoneyDJ",
+      "published_date": null,
+      "source_type": "news"
+    },
+    {
+      "title": "會員公司地址",
+      "url": "https://www.smart-grid.org.tw/content/members/member_group_001.aspx?sn=51",
+      "publisher": "台灣智慧型電網產業協會",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.acbel.com.tw/"
+}

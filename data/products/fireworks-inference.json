@@ -1,0 +1,31 @@
+{
+  "id": "fireworks-inference",
+  "company_id": "fireworks-ai",
+  "name": "Fireworks Inference",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "description": "提供開放模型的 serverless 與專屬推論服務。",
+  "features": [
+    "多模型 API",
+    "專屬推論",
+    "模型效能最佳化"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Fireworks Inference",
+      "url": "https://fireworks.ai/product/inference",
+      "publisher": "Fireworks",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://fireworks.ai/product/inference",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

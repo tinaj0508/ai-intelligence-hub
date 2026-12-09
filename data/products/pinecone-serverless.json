@@ -1,0 +1,31 @@
+{
+  "id": "pinecone-serverless",
+  "company_id": "pinecone",
+  "name": "Pinecone Serverless",
+  "category_ids": [
+    "rag",
+    "ai_infrastructure"
+  ],
+  "description": "受管理的無伺服器向量資料庫，供 AI 應用進行語意檢索。",
+  "features": [
+    "向量索引",
+    "受管理擴充",
+    "檢索 API"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Pinecone Serverless 正式商用",
+      "url": "https://www.pinecone.io/newsroom/pinecone-makes-accurate-fast-scalable-generative-ai-accessible-to-organizations-large-and-small-with-launch-of-its-serverless-vector-database/",
+      "publisher": "Pinecone",
+      "published_date": "2024-05-21",
+      "source_type": "press_release"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.pinecone.io/newsroom/pinecone-makes-accurate-fast-scalable-generative-ai-accessible-to-organizations-large-and-small-with-launch-of-its-serverless-vector-database/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

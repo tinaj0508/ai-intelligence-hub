@@ -1,0 +1,27 @@
+{
+  "id": "20240718-together-inference-engine-v2",
+  "title": "Together AI 發布 Inference Engine 2.0",
+  "event_date": "2024-07-18",
+  "published_date": "2024-07-18",
+  "event_type": "product_update",
+  "company_ids": [
+    "together-ai"
+  ],
+  "product_ids": [
+    "together-dedicated-inference"
+  ],
+  "summary": "公布推論引擎更新及新端點，強調推論核心、量化及推測解碼的最佳化。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Together Inference Engine 2.0",
+      "url": "https://www.together.ai/blog/together-inference-engine-2",
+      "publisher": "Together AI",
+      "published_date": "2024-07-18",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "模型推論平台可透過軟體效能最佳化改善硬體使用效率。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

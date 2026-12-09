@@ -1,0 +1,36 @@
+{
+  "id": "everpure-flashblade",
+  "company_id": "everpure",
+  "name": "FlashBlade",
+  "category_ids": [
+    "ai_storage"
+  ],
+  "description": "面向非結構化資料及高效能 AI 工作負載的儲存平台。",
+  "features": [
+    "AI 資料平台整合",
+    "高效能檔案與物件儲存"
+  ],
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "FlashBlade 整合 NVIDIA AI Data Platform",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-integrates-nvidia-ai-data-platform-into-flashblade.html",
+      "publisher": "Pure Storage",
+      "published_date": "2025-03-18",
+      "source_type": "press_release"
+    },
+    {
+      "title": "GenAI Pod 公告",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-introduces-new-genai-pod.html",
+      "publisher": "Pure Storage",
+      "published_date": "2024-11-18",
+      "source_type": "press_release"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-integrates-nvidia-ai-data-platform-into-flashblade.html",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

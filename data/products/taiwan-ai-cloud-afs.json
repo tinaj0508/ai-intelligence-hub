@@ -1,0 +1,39 @@
+{
+  "id": "taiwan-ai-cloud-afs",
+  "company_id": "taiwan-ai-cloud",
+  "name": "AI Foundry Service (AFS)",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "description": "提供主權 AI 基礎建設、模型訓練、工具與導入顧問。",
+  "features": [
+    "模型訓練",
+    "算力服務",
+    "企業導入"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "AI模型應用服務",
+      "url": "https://www.twcloud.ai/ai-cloud/afs-model/",
+      "publisher": "台智雲",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "台智雲公司簡介",
+      "url": "https://www.twcloud.ai/company/",
+      "publisher": "台智雲",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.twcloud.ai/ai-cloud/afs-model/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

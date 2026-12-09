@@ -1,0 +1,43 @@
+{
+  "id": "together-ai",
+  "name_zh": null,
+  "name_en": "Together AI",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "telecom_cloud",
+    "ai_model"
+  ],
+  "description": "AI 原生雲端平台商，提供開放權重模型的推論、微調、訓練及專屬端點。",
+  "sources": [
+    {
+      "title": "Together Enterprise Platform",
+      "url": "https://www.together.ai/blog/introducing-the-together-enterprise-platform",
+      "publisher": "Together AI",
+      "published_date": "2024-09-23",
+      "source_type": "official"
+    },
+    {
+      "title": "Together Inference Engine 2.0",
+      "url": "https://www.together.ai/blog/together-inference-engine-2",
+      "publisher": "Together AI",
+      "published_date": "2024-07-18",
+      "source_type": "official"
+    },
+    {
+      "title": "Dedicated Model Inference",
+      "url": "https://www.together.ai/blog/the-production-platform-for-open-weight-ai-inference",
+      "publisher": "Together AI",
+      "published_date": "2026-07-23",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.together.ai/"
+}

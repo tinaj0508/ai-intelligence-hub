@@ -1,0 +1,31 @@
+{
+  "id": "modal-gpu-compute",
+  "company_id": "modal",
+  "name": "Modal GPU Compute",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "description": "程式化配置的雲端 GPU 運算環境。",
+  "features": [
+    "B200",
+    "H200",
+    "按工作負載配置 GPU"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Modal B200與H200上線",
+      "url": "https://modal.com/blog/introducing-b200-h200",
+      "publisher": "Modal",
+      "published_date": "2025-05-30",
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://modal.com/blog/introducing-b200-h200",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

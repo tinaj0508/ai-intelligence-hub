@@ -1,0 +1,38 @@
+{
+  "id": "hugging-face-inference-endpoints",
+  "company_id": "hugging-face",
+  "name": "Inference Endpoints",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "description": "將 Hub 中的模型部署至受管理的專屬推論環境。",
+  "features": [
+    "專屬端點",
+    "模型容器化",
+    "推論引擎選擇"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Inference Endpoints 產品原理",
+      "url": "https://huggingface.co/docs/inference-endpoints/main/about",
+      "publisher": "Hugging Face",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Inference Endpoints 使用文件",
+      "url": "https://huggingface.co/docs/huggingface_hub/en/guides/inference_endpoints",
+      "publisher": "Hugging Face",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "architecture": "以包含模型權重與推論引擎的容器部署，可採 vLLM、TGI 或 SGLang。",
+  "official_url": "https://huggingface.co/docs/inference-endpoints/main/about",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

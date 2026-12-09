@@ -1,0 +1,27 @@
+{
+  "id": "20260723-together-dedicated-inference",
+  "title": "Together AI 公布專屬模型推論平台",
+  "event_date": "2026-07-23",
+  "published_date": "2026-07-23",
+  "event_type": "product_update",
+  "company_ids": [
+    "together-ai"
+  ],
+  "product_ids": [
+    "together-dedicated-inference"
+  ],
+  "summary": "官方介紹 Dedicated Model Inference 平台及生產環境的推論效能與部署能力。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Dedicated Model Inference",
+      "url": "https://www.together.ai/blog/the-production-platform-for-open-weight-ai-inference",
+      "publisher": "Together AI",
+      "published_date": "2026-07-23",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "長期穩定用量的企業可採專屬推論端點。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

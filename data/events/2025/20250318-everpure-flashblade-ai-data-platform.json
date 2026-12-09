@@ -1,0 +1,28 @@
+{
+  "id": "20250318-everpure-flashblade-ai-data-platform",
+  "title": "Pure Storage 宣布 FlashBlade 整合 NVIDIA AI Data Platform",
+  "event_date": "2025-03-18",
+  "published_date": "2025-03-18",
+  "event_type": "hardware_software_integration",
+  "company_ids": [
+    "everpure",
+    "nvidia"
+  ],
+  "product_ids": [
+    "everpure-flashblade"
+  ],
+  "summary": "宣布將 NVIDIA AI Data Platform 參考設計整合至 FlashBlade 平台。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "FlashBlade 整合 NVIDIA AI Data Platform",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-integrates-nvidia-ai-data-platform-into-flashblade.html",
+      "publisher": "Pure Storage",
+      "published_date": "2025-03-18",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "儲存商與 AI 資料處理平台的整合逐漸深化。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

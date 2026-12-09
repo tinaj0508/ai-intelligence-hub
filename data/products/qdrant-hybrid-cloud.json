@@ -1,0 +1,32 @@
+{
+  "id": "qdrant-hybrid-cloud",
+  "company_id": "qdrant",
+  "name": "Qdrant Hybrid Cloud",
+  "category_ids": [
+    "rag",
+    "ai_infrastructure"
+  ],
+  "description": "可在企業自有環境運行的受管理向量資料庫方案。",
+  "features": [
+    "向量檢索",
+    "混合雲部署",
+    "資料控制"
+  ],
+  "deployment": [
+    "hybrid",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Qdrant Hybrid Cloud",
+      "url": "https://qdrant.tech/blog/hybrid-cloud/",
+      "publisher": "Qdrant",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://qdrant.tech/blog/hybrid-cloud/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

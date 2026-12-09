@@ -1,0 +1,44 @@
+{
+  "id": "avc",
+  "name_zh": "奇鋐科技",
+  "name_en": "Asia Vital Components",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "高雄市",
+    "city": "前鎮區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "整體熱管理及機構方案供應商，產品涵蓋伺服器散熱、水冷板、分歧管與機箱機櫃。官網列總公司於高雄，新北為聯絡地址。",
+  "sources": [
+    {
+      "title": "奇鋐公司介紹及總公司地址",
+      "url": "https://www.avc.co/zh-tw/About-AVC/CompanyProfile",
+      "publisher": "奇鋐",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "機箱機櫃",
+      "url": "https://www.avc.co/zh-tw/ProductTechnology/%E6%A9%9F%E7%AE%B1%E6%A9%9F%E6%AB%83",
+      "publisher": "奇鋐",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "台灣散熱廠產品與市場報導",
+      "url": "https://news.tvbs.com.tw/tech/4062780",
+      "publisher": "TVBS",
+      "published_date": "2026-12-09",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "3017",
+  "exchange": "TWSE",
+  "website": "https://www.avc.co/"
+}

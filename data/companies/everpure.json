@@ -1,0 +1,54 @@
+{
+  "id": "everpure",
+  "name_zh": null,
+  "name_en": "Everpure",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_storage"
+  ],
+  "description": "原 Pure Storage，提供企業儲存與資料管理平台，布局 AI 訓練、推論及整合式 GenAI 基礎設施。",
+  "sources": [
+    {
+      "title": "Pure Storage 更名 Everpure",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-becomes-everpure.html",
+      "publisher": "Everpure",
+      "published_date": "2026-02-23",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Everpure 股票代號變更公告",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/everpure-to-change-ticker-symbol.html",
+      "publisher": "Everpure",
+      "published_date": "2026-04-07",
+      "source_type": "press_release"
+    },
+    {
+      "title": "GenAI Pod 公告",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-introduces-new-genai-pod.html",
+      "publisher": "Pure Storage",
+      "published_date": "2024-11-18",
+      "source_type": "press_release"
+    },
+    {
+      "title": "FlashBlade 整合 NVIDIA AI Data Platform",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-integrates-nvidia-ai-data-platform-into-flashblade.html",
+      "publisher": "Pure Storage",
+      "published_date": "2025-03-18",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "Pure Storage"
+  ],
+  "stock_code": "P",
+  "exchange": "NYSE",
+  "website": "https://www.everpuredata.com/"
+}

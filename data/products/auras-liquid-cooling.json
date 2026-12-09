@@ -1,0 +1,29 @@
+{
+  "id": "auras-liquid-cooling",
+  "company_id": "auras",
+  "name": "Liquid Cooling System",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "伺服器液冷相關產品線。",
+  "features": [
+    "液冷熱管理",
+    "伺服器應用"
+  ],
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "液冷系統",
+      "url": "https://www.auras.com.tw/liquid-cooling-system",
+      "publisher": "雙鴻",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.auras.com.tw/liquid-cooling-system",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

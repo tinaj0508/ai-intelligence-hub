@@ -1,0 +1,44 @@
+{
+  "id": "crusoe-cloud",
+  "company_id": "crusoe",
+  "name": "Crusoe Cloud",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "提供 GPU 叢集與受管理的 AI 推論及微調服務。",
+  "features": [
+    "GPU VM",
+    "受管理推論",
+    "模型微調"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Crusoe Cloud",
+      "url": "https://www.crusoe.ai/cloud",
+      "publisher": "Crusoe",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Crusoe Cloud 技術文件",
+      "url": "https://docs.crusoe.ai/",
+      "publisher": "Crusoe",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "NVIDIA Exemplar Cloud 驗證",
+      "url": "https://www.crusoe.ai/resources/blog/crusoe-recognized-as-an-nvidia-exemplar-cloud",
+      "publisher": "Crusoe",
+      "published_date": "2026-06-01",
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.crusoe.ai/cloud",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

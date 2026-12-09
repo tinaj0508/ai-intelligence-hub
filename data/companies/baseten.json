@@ -1,0 +1,36 @@
+{
+  "id": "baseten",
+  "name_zh": null,
+  "name_en": "Baseten",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "telecom_cloud",
+    "ai_model"
+  ],
+  "description": "模型推論基礎設施供應商，面向企業生產環境提供模型部署、效能優化與運算服務。",
+  "sources": [
+    {
+      "title": "Baseten Series D",
+      "url": "https://www.baseten.co/blog/announcing-baseten-150m-series-d/",
+      "publisher": "Baseten",
+      "published_date": "2025-09-05",
+      "source_type": "official"
+    },
+    {
+      "title": "Baseten Series G",
+      "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "publisher": "Baseten",
+      "published_date": "2026-12-03",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.baseten.co/"
+}

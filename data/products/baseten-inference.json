@@ -1,0 +1,38 @@
+{
+  "id": "baseten-inference",
+  "company_id": "baseten",
+  "name": "Baseten Inference",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "description": "面向生產 AI 應用的模型推論基礎設施。",
+  "features": [
+    "模型部署",
+    "推論效能最佳化",
+    "企業算力"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Baseten Series D",
+      "url": "https://www.baseten.co/blog/announcing-baseten-150m-series-d/",
+      "publisher": "Baseten",
+      "published_date": "2025-09-05",
+      "source_type": "official"
+    },
+    {
+      "title": "Baseten Series G",
+      "url": "https://www.baseten.co/blog/announcing-our-series-g/",
+      "publisher": "Baseten",
+      "published_date": "2026-12-03",
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.baseten.co/blog/announcing-baseten-150m-series-d/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

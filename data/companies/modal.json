@@ -1,0 +1,28 @@
+{
+  "id": "modal",
+  "name_zh": null,
+  "name_en": "Modal",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "面向開發者的雲端運算平台，透過程式化介面配置 GPU 執行環境。",
+  "sources": [
+    {
+      "title": "Modal B200與H200上線",
+      "url": "https://modal.com/blog/introducing-b200-h200",
+      "publisher": "Modal",
+      "published_date": "2025-05-30",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://modal.com/"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "qdrant",
+  "name_zh": null,
+  "name_en": "Qdrant",
+  "headquarters": {
+    "country_code": "DE",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "開源向量資料庫與受管理向量搜尋服務供應商，提供可部署至客戶環境的混合雲產品。",
+  "sources": [
+    {
+      "title": "Qdrant Hybrid Cloud",
+      "url": "https://qdrant.tech/blog/hybrid-cloud/",
+      "publisher": "Qdrant",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://qdrant.tech/"
+}

@@ -1,0 +1,45 @@
+{
+  "id": "langsmith-deployment",
+  "company_id": "langchain",
+  "name": "LangSmith Deployment",
+  "category_ids": [
+    "agentic_ai_platform",
+    "ai_developer_tools"
+  ],
+  "description": "原 LangGraph Platform，提供長時間、有狀態的 Agent 部署管理。",
+  "features": [
+    "Agent 部署",
+    "狀態管理",
+    "可擴充執行環境"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "LangSmith Deployment",
+      "url": "https://www.langchain.com/langsmith/deployment",
+      "publisher": "LangChain",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "LangGraph Platform GA 與更名說明",
+      "url": "https://www.langchain.com/blog/langgraph-platform-ga",
+      "publisher": "LangChain",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "LangChain B輪融資公告",
+      "url": "https://www.langchain.com/blog/series-b",
+      "publisher": "LangChain",
+      "published_date": "2025-10-20",
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://www.langchain.com/langsmith/deployment",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

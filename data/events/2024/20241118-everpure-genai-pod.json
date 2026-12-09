@@ -1,0 +1,29 @@
+{
+  "id": "20241118-everpure-genai-pod",
+  "title": "Pure Storage 宣布 GenAI Pod 及 FlashBlade 認證",
+  "event_date": "2024-11-18",
+  "published_date": "2024-11-18",
+  "event_type": "product_launch",
+  "company_ids": [
+    "everpure",
+    "nvidia"
+  ],
+  "product_ids": [
+    "everpure-genai-pod",
+    "everpure-flashblade"
+  ],
+  "summary": "公布整合式 GenAI Pod 設計，並宣布 FlashBlade//S500 獲 NVIDIA DGX SuperPOD 認證。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "GenAI Pod 公告",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/pure-storage-introduces-new-genai-pod.html",
+      "publisher": "Pure Storage",
+      "published_date": "2024-11-18",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "儲存平台與運算、軟體生態協同驗證可降低系統整合門檻。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "weaviate-cloud",
+  "company_id": "weaviate",
+  "name": "Weaviate Cloud",
+  "category_ids": [
+    "rag",
+    "ai_infrastructure"
+  ],
+  "description": "受管理的向量資料庫服務。",
+  "features": [
+    "向量檢索",
+    "多向量嵌入",
+    "資料庫管理"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Weaviate Cloud 文件",
+      "url": "https://docs.weaviate.io/cloud",
+      "publisher": "Weaviate",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Weaviate 1.30",
+      "url": "https://weaviate.io/blog/weaviate-1-30-release",
+      "publisher": "Weaviate",
+      "published_date": "2025-04-08",
+      "source_type": "official"
+    }
+  ],
+  "architecture": null,
+  "official_url": "https://docs.weaviate.io/cloud",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

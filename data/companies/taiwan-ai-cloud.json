@@ -1,0 +1,52 @@
+{
+  "id": "taiwan-ai-cloud",
+  "name_zh": "台智雲",
+  "name_en": "Taiwan AI Cloud",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "淡水區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud",
+    "ai_model",
+    "it_services"
+  ],
+  "description": "台灣智慧雲端服務股份有限公司，提供 AI 超級電腦建置、算力調度及模型與應用服務，以主權 AI 為重點。",
+  "sources": [
+    {
+      "title": "台智雲公司簡介",
+      "url": "https://www.twcloud.ai/company/",
+      "publisher": "台智雲",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "台智雲總部與辦公室",
+      "url": "https://www.twcloud.ai/contact-us/",
+      "publisher": "台智雲",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AI模型應用服務",
+      "url": "https://www.twcloud.ai/ai-cloud/afs-model/",
+      "publisher": "台智雲",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "政府主權AI與晶創26",
+      "url": "https://www.twcloud.ai/government_sovereign_ai/",
+      "publisher": "台智雲",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "7735",
+  "website": "https://www.twcloud.ai/"
+}

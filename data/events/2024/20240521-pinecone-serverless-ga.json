@@ -1,0 +1,27 @@
+{
+  "id": "20240521-pinecone-serverless-ga",
+  "title": "Pinecone Serverless 正式商用",
+  "event_date": "2024-05-21",
+  "published_date": "2024-05-21",
+  "event_type": "product_launch",
+  "company_ids": [
+    "pinecone"
+  ],
+  "product_ids": [
+    "pinecone-serverless"
+  ],
+  "summary": "Pinecone 宣布 serverless 向量資料庫進入 GA 階段。",
+  "status": "commercially_available",
+  "sources": [
+    {
+      "title": "Pinecone Serverless 正式商用",
+      "url": "https://www.pinecone.io/newsroom/pinecone-makes-accurate-fast-scalable-generative-ai-accessible-to-organizations-large-and-small-with-launch-of-its-serverless-vector-database/",
+      "publisher": "Pinecone",
+      "published_date": "2024-05-21",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "受管理向量資料庫降低 AI 應用檢索基礎設施的維運負擔。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}
