@@ -1,0 +1,40 @@
+{
+  "id": "20260212-demo-hanriver-formosa-mou",
+  "title": "【示範】Han River Chips 與福爾摩沙矽晶簽署 HBM 整合 MOU",
+  "event_date": "2026-02-12",
+  "published_date": "2026-02-12",
+  "event_type": "technology_partnership",
+  "company_ids": [
+    "demo-hanriver-chips",
+    "demo-formosa-silicon"
+  ],
+  "company_roles": [],
+  "product_ids": [],
+  "relationship_ids": [
+    "demo-hanriver-chips-technology-partnership-demo-formosa-silicon"
+  ],
+  "summary": "【示範資料】Han River Chips 與福爾摩沙矽晶簽署 HBM 整合 MOU。此事件為虛構的展示內容，用於測試時間軸、日報與跨頁連結，並非真實新聞。",
+  "company_context": "【示範】涉事公司皆為虛構企業，詳見各公司頁。",
+  "product_details": null,
+  "technical_details": "【示範】技術架構與模型說明區塊；未公開資訊應標示為未公開。",
+  "business_details": "【示範】部署方式與商業模式說明區塊。",
+  "strategic_analysis": "【示範分析】策略意義說明區塊（分析，非事實）。",
+  "industry_analysis": null,
+  "status": "mou_signed",
+  "amount": null,
+  "currency": null,
+  "tags": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "[DEMO] Han River Chips 與福爾摩沙矽晶簽署 HBM 整合 MOU",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/20260212-demo-hanriver-formosa-mou",
+      "published_date": "2026-02-12",
+      "source_type": "news"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

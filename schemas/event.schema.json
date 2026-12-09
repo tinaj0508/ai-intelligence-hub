@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event.schema.json",
+  "title": "Industry Event (single source of truth for news, timelines, products and relationships)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "title", "event_date", "published_date", "event_type", "company_ids", "summary", "status", "sources", "created_at", "updated_at"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id", "description": "建議格式：YYYYMMDD-主要公司-簡短描述，例如 20240604-phison-aidaptiv-launch。" },
+    "title": { "type": "string", "minLength": 4, "maxLength": 300 },
+    "event_date": { "$ref": "common.schema.json#/$defs/nullableDate", "description": "事件實際發生日期（宣布、簽約、交易完成）。不確定時 null。" },
+    "published_date": { "$ref": "common.schema.json#/$defs/date", "description": "最早報導日期。" },
+    "event_type": {
+      "type": "string",
+      "enum": [
+        "product_launch",
+        "product_update",
+        "acquisition",
+        "merger",
+        "strategic_investment",
+        "funding",
+        "strategic_partnership",
+        "technology_partnership",
+        "distribution",
+        "hardware_software_integration",
+        "enterprise_adoption",
+        "ai_infrastructure",
+        "research_milestone",
+        "other"
+      ]
+    },
+    "company_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "minItems": 1, "uniqueItems": true, "description": "第一個為主要公司。" },
+    "company_roles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["company_id", "role"],
+        "properties": {
+          "company_id": { "$ref": "common.schema.json#/$defs/id" },
+          "role": { "type": "string", "enum": ["primary", "acquirer", "acquired", "investor", "investee", "partner", "customer", "supplier", "distributor", "other"] }
+        }
+      }
+    },
+    "product_ids": { "$ref": "common.schema.json#/$defs/idList" },
+    "relationship_ids": { "$ref": "common.schema.json#/$defs/idList" },
+    "summary": { "type": "string", "minLength": 10, "maxLength": 4000 },
+    "company_context": { "$ref": "common.schema.json#/$defs/nullableText", "description": "所有主要涉事公司簡介（若公司已收錄，亦會連到公司頁）。" },
+    "product_details": { "$ref": "common.schema.json#/$defs/nullableText", "description": "產品功能及應用情境。" },
+    "technical_details": { "$ref": "common.schema.json#/$defs/nullableText", "description": "技術架構及模型。" },
+    "business_details": { "$ref": "common.schema.json#/$defs/nullableText", "description": "部署方式及商業模式；合作或投資背景。" },
+    "strategic_analysis": { "$ref": "common.schema.json#/$defs/nullableText", "description": "企業合作與策略意義（分析）。" },
+    "industry_analysis": { "$ref": "common.schema.json#/$defs/nullableText", "description": "產業分析（分析）。" },
+    "status": { "$ref": "common.schema.json#/$defs/status" },
+    "amount": { "type": ["number", "null"], "minimum": 0 },
+    "currency": { "type": ["string", "null"], "pattern": "^[A-Z]{3}$" },
+    "tags": { "$ref": "common.schema.json#/$defs/stringList" },
+    "images": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/image" } },
+    "sources": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/source" }, "minItems": 1 },
+    "demo": { "$ref": "common.schema.json#/$defs/demo" },
+    "created_at": { "$ref": "common.schema.json#/$defs/date" },
+    "updated_at": { "$ref": "common.schema.json#/$defs/date" }
+  }
+}

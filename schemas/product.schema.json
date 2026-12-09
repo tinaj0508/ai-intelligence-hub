@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "product.schema.json",
+  "title": "AI Product",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "company_id", "name", "category_ids", "sources", "created_at", "updated_at"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "company_id": { "$ref": "common.schema.json#/$defs/id" },
+    "name": { "$ref": "common.schema.json#/$defs/shortText" },
+    "aliases": { "$ref": "common.schema.json#/$defs/stringList" },
+    "category_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "minItems": 1, "uniqueItems": true },
+    "description": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "problems_solved": { "$ref": "common.schema.json#/$defs/stringList" },
+    "features": { "$ref": "common.schema.json#/$defs/stringList" },
+    "models": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "origin"],
+        "properties": {
+          "name": { "$ref": "common.schema.json#/$defs/shortText" },
+          "provider_company_id": { "oneOf": [{ "$ref": "common.schema.json#/$defs/id" }, { "type": "null" }] },
+          "provider_name": { "type": ["string", "null"], "maxLength": 200 },
+          "origin": { "type": "string", "enum": ["in_house", "third_party", "open_source", "undisclosed"] }
+        }
+      }
+    },
+    "model_origin": { "type": ["string", "null"], "enum": ["in_house", "third_party", "hybrid", "undisclosed", null] },
+    "architecture": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "deployment": {
+      "type": "array",
+      "items": { "type": "string", "enum": ["cloud", "saas", "on_premise", "hybrid", "edge", "appliance", "device", "undisclosed"] },
+      "uniqueItems": true
+    },
+    "hardware_requirements": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "target_customers": { "$ref": "common.schema.json#/$defs/stringList" },
+    "use_cases": { "$ref": "common.schema.json#/$defs/stringList" },
+    "business_model": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "competitor_product_ids": { "$ref": "common.schema.json#/$defs/idList" },
+    "competitors": { "$ref": "common.schema.json#/$defs/stringList", "description": "尚未收錄為產品實體的競品名稱。" },
+    "launch_date": { "$ref": "common.schema.json#/$defs/nullableDate" },
+    "lifecycle": { "type": ["string", "null"], "enum": ["announced", "preview", "beta", "ga", "discontinued", "undisclosed", null] },
+    "official_url": { "$ref": "common.schema.json#/$defs/nullableUrl" },
+    "images": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/image" } },
+    "sources": { "$ref": "common.schema.json#/$defs/sources" },
+    "demo": { "$ref": "common.schema.json#/$defs/demo" },
+    "created_at": { "$ref": "common.schema.json#/$defs/date" },
+    "updated_at": { "$ref": "common.schema.json#/$defs/date" }
+  }
+}

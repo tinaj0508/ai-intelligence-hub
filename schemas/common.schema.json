@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Common definitions",
+  "$defs": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 120,
+      "description": "Stable kebab-case id. Never change an id once published; it is used in URLs and references."
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "description": "ISO 8601 calendar date YYYY-MM-DD (Asia/Taipei)."
+    },
+    "nullableDate": { "oneOf": [{ "$ref": "#/$defs/date" }, { "type": "null" }] },
+    "url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://",
+      "maxLength": 2000
+    },
+    "nullableUrl": { "oneOf": [{ "$ref": "#/$defs/url" }, { "type": "null" }] },
+    "text": { "type": "string", "maxLength": 20000 },
+    "nullableText": { "type": ["string", "null"], "maxLength": 20000 },
+    "shortText": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "stringList": { "type": "array", "items": { "type": "string", "minLength": 1, "maxLength": 500 }, "uniqueItems": true },
+    "idList": { "type": "array", "items": { "$ref": "#/$defs/id" }, "uniqueItems": true },
+    "countryCode": { "type": "string", "pattern": "^[A-Z]{2}$", "description": "ISO 3166-1 alpha-2, e.g. TW, US, JP." },
+    "status": {
+      "type": "string",
+      "enum": [
+        "rumor",
+        "announced",
+        "mou_signed",
+        "agreement_signed",
+        "deal_completed",
+        "product_released",
+        "commercially_available",
+        "terminated",
+        "cancelled"
+      ],
+      "description": "Lifecycle status. rumor=傳聞, announced=宣布, mou_signed=簽署 MOU, agreement_signed=簽署正式協議, deal_completed=交易完成, product_released=產品發布, commercially_available=正式商用, terminated=終止, cancelled=取消."
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "url", "source_type"],
+      "properties": {
+        "title": { "$ref": "#/$defs/shortText" },
+        "publisher": { "type": ["string", "null"], "maxLength": 200 },
+        "url": { "$ref": "#/$defs/url" },
+        "published_date": { "$ref": "#/$defs/nullableDate" },
+        "accessed_date": { "$ref": "#/$defs/nullableDate" },
+        "source_type": {
+          "type": "string",
+          "enum": ["official", "press_release", "news", "regulatory_filing", "analyst_report", "other"]
+        },
+        "language": { "type": ["string", "null"], "maxLength": 20 }
+      }
+    },
+    "sources": { "type": "array", "items": { "$ref": "#/$defs/source" } },
+    "image": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["url", "alt", "credit", "source_url"],
+      "description": "Only images with a clear legal source (official press kit, own work, CC license).",
+      "properties": {
+        "url": { "$ref": "#/$defs/url" },
+        "alt": { "$ref": "#/$defs/shortText" },
+        "credit": { "$ref": "#/$defs/shortText" },
+        "source_url": { "$ref": "#/$defs/url" },
+        "license": { "type": ["string", "null"], "maxLength": 200 }
+      }
+    },
+    "demo": {
+      "type": "boolean",
+      "description": "true only for clearly-labelled demo records in data-demo/. Forbidden in data/."
+    }
+  }
+}

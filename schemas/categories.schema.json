@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "categories.schema.json",
+  "title": "Taxonomy",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["industry_groups", "industries", "product_categories"],
+  "properties": {
+    "industry_groups": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name_zh", "name_en", "color"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "name_zh": { "type": "string" },
+          "name_en": { "type": "string" },
+          "color": { "type": "string", "pattern": "^#[0-9a-fA-F]{6}$" }
+        }
+      }
+    },
+    "industries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name_zh", "name_en", "group_id"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "name_zh": { "type": "string" },
+          "name_en": { "type": "string" },
+          "group_id": { "$ref": "common.schema.json#/$defs/id" }
+        }
+      }
+    },
+    "product_categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name_zh", "name_en"],
+        "properties": {
+          "id": { "$ref": "common.schema.json#/$defs/id" },
+          "name_zh": { "type": "string" },
+          "name_en": { "type": "string" },
+          "description": { "type": ["string", "null"] }
+        }
+      }
+    }
+  }
+}

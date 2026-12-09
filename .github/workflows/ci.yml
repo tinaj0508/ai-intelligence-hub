@@ -1,0 +1,37 @@
+# Validation only. Runs for pull requests (including forks) with a read-only token and no secrets.
+# It never deploys and never runs any AI research.
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Validate data (schema, references, duplicates, unsafe content)
+        run: npm run validate:data
+      - run: npm run typecheck
+      - run: npm test
+      - name: Build (production data only — demo data is never included)
+        run: npm run build
+      - name: Scan source and build output for credentials
+        run: npm run check:secrets

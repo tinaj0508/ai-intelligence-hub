@@ -1,0 +1,49 @@
+{
+  "id": "20251015-demo-cloudbay-invests-lantern",
+  "title": "【示範】雲灣電信策略投資燈塔智能",
+  "event_date": "2025-10-15",
+  "published_date": "2025-10-15",
+  "event_type": "strategic_investment",
+  "company_ids": [
+    "demo-cloudbay-telecom",
+    "demo-lantern-software"
+  ],
+  "company_roles": [
+    {
+      "company_id": "demo-cloudbay-telecom",
+      "role": "investor"
+    },
+    {
+      "company_id": "demo-lantern-software",
+      "role": "investee"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "demo-cloudbay-telecom-investment-demo-lantern-software"
+  ],
+  "summary": "【示範資料】雲灣電信策略投資燈塔智能。此事件為虛構的展示內容，用於測試時間軸、日報與跨頁連結，並非真實新聞。",
+  "company_context": "【示範】涉事公司皆為虛構企業，詳見各公司頁。",
+  "product_details": null,
+  "technical_details": "【示範】技術架構與模型說明區塊；未公開資訊應標示為未公開。",
+  "business_details": "【示範】部署方式與商業模式說明區塊。",
+  "strategic_analysis": "【示範分析】策略意義說明區塊（分析，非事實）。",
+  "industry_analysis": null,
+  "status": "deal_completed",
+  "amount": 12000000,
+  "currency": "USD",
+  "tags": [],
+  "images": [],
+  "sources": [
+    {
+      "title": "[DEMO] 雲灣電信策略投資燈塔智能",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/20251015-demo-cloudbay-invests-lantern",
+      "published_date": "2025-10-15",
+      "source_type": "news"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

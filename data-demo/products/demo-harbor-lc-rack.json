@@ -1,0 +1,51 @@
+{
+  "id": "demo-harbor-lc-rack",
+  "company_id": "demo-harbor-server",
+  "name": "Harbor LC Rack（示範）",
+  "aliases": [],
+  "category_ids": [
+    "ai_server",
+    "ai_infrastructure"
+  ],
+  "description": "【示範資料】Harbor LC Rack（示範） 為虛構的展示用產品，用於呈現產品頁版面與資料關聯。",
+  "problems_solved": [
+    "示範：降低企業導入 AI 的門檻"
+  ],
+  "features": [
+    "示範功能 A",
+    "示範功能 B"
+  ],
+  "models": [],
+  "model_origin": null,
+  "architecture": null,
+  "deployment": [
+    "on_premise",
+    "appliance"
+  ],
+  "hardware_requirements": null,
+  "target_customers": [
+    "企業 IT 部門（示範）"
+  ],
+  "use_cases": [
+    "示範應用情境"
+  ],
+  "business_model": null,
+  "competitor_product_ids": [],
+  "competitors": [],
+  "launch_date": "2025-03-18",
+  "lifecycle": "ga",
+  "official_url": "https://example.com/demo/demo-harbor-lc-rack",
+  "images": [],
+  "sources": [
+    {
+      "title": "[DEMO] Harbor LC Rack（示範） 產品頁",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-harbor-lc-rack-page",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

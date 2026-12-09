@@ -1,0 +1,24 @@
+{
+  "id": "demo-cloudbay-telecom-investment-demo-lantern-software",
+  "source_company_id": "demo-cloudbay-telecom",
+  "target_company_id": "demo-lantern-software",
+  "relationship_type": "investment",
+  "investor_kind": "company",
+  "individual_name": null,
+  "event_ids": [
+    "20251015-demo-cloudbay-invests-lantern"
+  ],
+  "product_ids": [],
+  "start_date": "2025-10-15",
+  "end_date": null,
+  "status": "deal_completed",
+  "amount": 12000000,
+  "currency": "USD",
+  "ownership_percent": null,
+  "description": "【示範】企業關係說明。",
+  "strategic_analysis": "【示範分析】此關係的策略意義（分析）。",
+  "sources": [],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "demo-cloudbay-gpu-cloud",
+  "company_id": "demo-cloudbay-telecom",
+  "name": "CloudBay 主權 GPU 雲（示範）",
+  "aliases": [],
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "【示範資料】CloudBay 主權 GPU 雲（示範） 為虛構的展示用產品，用於呈現產品頁版面與資料關聯。",
+  "problems_solved": [
+    "示範：降低企業導入 AI 的門檻"
+  ],
+  "features": [
+    "示範功能 A",
+    "示範功能 B"
+  ],
+  "models": [],
+  "model_origin": null,
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "hardware_requirements": null,
+  "target_customers": [
+    "企業 IT 部門（示範）"
+  ],
+  "use_cases": [
+    "示範應用情境"
+  ],
+  "business_model": null,
+  "competitor_product_ids": [],
+  "competitors": [],
+  "launch_date": "2025-09-01",
+  "lifecycle": "ga",
+  "official_url": "https://example.com/demo/demo-cloudbay-gpu-cloud",
+  "images": [],
+  "sources": [
+    {
+      "title": "[DEMO] CloudBay 主權 GPU 雲（示範） 產品頁",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-cloudbay-gpu-cloud-page",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

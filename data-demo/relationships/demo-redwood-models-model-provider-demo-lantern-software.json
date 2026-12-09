@@ -1,0 +1,27 @@
+{
+  "id": "demo-redwood-models-model-provider-demo-lantern-software",
+  "source_company_id": "demo-redwood-models",
+  "target_company_id": "demo-lantern-software",
+  "relationship_type": "model_provider",
+  "investor_kind": null,
+  "individual_name": null,
+  "event_ids": [
+    "20250115-demo-lantern-askdb"
+  ],
+  "product_ids": [
+    "demo-lantern-askdb",
+    "demo-redwood-r2"
+  ],
+  "start_date": "2025-01-15",
+  "end_date": null,
+  "status": "commercially_available",
+  "amount": null,
+  "currency": null,
+  "ownership_percent": null,
+  "description": "【示範】企業關係說明。",
+  "strategic_analysis": "【示範分析】此關係的策略意義（分析）。",
+  "sources": [],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

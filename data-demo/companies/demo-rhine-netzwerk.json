@@ -1,0 +1,49 @@
+{
+  "id": "demo-rhine-netzwerk",
+  "name_zh": null,
+  "name_en": "Rhine Netzwerk (Demo)",
+  "aliases": [],
+  "stock_code": null,
+  "exchange": null,
+  "headquarters": {
+    "country_code": "DE",
+    "admin_area": "Bavaria",
+    "city": "Munich",
+    "address": null,
+    "coordinates": {
+      "lat": 48.1351,
+      "lng": 11.582
+    }
+  },
+  "founded_year": 2011,
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_networking"
+  ],
+  "description": "【示範資料】Rhine Netzwerk (Demo) 為虛構的展示用企業，主要業務為AI 資料中心交換器與光通訊。此內容僅用於開發測試，不代表任何真實公司。",
+  "core_business": [
+    "AI 資料中心交換器與光通訊"
+  ],
+  "representative_products": [
+    "800G 交換器"
+  ],
+  "target_customers": [
+    "企業客戶（示範）"
+  ],
+  "website": "https://example.com/demo/demo-rhine-netzwerk",
+  "ai_positioning": "【示範】定位於AI 資料中心交換器與光通訊。",
+  "strategy_analysis": "【示範分析】依據示範事件，Rhine Netzwerk (Demo) 的 AI 布局由核心硬體／軟體能力延伸至整合方案與生態系合作。此段落為分析，非事實陳述。",
+  "logo": null,
+  "sources": [
+    {
+      "title": "[DEMO] Rhine Netzwerk (Demo) 公司簡介",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-rhine-netzwerk-profile",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

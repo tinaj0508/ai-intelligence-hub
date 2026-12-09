@@ -1,0 +1,42 @@
+{
+  "id": "20240604-demo-jade-memx-launch",
+  "title": "【示範】玉山儲存發表 JadeMemX AI 訓練記憶體擴充方案",
+  "event_date": "2024-06-04",
+  "published_date": "2024-06-04",
+  "event_type": "product_launch",
+  "company_ids": [
+    "demo-jade-storage"
+  ],
+  "company_roles": [],
+  "product_ids": [
+    "demo-jade-memx"
+  ],
+  "relationship_ids": [],
+  "summary": "【示範資料】玉山儲存發表 JadeMemX AI 訓練記憶體擴充方案。此事件為虛構的展示內容，用於測試時間軸、日報與跨頁連結，並非真實新聞。",
+  "company_context": "【示範】涉事公司皆為虛構企業，詳見各公司頁。",
+  "product_details": "【示範】產品功能與應用情境說明區塊。",
+  "technical_details": "【示範】技術架構與模型說明區塊；未公開資訊應標示為未公開。",
+  "business_details": "【示範】部署方式與商業模式說明區塊。",
+  "strategic_analysis": "【示範分析】策略意義說明區塊（分析，非事實）。",
+  "industry_analysis": null,
+  "status": "product_released",
+  "amount": null,
+  "currency": null,
+  "tags": [
+    "AI 儲存",
+    "LLM 微調"
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "[DEMO] 玉山儲存發表 JadeMemX AI 訓練記憶體擴充方案",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/20240604-demo-jade-memx-launch",
+      "published_date": "2024-06-04",
+      "source_type": "news"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

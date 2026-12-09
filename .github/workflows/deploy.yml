@@ -1,0 +1,55 @@
+# Builds and deploys the static site to GitHub Pages.
+# Only runs on pushes to main (protect main so only the maintainer can push/merge)
+# or manually by a maintainer. Uses no secrets other than GitHub's built-in OIDC
+# token for Pages; never calls any AI / LLM API.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Validate data — any error blocks the deploy
+        run: npm run validate:data
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: Scan source and build output for credentials
+        run: npm run check:secrets
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

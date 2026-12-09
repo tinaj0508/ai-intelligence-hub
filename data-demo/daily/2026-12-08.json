@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-08",
+  "title": "【示範】AI 產業日報",
+  "summary": "【示範資料】本期為展示用日報，包含企業 Agent 平台與醫療 AI 雲端上架兩則虛構事件。",
+  "event_ids": [
+    "20261208-demo-lantern-agent-studio",
+    "20261208-demo-pearl-cloudbay-adoption"
+  ],
+  "industry_analysis": "【示範分析】產業分析區塊（分析，非事實）。",
+  "demo": true,
+  "created_at": "2026-12-08",
+  "updated_at": "2026-12-08"
+}

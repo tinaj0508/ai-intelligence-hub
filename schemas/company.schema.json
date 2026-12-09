@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "company.schema.json",
+  "title": "Company",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name_en", "name_zh", "headquarters", "company_type", "industry_ids", "sources", "created_at", "updated_at"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id" },
+    "name_zh": { "type": ["string", "null"], "maxLength": 200, "description": "繁體中文名稱；無官方中文名時為 null。" },
+    "name_en": { "$ref": "common.schema.json#/$defs/shortText" },
+    "aliases": { "$ref": "common.schema.json#/$defs/stringList", "description": "其他名稱、簡稱、舊名，用於搜尋與重複辨識。" },
+    "stock_code": { "type": ["string", "null"], "maxLength": 20, "description": "僅作識別用途，例如 8299。" },
+    "exchange": { "type": ["string", "null"], "enum": ["TWSE", "TPEx", "TWSE-ESB", "NASDAQ", "NYSE", "TSE", "KRX", "HKEX", "SSE", "SZSE", "LSE", "Euronext", "other", null] },
+    "headquarters": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["country_code", "admin_area", "city", "coordinates"],
+      "properties": {
+        "country_code": { "$ref": "common.schema.json#/$defs/countryCode" },
+        "admin_area": { "type": ["string", "null"], "maxLength": 100, "description": "台灣企業填寫縣市正式名稱，例如 新竹市、臺北市（使用「臺」）。其他國家可填州／省。" },
+        "city": { "type": ["string", "null"], "maxLength": 100 },
+        "address": { "type": ["string", "null"], "maxLength": 300 },
+        "coordinates": {
+          "description": "僅在有查證來源時填寫；未知時 null，網站會以縣市或國家層級顯示。",
+          "oneOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["lat", "lng"],
+              "properties": {
+                "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+                "lng": { "type": "number", "minimum": -180, "maximum": 180 }
+              }
+            },
+            { "type": "null" }
+          ]
+        }
+      }
+    },
+    "founded_year": { "type": ["integer", "null"], "minimum": 1800, "maximum": 2100 },
+    "company_type": {
+      "type": "string",
+      "enum": ["public_company", "private_company", "startup", "subsidiary", "government", "research_institute", "nonprofit", "other"]
+    },
+    "industry_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "minItems": 1, "uniqueItems": true },
+    "description": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "core_business": { "$ref": "common.schema.json#/$defs/stringList" },
+    "representative_products": { "$ref": "common.schema.json#/$defs/stringList" },
+    "target_customers": { "$ref": "common.schema.json#/$defs/stringList" },
+    "website": { "$ref": "common.schema.json#/$defs/nullableUrl" },
+    "ai_positioning": { "$ref": "common.schema.json#/$defs/nullableText", "description": "AI 產業定位（事實描述）。" },
+    "strategy_analysis": { "$ref": "common.schema.json#/$defs/nullableText", "description": "發展路線分析。網站會明確標示為「分析」，與事實區分。" },
+    "logo": { "oneOf": [{ "$ref": "common.schema.json#/$defs/image" }, { "type": "null" }] },
+    "sources": { "$ref": "common.schema.json#/$defs/sources" },
+    "demo": { "$ref": "common.schema.json#/$defs/demo" },
+    "created_at": { "$ref": "common.schema.json#/$defs/date" },
+    "updated_at": { "$ref": "common.schema.json#/$defs/date" }
+  }
+}

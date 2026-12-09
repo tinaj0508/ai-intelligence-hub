@@ -1,0 +1,11 @@
+{
+  "name": "AI Intelligence Hub",
+  "short_name": "AI Hub",
+  "tagline": "台灣與全球 AI 產業情報知識庫",
+  "description": "追蹤台灣與全球企業的 AI 產品、技術、企業關係與每日產業情報。非投資建議平台。",
+  "language": "zh-Hant-TW",
+  "timezone": "Asia/Taipei",
+  "repository_url": "https://github.com/tinaj0508/ai-intelligence-hub",
+  "default_theme": "dark",
+  "daily_brief_max_items": 15
+}

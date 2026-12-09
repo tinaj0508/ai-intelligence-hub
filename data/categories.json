@@ -1,0 +1,51 @@
+{
+  "industry_groups": [
+    { "id": "chips_hardware", "name_zh": "晶片與硬體", "name_en": "Chips & Hardware", "color": "#22d3ee" },
+    { "id": "infrastructure", "name_zh": "AI 基礎設施", "name_en": "AI Infrastructure", "color": "#60a5fa" },
+    { "id": "software_platform", "name_zh": "軟體與平台", "name_en": "Software & Platforms", "color": "#a78bfa" },
+    { "id": "services_telecom", "name_zh": "服務、電信與雲端", "name_en": "Services, Telecom & Cloud", "color": "#fbbf24" },
+    { "id": "vertical_ai", "name_zh": "垂直產業應用", "name_en": "Vertical AI", "color": "#34d399" },
+    { "id": "physical_ai", "name_zh": "製造與機器人", "name_en": "Manufacturing & Robotics", "color": "#fb7185" }
+  ],
+  "industries": [
+    { "id": "semiconductor", "name_zh": "半導體與 AI 晶片", "name_en": "Semiconductor & AI Chips", "group_id": "chips_hardware" },
+    { "id": "electronics_components", "name_zh": "電子零組件", "name_en": "Electronic Components", "group_id": "chips_hardware" },
+    { "id": "ai_server", "name_zh": "AI 伺服器", "name_en": "AI Servers", "group_id": "infrastructure" },
+    { "id": "ai_storage", "name_zh": "AI 儲存", "name_en": "AI Storage", "group_id": "infrastructure" },
+    { "id": "ai_networking", "name_zh": "AI 網通", "name_en": "AI Networking", "group_id": "infrastructure" },
+    { "id": "ai_cooling_infra", "name_zh": "AI 散熱與基礎設施", "name_en": "AI Cooling & Facilities", "group_id": "infrastructure" },
+    { "id": "ai_model", "name_zh": "AI 模型與平台", "name_en": "AI Models & Platforms", "group_id": "software_platform" },
+    { "id": "enterprise_software", "name_zh": "企業軟體", "name_en": "Enterprise Software", "group_id": "software_platform" },
+    { "id": "it_services", "name_zh": "資訊服務與 SI", "name_en": "IT Services & SI", "group_id": "services_telecom" },
+    { "id": "telecom_cloud", "name_zh": "電信與雲端", "name_en": "Telecom & Cloud", "group_id": "services_telecom" },
+    { "id": "fintech", "name_zh": "金融科技", "name_en": "FinTech", "group_id": "vertical_ai" },
+    { "id": "healthcare_ai", "name_zh": "醫療 AI", "name_en": "Healthcare AI", "group_id": "vertical_ai" },
+    { "id": "vertical_ai", "name_zh": "垂直產業 AI", "name_en": "Vertical AI", "group_id": "vertical_ai" },
+    { "id": "smart_manufacturing", "name_zh": "智慧製造", "name_en": "Smart Manufacturing", "group_id": "physical_ai" },
+    { "id": "robotics", "name_zh": "機器人", "name_en": "Robotics", "group_id": "physical_ai" }
+  ],
+  "product_categories": [
+    { "id": "llm_foundation_model", "name_zh": "LLM／基礎模型", "name_en": "LLM / Foundation Model" },
+    { "id": "ai_agent", "name_zh": "AI Agent", "name_en": "AI Agent" },
+    { "id": "agentic_ai_platform", "name_zh": "Agentic AI 平台", "name_en": "Agentic AI Platform" },
+    { "id": "rag", "name_zh": "RAG", "name_en": "Retrieval-Augmented Generation" },
+    { "id": "genbi_text_to_sql", "name_zh": "GenBI／Text-to-SQL", "name_en": "GenBI / Text-to-SQL" },
+    { "id": "ai_gateway", "name_zh": "AI Gateway", "name_en": "AI Gateway" },
+    { "id": "ai_governance", "name_zh": "AI 治理", "name_en": "AI Governance" },
+    { "id": "ai_security", "name_zh": "AI 資安", "name_en": "AI Security" },
+    { "id": "ai_developer_tools", "name_zh": "AI 開發者工具", "name_en": "AI Developer Tools" },
+    { "id": "ai_infrastructure", "name_zh": "AI 基礎設施", "name_en": "AI Infrastructure" },
+    { "id": "ai_accelerator", "name_zh": "AI 加速器", "name_en": "AI Accelerator" },
+    { "id": "ai_server", "name_zh": "AI 伺服器", "name_en": "AI Server" },
+    { "id": "ai_storage", "name_zh": "AI 儲存", "name_en": "AI Storage" },
+    { "id": "ai_networking", "name_zh": "AI 網通", "name_en": "AI Networking" },
+    { "id": "edge_ai", "name_zh": "Edge AI", "name_en": "Edge AI" },
+    { "id": "ai_pc", "name_zh": "AI PC", "name_en": "AI PC" },
+    { "id": "asr_tts", "name_zh": "語音辨識／合成", "name_en": "ASR / TTS" },
+    { "id": "computer_vision", "name_zh": "電腦視覺", "name_en": "Computer Vision" },
+    { "id": "video_generation", "name_zh": "影片生成", "name_en": "Video Generation" },
+    { "id": "physical_ai", "name_zh": "Physical AI", "name_en": "Physical AI" },
+    { "id": "robotics", "name_zh": "機器人", "name_en": "Robotics" },
+    { "id": "vertical_ai_application", "name_zh": "垂直產業 AI 應用", "name_en": "Vertical AI Application" }
+  ]
+}

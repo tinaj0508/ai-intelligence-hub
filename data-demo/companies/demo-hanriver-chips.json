@@ -1,0 +1,46 @@
+{
+  "id": "demo-hanriver-chips",
+  "name_zh": null,
+  "name_en": "Han River Chips (Demo)",
+  "aliases": [],
+  "stock_code": null,
+  "exchange": null,
+  "headquarters": {
+    "country_code": "KR",
+    "admin_area": "Gyeonggi",
+    "city": "Seongnam",
+    "address": null,
+    "coordinates": null
+  },
+  "founded_year": 1999,
+  "company_type": "public_company",
+  "industry_ids": [
+    "semiconductor"
+  ],
+  "description": "【示範資料】Han River Chips (Demo) 為虛構的展示用企業，主要業務為HBM 記憶體與先進封裝。此內容僅用於開發測試，不代表任何真實公司。",
+  "core_business": [
+    "HBM 記憶體與先進封裝"
+  ],
+  "representative_products": [
+    "HBM 記憶體"
+  ],
+  "target_customers": [
+    "企業客戶（示範）"
+  ],
+  "website": "https://example.com/demo/demo-hanriver-chips",
+  "ai_positioning": "【示範】定位於HBM 記憶體與先進封裝。",
+  "strategy_analysis": "【示範分析】依據示範事件，Han River Chips (Demo) 的 AI 布局由核心硬體／軟體能力延伸至整合方案與生態系合作。此段落為分析，非事實陳述。",
+  "logo": null,
+  "sources": [
+    {
+      "title": "[DEMO] Han River Chips (Demo) 公司簡介",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-hanriver-chips-profile",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "relationship.schema.json",
+  "title": "Company Relationship (directed: source -> target)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "source_company_id", "target_company_id", "relationship_type", "status", "event_ids", "created_at", "updated_at"],
+  "properties": {
+    "id": { "$ref": "common.schema.json#/$defs/id", "description": "建議格式：來源公司-關係類型-目標公司，例如 nvidia-strategic-partnership-foxconn。" },
+    "source_company_id": { "$ref": "common.schema.json#/$defs/id" },
+    "target_company_id": { "$ref": "common.schema.json#/$defs/id" },
+    "relationship_type": {
+      "type": "string",
+      "enum": [
+        "investment",
+        "acquisition",
+        "merger",
+        "parent_subsidiary",
+        "joint_venture",
+        "strategic_partnership",
+        "technology_partnership",
+        "supplier",
+        "model_provider",
+        "integration_partner",
+        "distribution",
+        "customer"
+      ],
+      "description": "方向：investment=source 投資 target；acquisition=source 收購 target；parent_subsidiary=source 為母公司；supplier/model_provider=source 供應 target；distribution=source 代理經銷 target 的產品；customer=source 是 target 的客戶。"
+    },
+    "investor_kind": { "type": ["string", "null"], "enum": ["company", "executive_personal", "fund", null], "description": "投資類關係必填：公司投資或負責人個人投資。" },
+    "individual_name": { "type": ["string", "null"], "maxLength": 200, "description": "investor_kind=executive_personal 時的個人姓名（公開資訊）。" },
+    "event_ids": { "$ref": "common.schema.json#/$defs/idList" },
+    "product_ids": { "$ref": "common.schema.json#/$defs/idList" },
+    "start_date": { "$ref": "common.schema.json#/$defs/nullableDate" },
+    "end_date": { "$ref": "common.schema.json#/$defs/nullableDate" },
+    "status": { "$ref": "common.schema.json#/$defs/status" },
+    "amount": { "type": ["number", "null"], "minimum": 0 },
+    "currency": { "type": ["string", "null"], "pattern": "^[A-Z]{3}$" },
+    "ownership_percent": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+    "description": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "strategic_analysis": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "sources": { "$ref": "common.schema.json#/$defs/sources" },
+    "demo": { "$ref": "common.schema.json#/$defs/demo" },
+    "created_at": { "$ref": "common.schema.json#/$defs/date" },
+    "updated_at": { "$ref": "common.schema.json#/$defs/date" }
+  }
+}

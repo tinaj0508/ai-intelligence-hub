@@ -1,0 +1,55 @@
+{
+  "id": "20250901-demo-cloudbay-gpu-cloud",
+  "title": "【示範】雲灣電信啟用主權 GPU 雲，採用港灣伺服器機櫃",
+  "event_date": "2025-09-01",
+  "published_date": "2025-09-01",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "demo-cloudbay-telecom",
+    "demo-harbor-server"
+  ],
+  "company_roles": [
+    {
+      "company_id": "demo-cloudbay-telecom",
+      "role": "primary"
+    },
+    {
+      "company_id": "demo-harbor-server",
+      "role": "supplier"
+    }
+  ],
+  "product_ids": [
+    "demo-cloudbay-gpu-cloud",
+    "demo-harbor-lc-rack"
+  ],
+  "relationship_ids": [
+    "demo-harbor-server-supplier-demo-cloudbay-telecom"
+  ],
+  "summary": "【示範資料】雲灣電信啟用主權 GPU 雲，採用港灣伺服器機櫃。此事件為虛構的展示內容，用於測試時間軸、日報與跨頁連結，並非真實新聞。",
+  "company_context": "【示範】涉事公司皆為虛構企業，詳見各公司頁。",
+  "product_details": "【示範】產品功能與應用情境說明區塊。",
+  "technical_details": "【示範】技術架構與模型說明區塊；未公開資訊應標示為未公開。",
+  "business_details": "【示範】部署方式與商業模式說明區塊。",
+  "strategic_analysis": "【示範分析】策略意義說明區塊（分析，非事實）。",
+  "industry_analysis": null,
+  "status": "commercially_available",
+  "amount": null,
+  "currency": null,
+  "tags": [
+    "主權 AI",
+    "GPU 雲"
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "[DEMO] 雲灣電信啟用主權 GPU 雲，採用港灣伺服器機櫃",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/20250901-demo-cloudbay-gpu-cloud",
+      "published_date": "2025-09-01",
+      "source_type": "news"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

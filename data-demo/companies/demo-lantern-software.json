@@ -1,0 +1,48 @@
+{
+  "id": "demo-lantern-software",
+  "name_zh": "燈塔智能軟體（示範）",
+  "name_en": "Lantern AI Software (Demo)",
+  "aliases": [],
+  "stock_code": null,
+  "exchange": null,
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "臺北市",
+    "address": null,
+    "coordinates": null
+  },
+  "founded_year": 2019,
+  "company_type": "startup",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "description": "【示範資料】燈塔智能軟體（示範） 為虛構的展示用企業，主要業務為企業 RAG 與 GenBI 平台。此內容僅用於開發測試，不代表任何真實公司。",
+  "core_business": [
+    "企業 RAG 與 GenBI 平台"
+  ],
+  "representative_products": [
+    "企業知識助理",
+    "Text-to-SQL 平台"
+  ],
+  "target_customers": [
+    "企業客戶（示範）"
+  ],
+  "website": "https://example.com/demo/demo-lantern-software",
+  "ai_positioning": "【示範】定位於企業 RAG 與 GenBI 平台。",
+  "strategy_analysis": "【示範分析】依據示範事件，燈塔智能軟體（示範） 的 AI 布局由核心硬體／軟體能力延伸至整合方案與生態系合作。此段落為分析，非事實陳述。",
+  "logo": null,
+  "sources": [
+    {
+      "title": "[DEMO] Lantern AI Software (Demo) 公司簡介",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-lantern-software-profile",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

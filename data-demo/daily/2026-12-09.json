@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "title": "【示範】AI 產業日報",
+  "summary": "【示範資料】本期為展示用日報，包含募資、代理經銷與產品更新三則虛構事件。",
+  "event_ids": [
+    "20261209-demo-formosa-npu-x2",
+    "20261209-demo-sakura-orchid-distribution",
+    "20261209-demo-merlion-funding"
+  ],
+  "industry_analysis": "【示範分析】產業分析區塊（分析，非事實）。",
+  "demo": true,
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

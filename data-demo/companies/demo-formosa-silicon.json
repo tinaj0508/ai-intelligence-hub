@@ -1,0 +1,47 @@
+{
+  "id": "demo-formosa-silicon",
+  "name_zh": "福爾摩沙矽晶（示範）",
+  "name_en": "Formosa Silicon (Demo)",
+  "aliases": [],
+  "stock_code": "DEMO1",
+  "exchange": "TWSE",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新竹市",
+    "city": "新竹市",
+    "address": null,
+    "coordinates": null
+  },
+  "founded_year": 2001,
+  "company_type": "public_company",
+  "industry_ids": [
+    "semiconductor"
+  ],
+  "description": "【示範資料】福爾摩沙矽晶（示範） 為虛構的展示用企業，主要業務為AI 推論晶片與 NPU IP 設計。此內容僅用於開發測試，不代表任何真實公司。",
+  "core_business": [
+    "AI 推論晶片與 NPU IP 設計"
+  ],
+  "representative_products": [
+    "AI 推論 SoC",
+    "NPU IP 授權"
+  ],
+  "target_customers": [
+    "企業客戶（示範）"
+  ],
+  "website": "https://example.com/demo/demo-formosa-silicon",
+  "ai_positioning": "【示範】定位於AI 推論晶片與 NPU IP 設計。",
+  "strategy_analysis": "【示範分析】依據示範事件，福爾摩沙矽晶（示範） 的 AI 布局由核心硬體／軟體能力延伸至整合方案與生態系合作。此段落為分析，非事實陳述。",
+  "logo": null,
+  "sources": [
+    {
+      "title": "[DEMO] Formosa Silicon (Demo) 公司簡介",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-formosa-silicon-profile",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

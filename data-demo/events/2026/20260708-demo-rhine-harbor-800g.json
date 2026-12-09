@@ -1,0 +1,42 @@
+{
+  "id": "20260708-demo-rhine-harbor-800g",
+  "title": "【示範】Rhine Netzwerk 800G 交換器導入 Harbor LC Rack",
+  "event_date": "2026-07-08",
+  "published_date": "2026-07-08",
+  "event_type": "hardware_software_integration",
+  "company_ids": [
+    "demo-rhine-netzwerk",
+    "demo-harbor-server"
+  ],
+  "company_roles": [],
+  "product_ids": [
+    "demo-harbor-lc-rack"
+  ],
+  "relationship_ids": [],
+  "summary": "【示範資料】Rhine Netzwerk 800G 交換器導入 Harbor LC Rack。此事件為虛構的展示內容，用於測試時間軸、日報與跨頁連結，並非真實新聞。",
+  "company_context": "【示範】涉事公司皆為虛構企業，詳見各公司頁。",
+  "product_details": "【示範】產品功能與應用情境說明區塊。",
+  "technical_details": "【示範】技術架構與模型說明區塊；未公開資訊應標示為未公開。",
+  "business_details": "【示範】部署方式與商業模式說明區塊。",
+  "strategic_analysis": "【示範分析】策略意義說明區塊（分析，非事實）。",
+  "industry_analysis": null,
+  "status": "announced",
+  "amount": null,
+  "currency": null,
+  "tags": [
+    "AI 網通"
+  ],
+  "images": [],
+  "sources": [
+    {
+      "title": "[DEMO] Rhine Netzwerk 800G 交換器導入 Harbor LC Rack",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/20260708-demo-rhine-harbor-800g",
+      "published_date": "2026-07-08",
+      "source_type": "news"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

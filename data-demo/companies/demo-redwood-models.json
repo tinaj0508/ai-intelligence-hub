@@ -1,0 +1,49 @@
+{
+  "id": "demo-redwood-models",
+  "name_zh": null,
+  "name_en": "Redwood Models (Demo)",
+  "aliases": [],
+  "stock_code": null,
+  "exchange": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": "San Francisco",
+    "address": null,
+    "coordinates": {
+      "lat": 37.7749,
+      "lng": -122.4194
+    }
+  },
+  "founded_year": 2020,
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_model"
+  ],
+  "description": "【示範資料】Redwood Models (Demo) 為虛構的展示用企業，主要業務為基礎模型與 API 平台。此內容僅用於開發測試，不代表任何真實公司。",
+  "core_business": [
+    "基礎模型與 API 平台"
+  ],
+  "representative_products": [
+    "Foundation Model API"
+  ],
+  "target_customers": [
+    "企業客戶（示範）"
+  ],
+  "website": "https://example.com/demo/demo-redwood-models",
+  "ai_positioning": "【示範】定位於基礎模型與 API 平台。",
+  "strategy_analysis": "【示範分析】依據示範事件，Redwood Models (Demo) 的 AI 布局由核心硬體／軟體能力延伸至整合方案與生態系合作。此段落為分析，非事實陳述。",
+  "logo": null,
+  "sources": [
+    {
+      "title": "[DEMO] Redwood Models (Demo) 公司簡介",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-redwood-models-profile",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "demo-pearl-health",
+  "name_zh": "珍珠醫療 AI（示範）",
+  "name_en": "Pearl Health AI (Demo)",
+  "aliases": [],
+  "stock_code": null,
+  "exchange": null,
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "高雄市",
+    "city": "高雄市",
+    "address": null,
+    "coordinates": null
+  },
+  "founded_year": 2018,
+  "company_type": "startup",
+  "industry_ids": [
+    "healthcare_ai"
+  ],
+  "description": "【示範資料】珍珠醫療 AI（示範） 為虛構的展示用企業，主要業務為醫療影像 AI 判讀。此內容僅用於開發測試，不代表任何真實公司。",
+  "core_business": [
+    "醫療影像 AI 判讀"
+  ],
+  "representative_products": [
+    "影像輔助判讀"
+  ],
+  "target_customers": [
+    "企業客戶（示範）"
+  ],
+  "website": "https://example.com/demo/demo-pearl-health",
+  "ai_positioning": "【示範】定位於醫療影像 AI 判讀。",
+  "strategy_analysis": "【示範分析】依據示範事件，珍珠醫療 AI（示範） 的 AI 布局由核心硬體／軟體能力延伸至整合方案與生態系合作。此段落為分析，非事實陳述。",
+  "logo": null,
+  "sources": [
+    {
+      "title": "[DEMO] Pearl Health AI (Demo) 公司簡介",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-pearl-health-profile",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

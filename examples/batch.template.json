@@ -1,0 +1,83 @@
+{
+  "batch_id": "TEMPLATE-ONLY-do-not-import",
+  "note": "格式範本：所有值皆為佔位內容，僅示範欄位結構。請以實際查證資料取代，並刪除不需要的區塊。",
+  "companies": [
+    {
+      "id": "example-company",
+      "name_zh": "範例公司",
+      "name_en": "Example Company",
+      "aliases": [],
+      "stock_code": null,
+      "exchange": null,
+      "headquarters": { "country_code": "TW", "admin_area": "臺北市", "city": "臺北市", "address": null, "coordinates": null },
+      "founded_year": null,
+      "company_type": "private_company",
+      "industry_ids": ["enterprise_software"],
+      "description": null,
+      "core_business": [],
+      "representative_products": [],
+      "target_customers": [],
+      "website": null,
+      "ai_positioning": null,
+      "strategy_analysis": null,
+      "logo": null,
+      "sources": [
+        { "title": "公司官方網站", "publisher": null, "url": "https://example.com/about", "published_date": null, "source_type": "official" }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "example-company-example-product",
+      "company_id": "example-company",
+      "name": "Example Product",
+      "category_ids": ["rag"],
+      "description": null,
+      "features": [],
+      "models": [],
+      "model_origin": "undisclosed",
+      "deployment": ["undisclosed"],
+      "official_url": null,
+      "sources": [
+        { "title": "產品頁", "publisher": null, "url": "https://example.com/product", "published_date": null, "source_type": "official" }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "20261209-example-company-product-launch",
+      "title": "範例公司發表範例產品",
+      "event_date": "2026-12-09",
+      "published_date": "2026-12-09",
+      "event_type": "product_launch",
+      "company_ids": ["example-company"],
+      "company_roles": [{ "company_id": "example-company", "role": "primary" }],
+      "product_ids": ["example-company-example-product"],
+      "relationship_ids": [],
+      "summary": "這是一段範本摘要，請以查證後的新聞摘要取代。",
+      "company_context": null,
+      "product_details": null,
+      "technical_details": null,
+      "business_details": null,
+      "strategic_analysis": null,
+      "industry_analysis": null,
+      "status": "product_released",
+      "amount": null,
+      "currency": null,
+      "tags": [],
+      "sources": [
+        { "title": "官方新聞稿", "publisher": "Example", "url": "https://example.com/news/1", "published_date": "2026-12-09", "source_type": "press_release" }
+      ]
+    }
+  ],
+  "relationships": [],
+  "daily": [
+    {
+      "date": "2026-12-09",
+      "title": null,
+      "summary": "本期日報導言（範本）。",
+      "event_ids": ["20261209-example-company-product-launch"],
+      "industry_analysis": null
+    }
+  ]
+}

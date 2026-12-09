@@ -1,0 +1,48 @@
+{
+  "id": "demo-cloudbay-telecom",
+  "name_zh": "雲灣電信（示範）",
+  "name_en": "CloudBay Telecom (Demo)",
+  "aliases": [],
+  "stock_code": "DEMO5",
+  "exchange": "TWSE",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "臺北市",
+    "address": null,
+    "coordinates": null
+  },
+  "founded_year": 1996,
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud",
+    "it_services"
+  ],
+  "description": "【示範資料】雲灣電信（示範） 為虛構的展示用企業，主要業務為電信、主權 AI 雲與企業 SI 服務。此內容僅用於開發測試，不代表任何真實公司。",
+  "core_business": [
+    "電信、主權 AI 雲與企業 SI 服務"
+  ],
+  "representative_products": [
+    "GPU 雲服務",
+    "企業 AI 導入顧問"
+  ],
+  "target_customers": [
+    "企業客戶（示範）"
+  ],
+  "website": "https://example.com/demo/demo-cloudbay-telecom",
+  "ai_positioning": "【示範】定位於電信、主權 AI 雲與企業 SI 服務。",
+  "strategy_analysis": "【示範分析】依據示範事件，雲灣電信（示範） 的 AI 布局由核心硬體／軟體能力延伸至整合方案與生態系合作。此段落為分析，非事實陳述。",
+  "logo": null,
+  "sources": [
+    {
+      "title": "[DEMO] CloudBay Telecom (Demo) 公司簡介",
+      "publisher": "Example Demo Source",
+      "url": "https://example.com/demo/demo-cloudbay-telecom-profile",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "demo": true,
+  "created_at": "2026-12-01",
+  "updated_at": "2026-12-09"
+}

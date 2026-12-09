@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "daily.schema.json",
+  "title": "Daily Brief (references events by id; never copies event content)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["date", "event_ids", "summary", "created_at", "updated_at"],
+  "properties": {
+    "date": { "$ref": "common.schema.json#/$defs/date" },
+    "title": { "type": ["string", "null"], "maxLength": 200 },
+    "summary": { "type": "string", "minLength": 1, "maxLength": 4000 },
+    "event_ids": { "type": "array", "items": { "$ref": "common.schema.json#/$defs/id" }, "minItems": 1, "maxItems": 15, "uniqueItems": true },
+    "industry_analysis": { "$ref": "common.schema.json#/$defs/nullableText" },
+    "demo": { "$ref": "common.schema.json#/$defs/demo" },
+    "created_at": { "$ref": "common.schema.json#/$defs/date" },
+    "updated_at": { "$ref": "common.schema.json#/$defs/date" }
+  }
+}
