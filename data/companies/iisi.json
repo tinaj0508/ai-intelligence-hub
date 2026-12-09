@@ -1,0 +1,60 @@
+{
+  "id": "iisi",
+  "name_zh": "資拓宏宇",
+  "name_en": "International Integrated Systems",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "板橋區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "ai-consulting",
+    "technical-integration"
+  ],
+  "description": "資訊系統整合及軟體開發公司，提供 AI 導入顧問與客製整合服務，涵蓋政府、金融、醫療及城市場域。",
+  "website": "https://www.iisigroup.com/",
+  "sources": [
+    {
+      "title": "資拓宏宇公司簡介",
+      "publisher": "資拓宏宇",
+      "url": "https://www.iisigroup.com/About/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "組織及聯絡資訊",
+      "publisher": "資拓宏宇",
+      "url": "https://www.iisigroup.com/about/contact/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "產品及方案",
+      "publisher": "資拓宏宇",
+      "url": "https://www.iisigroup.com/product/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "資拓宏宇上市公司介紹",
+      "publisher": "臺灣證券交易所",
+      "url": "https://www.twse.com.tw/market_insights/zh/detail/8a8216d69a3d6cf9019a910d594801d6",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "6614",
+  "exchange": "TWSE",
+  "aliases": [
+    "IISI"
+  ]
+}

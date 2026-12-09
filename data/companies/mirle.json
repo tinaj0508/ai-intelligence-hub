@@ -1,0 +1,52 @@
+{
+  "id": "mirle",
+  "name_zh": "盟立自動化",
+  "name_en": "Mirle Automation",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新竹市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "robotics",
+    "smart_manufacturing",
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "smart-manufacturing",
+    "system-integration",
+    "technical-integration"
+  ],
+  "description": "工業自動化及整廠系統整合商，具身智能事業整合移動機器人、關節模組、感知與數位孿生。",
+  "website": "https://www.mirle.com.tw/",
+  "sources": [
+    {
+      "title": "盟立服務據點",
+      "publisher": "盟立自動化",
+      "url": "https://www.mirle.com.tw/locations/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "設立具身智能事業群",
+      "publisher": "盟立自動化",
+      "url": "https://www.mirle.com.tw/news-detail/661/",
+      "published_date": "2026-01-19",
+      "source_type": "official"
+    },
+    {
+      "title": "AI 機器人新動能",
+      "publisher": "盟立自動化",
+      "url": "https://www.mirle.com.tw/news-detail/semicon2026/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "2464",
+  "exchange": "TWSE"
+}

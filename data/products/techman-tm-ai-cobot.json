@@ -1,0 +1,42 @@
+{
+  "id": "techman-tm-ai-cobot",
+  "company_id": "techman-robot",
+  "name": "TM AI Cobot",
+  "category_ids": [
+    "robotics",
+    "computer_vision"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "vision-ai",
+    "smart-manufacturing"
+  ],
+  "description": "結合視覺及 AI 功能的協作型機器人系列，用於產線定位、取放及檢測。",
+  "features": [
+    "內建視覺",
+    "工業協作",
+    "視覺訓練及推論"
+  ],
+  "deployment": [
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "TM AI Cobot 移動式系列",
+      "publisher": "達明機器人",
+      "url": "https://www2.tm-robot.com/zh-hant/mobile-series/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "達明上市公司介紹",
+      "publisher": "臺灣證券交易所",
+      "url": "https://www.twse.com.tw/market_insights/zh/preview/8a8216d6993bf15101994cb855820056",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www2.tm-robot.com/zh-hant/mobile-series/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

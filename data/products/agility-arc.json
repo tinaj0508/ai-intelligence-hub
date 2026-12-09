@@ -1,0 +1,32 @@
+{
+  "id": "agility-arc",
+  "company_id": "agility-robotics",
+  "name": "Agility Arc",
+  "category_ids": [
+    "ai_infrastructure",
+    "robotics"
+  ],
+  "chain_category_ids": [
+    "robotics"
+  ],
+  "description": "雲端機隊管理平台，支援 Digit 與客戶營運環境整合。",
+  "features": [
+    "機隊管理",
+    "客戶作業系統整合"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "GXO 與 Agility 擴大合作",
+      "publisher": "Agility Robotics",
+      "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/gxo-and-agility-robotics-expand-partnership-accelerate",
+      "published_date": "2026-10-26",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://investors.agilityrobotics.com/news-releases/news-release-details/gxo-and-agility-robotics-expand-partnership-accelerate",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

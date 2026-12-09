@@ -1,0 +1,48 @@
+{
+  "id": "boston-atlas",
+  "company_id": "boston-dynamics",
+  "name": "Atlas",
+  "category_ids": [
+    "robotics",
+    "physical_ai"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "smart-manufacturing"
+  ],
+  "description": "全電動人型機器人，2024 年公布研發版本，2026 年展示產品版；現場測試與全面商用應區別。",
+  "features": [
+    "全電動驅動",
+    "物料操作",
+    "工業場域測試"
+  ],
+  "deployment": [
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "Atlas 產品資訊",
+      "publisher": "Boston Dynamics",
+      "url": "https://bostondynamics.com/products/atlas",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "電動 Atlas 研發方向",
+      "publisher": "Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/electric-new-era-for-atlas",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Atlas 產品版亮相",
+      "publisher": "Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+      "published_date": "2026-01-05",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://bostondynamics.com/products/atlas",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

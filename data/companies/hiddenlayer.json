@@ -1,0 +1,31 @@
+{
+  "id": "hiddenlayer",
+  "name_zh": null,
+  "name_en": "HiddenLayer",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-governance"
+  ],
+  "description": "AI 安全平台供應商，防護模型與應用免於提示注入、未授權工具使用及資料外洩等風險。",
+  "website": "https://www.hiddenlayer.com/",
+  "sources": [
+    {
+      "title": "HiddenLayer AI Security Platform",
+      "publisher": "HiddenLayer",
+      "url": "https://www.hiddenlayer.com/platform",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

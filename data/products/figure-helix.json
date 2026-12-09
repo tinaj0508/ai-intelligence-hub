@@ -1,0 +1,42 @@
+{
+  "id": "figure-helix",
+  "company_id": "figure-ai",
+  "name": "Helix",
+  "category_ids": [
+    "physical_ai",
+    "robotics"
+  ],
+  "chain_category_ids": [
+    "robotics"
+  ],
+  "description": "視覺、語言、動作整合的通用機器人控制模型，2025 年公布。",
+  "features": [
+    "視覺感知",
+    "語言理解",
+    "學習式控制"
+  ],
+  "deployment": [
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "Helix VLA model",
+      "publisher": "Figure",
+      "url": "https://www.figure.ai/news/helix",
+      "published_date": "2025-02-20",
+      "source_type": "official"
+    },
+    {
+      "title": "Helix logistics research",
+      "publisher": "Figure",
+      "url": "https://www.figure.ai/news/helix-logistics",
+      "published_date": "2025-02-26",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.figure.ai/news/helix",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house",
+  "lifecycle": "announced"
+}

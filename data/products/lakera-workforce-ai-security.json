@@ -1,0 +1,40 @@
+{
+  "id": "lakera-workforce-ai-security",
+  "company_id": "lakera",
+  "name": "Workforce AI Security",
+  "category_ids": [
+    "ai_security",
+    "ai_governance"
+  ],
+  "chain_category_ids": [
+    "ai-governance"
+  ],
+  "description": "面向員工使用生成式 AI 的安全管理方案。",
+  "features": [
+    "Shadow AI 探索",
+    "敏感資料防護",
+    "依使用者及應用的政策控管"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "Workforce AI Security",
+      "publisher": "Lakera",
+      "url": "https://www.lakera.ai/workforce-ai-security",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Lakera 產品組合",
+      "publisher": "Lakera",
+      "url": "https://www.lakera.ai/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.lakera.ai/workforce-ai-security",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

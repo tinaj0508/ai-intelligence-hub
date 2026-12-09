@@ -1,0 +1,38 @@
+{
+  "id": "techman-tm-xplore-i",
+  "company_id": "techman-robot",
+  "name": "TM Xplore I",
+  "category_ids": [
+    "robotics",
+    "physical_ai",
+    "edge_ai"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "edge-ai"
+  ],
+  "description": "2026 年 GTC 展示的人型上半身與輪式底座平台，尚未以展示公告認定全面商用。",
+  "features": [
+    "VLA 多模態模型",
+    "Jetson Thor",
+    "感測器融合",
+    "自主導航"
+  ],
+  "deployment": [
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "GTC 2026 TM Xplore I",
+      "publisher": "達明機器人",
+      "url": "https://www.tm-robot.com/zh-hant/company/news/Techman-Robot-at-GTC-2026_Unveils-New-AI-Strategy-and-Humanoid-Robot-TM-Xplore-I",
+      "published_date": "2026-03-18",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.tm-robot.com/zh-hant/company/news/Techman-Robot-at-GTC-2026_Unveils-New-AI-Strategy-and-Humanoid-Robot-TM-Xplore-I",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "lifecycle": "announced",
+  "architecture": "以 NVIDIA Jetson Thor 進行邊緣 AI 運算，導入 VLA 模型及 Isaac 模擬工具。"
+}

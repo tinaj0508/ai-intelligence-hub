@@ -1,0 +1,22 @@
+{
+  "id": "techman-robot-technology-partnership-qct",
+  "source_company_id": "techman-robot",
+  "target_company_id": "qct",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20260318-techman-gtc-xplore"
+  ],
+  "description": "GTC 2026 公布共同開發合作成果。",
+  "sources": [
+    {
+      "title": "GTC 2026 TM Xplore I",
+      "publisher": "達明機器人",
+      "url": "https://www.tm-robot.com/zh-hant/company/news/Techman-Robot-at-GTC-2026_Unveils-New-AI-Strategy-and-Humanoid-Robot-TM-Xplore-I",
+      "published_date": "2026-03-18",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

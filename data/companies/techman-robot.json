@@ -1,0 +1,58 @@
+{
+  "id": "techman-robot",
+  "name_zh": "達明機器人",
+  "name_en": "Techman Robot",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "桃園市",
+    "city": "龜山區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "robotics",
+    "smart_manufacturing"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "vision-ai",
+    "smart-manufacturing",
+    "edge-ai"
+  ],
+  "description": "協作型機器人及內建 AI 視覺系統供應商，面向工業自動化；亦研發輪式人型平台。",
+  "website": "https://www.tm-robot.com/",
+  "sources": [
+    {
+      "title": "達明公司介紹與桃園總部",
+      "publisher": "達明機器人",
+      "url": "https://www.tm-robot.com/zh-hant/company/about/techman-robot",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "TM AI Cobot 移動式系列",
+      "publisher": "達明機器人",
+      "url": "https://www2.tm-robot.com/zh-hant/mobile-series/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "GTC 2026 TM Xplore I",
+      "publisher": "達明機器人",
+      "url": "https://www.tm-robot.com/zh-hant/company/news/Techman-Robot-at-GTC-2026_Unveils-New-AI-Strategy-and-Humanoid-Robot-TM-Xplore-I",
+      "published_date": "2026-03-18",
+      "source_type": "official"
+    },
+    {
+      "title": "達明上市公司介紹",
+      "publisher": "臺灣證券交易所",
+      "url": "https://www.twse.com.tw/market_insights/zh/preview/8a8216d6993bf15101994cb855820056",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "4585",
+  "exchange": "TWSE"
+}

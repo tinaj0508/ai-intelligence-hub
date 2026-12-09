@@ -1,0 +1,27 @@
+{
+  "id": "20250220-figure-helix",
+  "title": "Figure 公布 Helix VLA 模型",
+  "event_date": "2025-02-20",
+  "published_date": "2025-02-20",
+  "event_type": "research_milestone",
+  "company_ids": [
+    "figure-ai"
+  ],
+  "product_ids": [
+    "figure-helix"
+  ],
+  "summary": "公布將視覺感知、語言理解與學習式動作控制整合的人型機器人模型。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Helix VLA model",
+      "publisher": "Figure",
+      "url": "https://www.figure.ai/news/helix",
+      "published_date": "2025-02-20",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "機器人基礎模型有助於降低逐項編程的負擔。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

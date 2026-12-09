@@ -1,0 +1,29 @@
+{
+  "id": "universal-robots-technology-partnership-nvidia",
+  "source_company_id": "universal-robots",
+  "target_company_id": "nvidia",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20241021-universal-robots-accelerator"
+  ],
+  "description": "合作開發 AI Accelerator 協作機器人套件。",
+  "sources": [
+    {
+      "title": "UR AI Accelerator 公告",
+      "publisher": "Universal Robots",
+      "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-its-ai-accelerator/",
+      "published_date": "2024-10-21",
+      "source_type": "official"
+    },
+    {
+      "title": "Universal Robots 與 NVIDIA 合作案例",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/zh-tw/customer-stories/universal-robots-accelerates-cobot-development-with-nvidia/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

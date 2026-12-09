@@ -1,0 +1,39 @@
+{
+  "id": "waymo",
+  "name_zh": null,
+  "name_en": "Waymo",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "robotics",
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "autonomous-vehicles"
+  ],
+  "description": "自動駕駛技術及出行服務供應商，開發 Waymo Driver 整合式感知與自主駕駛系統。",
+  "website": "https://waymo.com/",
+  "sources": [
+    {
+      "title": "第六代 Waymo Driver",
+      "publisher": "Waymo",
+      "url": "https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/",
+      "published_date": "2024-08-19",
+      "source_type": "official"
+    },
+    {
+      "title": "第六代 Driver 開始全自動駕駛運作",
+      "publisher": "Waymo",
+      "url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+      "published_date": "2026-02-12",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

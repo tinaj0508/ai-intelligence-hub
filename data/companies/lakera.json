@@ -1,0 +1,45 @@
+{
+  "id": "lakera",
+  "name_zh": null,
+  "name_en": "Lakera",
+  "headquarters": {
+    "country_code": "CH",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-governance"
+  ],
+  "description": "AI 原生資安公司，提供 AI 應用與員工 AI 使用防護；2025 年 10 月成為 Check Point 旗下公司。",
+  "website": "https://www.lakera.ai/",
+  "sources": [
+    {
+      "title": "Lakera 產品組合",
+      "publisher": "Lakera",
+      "url": "https://www.lakera.ai/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AI Guardrails 產品文件",
+      "publisher": "Lakera / Check Point",
+      "url": "https://docs.lakera.ai/guard",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "2025 第三季財報",
+      "publisher": "Check Point",
+      "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2025-third-quarter-financial-results/",
+      "published_date": "2025-10-28",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

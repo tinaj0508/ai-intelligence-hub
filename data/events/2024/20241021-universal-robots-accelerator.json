@@ -1,0 +1,38 @@
+{
+  "id": "20241021-universal-robots-accelerator",
+  "title": "Universal Robots 公布 UR AI Accelerator",
+  "event_date": "2024-10-21",
+  "published_date": "2024-10-21",
+  "event_type": "product_launch",
+  "company_ids": [
+    "universal-robots",
+    "nvidia"
+  ],
+  "product_ids": [
+    "ur-ai-accelerator"
+  ],
+  "summary": "公布結合 PolyScope X、NVIDIA Isaac 及 Jetson AGX Orin 的 AI 協作機器人開發套件。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "UR AI Accelerator 公告",
+      "publisher": "Universal Robots",
+      "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-its-ai-accelerator/",
+      "published_date": "2024-10-21",
+      "source_type": "official"
+    },
+    {
+      "title": "Universal Robots 與 NVIDIA 合作案例",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/zh-tw/customer-stories/universal-robots-accelerates-cobot-development-with-nvidia/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "傳統協作機器人平台利用邊緣算力與 AI 軟體拓展應用。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "universal-robots-technology-partnership-nvidia"
+  ]
+}

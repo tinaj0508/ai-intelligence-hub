@@ -1,0 +1,46 @@
+{
+  "id": "boston-dynamics",
+  "name_zh": null,
+  "name_en": "Boston Dynamics",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "Massachusetts",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "robotics"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "smart-manufacturing"
+  ],
+  "description": "移動機器人研發與商業化公司，開發電動 Atlas 人型機器人及其他移動機器人，與 Hyundai 集團合作推進工業應用。",
+  "website": "https://bostondynamics.com/",
+  "sources": [
+    {
+      "title": "電動 Atlas 研發方向",
+      "publisher": "Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/electric-new-era-for-atlas",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Atlas 產品資訊",
+      "publisher": "Boston Dynamics",
+      "url": "https://bostondynamics.com/products/atlas",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Atlas 產品版亮相",
+      "publisher": "Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/boston-dynamics-unveils-new-atlas-robot-to-revolutionize-industry/",
+      "published_date": "2026-01-05",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

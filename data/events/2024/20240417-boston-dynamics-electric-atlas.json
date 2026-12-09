@@ -1,0 +1,34 @@
+{
+  "id": "20240417-boston-dynamics-electric-atlas",
+  "title": "Boston Dynamics 公布全電動 Atlas",
+  "event_date": "2024-04-17",
+  "published_date": "2024-04-17",
+  "event_type": "product_launch",
+  "company_ids": [
+    "boston-dynamics"
+  ],
+  "product_ids": [
+    "boston-atlas"
+  ],
+  "summary": "發布新一代全電動 Atlas 研發平台，從液壓版本轉向工業場景應用。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "All New Atlas",
+      "publisher": "Boston Dynamics",
+      "url": "https://www.youtube.com/watch?v=29ECwExc-_M",
+      "published_date": "2024-04-17",
+      "source_type": "official"
+    },
+    {
+      "title": "電動 Atlas 研發方向",
+      "publisher": "Boston Dynamics",
+      "url": "https://bostondynamics.com/blog/electric-new-era-for-atlas",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "機器人研發逐步聚焦實際操作與客戶場域。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

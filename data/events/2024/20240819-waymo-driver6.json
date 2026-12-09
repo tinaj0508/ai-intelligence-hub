@@ -1,0 +1,27 @@
+{
+  "id": "20240819-waymo-driver6",
+  "title": "Waymo 公布第六代自動駕駛系統",
+  "event_date": "2024-08-19",
+  "published_date": "2024-08-19",
+  "event_type": "product_update",
+  "company_ids": [
+    "waymo"
+  ],
+  "product_ids": [
+    "waymo-driver-gen6"
+  ],
+  "summary": "介紹新一代硬體與自動駕駛系統，設計目標包含改善成本、天候適應與部署效率。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "第六代 Waymo Driver",
+      "publisher": "Waymo",
+      "url": "https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/",
+      "published_date": "2024-08-19",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "自駕系統的商業化同時涉及感測成本及軟體驗證。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

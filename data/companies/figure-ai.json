@@ -1,0 +1,46 @@
+{
+  "id": "figure-ai",
+  "name_zh": null,
+  "name_en": "Figure AI",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "robotics",
+    "ai_model"
+  ],
+  "chain_category_ids": [
+    "robotics"
+  ],
+  "description": "開發通用人型機器人與自主控制模型，研究視覺、語言與動作整合及物流等實際場景。",
+  "website": "https://www.figure.ai/",
+  "sources": [
+    {
+      "title": "Helix VLA model",
+      "publisher": "Figure",
+      "url": "https://www.figure.ai/news/helix",
+      "published_date": "2025-02-20",
+      "source_type": "official"
+    },
+    {
+      "title": "Helix 02 Full-Body Autonomy",
+      "publisher": "Figure",
+      "url": "https://www.figure.ai/news/helix-02",
+      "published_date": "2026-01-27",
+      "source_type": "official"
+    },
+    {
+      "title": "Helix logistics research",
+      "publisher": "Figure",
+      "url": "https://www.figure.ai/news/helix-logistics",
+      "published_date": "2025-02-26",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "20251022-check-point-lakera",
+  "title": "Check Point 完成收購 Lakera",
+  "event_date": "2025-10-22",
+  "published_date": "2025-10-28",
+  "event_type": "acquisition",
+  "company_ids": [
+    "check-point",
+    "lakera"
+  ],
+  "product_ids": [
+    "lakera-ai-guardrails",
+    "lakera-workforce-ai-security"
+  ],
+  "summary": "Check Point 第三季財報確認 10 月 22 日完成收購；其後全年財報揭露約 1.9 億美元淨現金對價。",
+  "status": "deal_completed",
+  "sources": [
+    {
+      "title": "2025 第三季財報",
+      "publisher": "Check Point",
+      "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-2025-third-quarter-financial-results/",
+      "published_date": "2025-10-28",
+      "source_type": "press_release"
+    },
+    {
+      "title": "2025 全年財報",
+      "publisher": "Check Point",
+      "url": "https://www.checkpoint.com/press-releases/check-point-software-reports-fourth-quarter-and-2025-full-year-results/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "AI 原生安全能力成為大型資安平台的併購重點。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "amount": 190000000,
+  "currency": "USD",
+  "relationship_ids": [
+    "check-point-acquisition-lakera"
+  ],
+  "company_roles": [
+    {
+      "company_id": "check-point",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "lakera",
+      "role": "acquired"
+    }
+  ]
+}

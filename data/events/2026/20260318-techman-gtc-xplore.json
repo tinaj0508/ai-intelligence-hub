@@ -1,0 +1,32 @@
+{
+  "id": "20260318-techman-gtc-xplore",
+  "title": "達明機器人 GTC 2026 展示 TM Xplore I",
+  "event_date": "2026-03-18",
+  "published_date": "2026-03-18",
+  "event_type": "product_launch",
+  "company_ids": [
+    "techman-robot",
+    "qct",
+    "nvidia"
+  ],
+  "product_ids": [
+    "techman-tm-xplore-i"
+  ],
+  "summary": "達明公布與雲達科技及 NVIDIA 的合作成果，展示輪式人型平台及其 VLA、Jetson Thor 與模擬技術。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "GTC 2026 TM Xplore I",
+      "publisher": "達明機器人",
+      "url": "https://www.tm-robot.com/zh-hant/company/news/Techman-Robot-at-GTC-2026_Unveils-New-AI-Strategy-and-Humanoid-Robot-TM-Xplore-I",
+      "published_date": "2026-03-18",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "伺服器與加速運算供應商向機器人端側部署延伸。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "techman-robot-technology-partnership-qct"
+  ]
+}

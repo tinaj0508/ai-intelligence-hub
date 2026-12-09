@@ -1,0 +1,35 @@
+{
+  "id": "figure-helix-02",
+  "company_id": "figure-ai",
+  "name": "Helix 02",
+  "category_ids": [
+    "physical_ai",
+    "robotics"
+  ],
+  "chain_category_ids": [
+    "robotics"
+  ],
+  "description": "2026 年公布的全身自主控制模型，將移動與精細操作結合於同一神經控制系統。",
+  "features": [
+    "全身控制",
+    "長時序任務",
+    "視覺輸入"
+  ],
+  "deployment": [
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "Helix 02 Full-Body Autonomy",
+      "publisher": "Figure",
+      "url": "https://www.figure.ai/news/helix-02",
+      "published_date": "2026-01-27",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.figure.ai/news/helix-02",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "in_house",
+  "lifecycle": "announced"
+}

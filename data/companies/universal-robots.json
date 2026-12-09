@@ -1,0 +1,48 @@
+{
+  "id": "universal-robots",
+  "name_zh": "優傲科技",
+  "name_en": "Universal Robots",
+  "headquarters": {
+    "country_code": "DK",
+    "admin_area": null,
+    "city": "Odense",
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "robotics",
+    "smart_manufacturing"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "smart-manufacturing",
+    "edge-ai"
+  ],
+  "description": "丹麥協作型機器人公司，透過 AI Accelerator 將 NVIDIA 邊緣運算及 Isaac ROS 技術接入協作手臂。",
+  "website": "https://www.universal-robots.com/",
+  "sources": [
+    {
+      "title": "UR AI Accelerator 公告",
+      "publisher": "Universal Robots",
+      "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-its-ai-accelerator/",
+      "published_date": "2024-10-21",
+      "source_type": "official"
+    },
+    {
+      "title": "AI Accelerator 產品頁",
+      "publisher": "Universal Robots",
+      "url": "https://www.universal-robots.com/products/ai-accelerator/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Universal Robots 與 NVIDIA 合作案例",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/zh-tw/customer-stories/universal-robots-accelerates-cobot-development-with-nvidia/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

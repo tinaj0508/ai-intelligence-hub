@@ -1,0 +1,40 @@
+{
+  "id": "waymo-driver-gen6",
+  "company_id": "waymo",
+  "name": "Waymo Driver 第六代",
+  "category_ids": [
+    "physical_ai",
+    "computer_vision"
+  ],
+  "chain_category_ids": [
+    "autonomous-vehicles"
+  ],
+  "description": "結合感測硬體與自動駕駛軟體的第六代系統；2026 年公布開始全自主運作，當時先供員工及受邀乘客體驗。",
+  "features": [
+    "感測器融合",
+    "自動駕駛",
+    "多種天候設計"
+  ],
+  "deployment": [
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "第六代 Waymo Driver",
+      "publisher": "Waymo",
+      "url": "https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/",
+      "published_date": "2024-08-19",
+      "source_type": "official"
+    },
+    {
+      "title": "第六代 Driver 開始全自動駕駛運作",
+      "publisher": "Waymo",
+      "url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+      "published_date": "2026-02-12",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

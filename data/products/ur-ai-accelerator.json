@@ -1,0 +1,50 @@
+{
+  "id": "ur-ai-accelerator",
+  "company_id": "universal-robots",
+  "name": "UR AI Accelerator",
+  "category_ids": [
+    "edge_ai",
+    "robotics",
+    "ai_developer_tools"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "edge-ai"
+  ],
+  "description": "用於開發 AI 協作機器人應用的硬體與軟體套件。",
+  "features": [
+    "PolyScope X",
+    "NVIDIA Isaac",
+    "Jetson AGX Orin"
+  ],
+  "deployment": [
+    "edge"
+  ],
+  "sources": [
+    {
+      "title": "UR AI Accelerator 公告",
+      "publisher": "Universal Robots",
+      "url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-its-ai-accelerator/",
+      "published_date": "2024-10-21",
+      "source_type": "official"
+    },
+    {
+      "title": "AI Accelerator 產品頁",
+      "publisher": "Universal Robots",
+      "url": "https://www.universal-robots.com/products/ai-accelerator/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Universal Robots 與 NVIDIA 合作案例",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/zh-tw/customer-stories/universal-robots-accelerates-cobot-development-with-nvidia/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.universal-robots.com/news-and-media/news-center/universal-robots-unveils-its-ai-accelerator/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "architecture": "整合 UR 機器人軟體與 NVIDIA Jetson 邊緣運算環境。"
+}

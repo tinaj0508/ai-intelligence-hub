@@ -1,0 +1,41 @@
+{
+  "id": "palo-alto-prisma-airs",
+  "company_id": "palo-alto-networks",
+  "name": "Prisma AIRS",
+  "category_ids": [
+    "ai_security",
+    "ai_governance"
+  ],
+  "chain_category_ids": [
+    "ai-governance"
+  ],
+  "description": "面向 AI 模型、應用、Agent 與資料的整合安全平台。",
+  "features": [
+    "模型掃描",
+    "AI 風險管理",
+    "紅隊測試",
+    "執行期防護"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "Prisma AIRS 發表",
+      "publisher": "Palo Alto Networks",
+      "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-introduces-prisma-airs-foundation-which-ai",
+      "published_date": "2025-04-28",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Protect AI 收購完成",
+      "publisher": "Palo Alto Networks",
+      "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-completes-acquisition-protect-ai",
+      "published_date": "2025-07-22",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-introduces-prisma-airs-foundation-which-ai",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

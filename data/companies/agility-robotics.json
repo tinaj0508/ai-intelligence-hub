@@ -1,0 +1,46 @@
+{
+  "id": "agility-robotics",
+  "name_zh": null,
+  "name_en": "Agility Robotics",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "Oregon",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "robotics"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "smart-manufacturing"
+  ],
+  "description": "雙足移動操作機器人及機隊管理軟體供應商，以物流搬運與工業場景推動商業部署。",
+  "website": "https://www.agilityrobotics.com/",
+  "sources": [
+    {
+      "title": "Digit 商業部署案例",
+      "publisher": "Agility Robotics",
+      "url": "https://www.agilityrobotics.com/content/digit-deployed-at-gxo-in-historic-humanoid-raas-agreement",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "GXO 與 Agility 簽署多年協議",
+      "publisher": "GXO Logistics",
+      "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-signs-industry-first-multi-year-agreement-agility-robotics/",
+      "published_date": "2024-06-27",
+      "source_type": "press_release"
+    },
+    {
+      "title": "GXO 與 Agility 擴大合作",
+      "publisher": "Agility Robotics",
+      "url": "https://investors.agilityrobotics.com/news-releases/news-release-details/gxo-and-agility-robotics-expand-partnership-accelerate",
+      "published_date": "2026-10-26",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

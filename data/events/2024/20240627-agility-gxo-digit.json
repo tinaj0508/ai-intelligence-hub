@@ -1,0 +1,27 @@
+{
+  "id": "20240627-agility-gxo-digit",
+  "title": "Agility 與 GXO 公布 Digit 多年商業部署協議",
+  "event_date": "2024-06-27",
+  "published_date": "2024-06-27",
+  "event_type": "enterprise_adoption",
+  "company_ids": [
+    "agility-robotics"
+  ],
+  "product_ids": [
+    "agility-digit"
+  ],
+  "summary": "雙方宣布在此前試點後簽署多年協議，以 RaaS 形式於 GXO 物流營運部署 Digit。GXO 為客戶，尚未單獨建檔。",
+  "status": "agreement_signed",
+  "sources": [
+    {
+      "title": "GXO 與 Agility 簽署多年協議",
+      "publisher": "GXO Logistics",
+      "url": "https://investors.gxo.com/news-releases/news-release-details/gxo-signs-industry-first-multi-year-agreement-agility-robotics/",
+      "published_date": "2024-06-27",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "機器人租賃服務提供由試點過渡至商業部署的模式。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

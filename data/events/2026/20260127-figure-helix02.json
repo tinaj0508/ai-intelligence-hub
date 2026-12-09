@@ -1,0 +1,27 @@
+{
+  "id": "20260127-figure-helix02",
+  "title": "Figure 公布 Helix 02",
+  "event_date": "2026-01-27",
+  "published_date": "2026-01-27",
+  "event_type": "research_milestone",
+  "company_ids": [
+    "figure-ai"
+  ],
+  "product_ids": [
+    "figure-helix-02"
+  ],
+  "summary": "公布以視覺輸入控制全身移動與操作的模型，展示較長時間的自主任務。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Helix 02 Full-Body Autonomy",
+      "publisher": "Figure",
+      "url": "https://www.figure.ai/news/helix-02",
+      "published_date": "2026-01-27",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "全身協同控制是實體 AI 從固定工站走向更複雜環境的重要研究方向。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "20260212-waymo-driver6-operations",
+  "title": "Waymo 第六代 Driver 開始全自主運作",
+  "event_date": "2026-02-12",
+  "published_date": "2026-02-12",
+  "event_type": "product_update",
+  "company_ids": [
+    "waymo"
+  ],
+  "product_ids": [
+    "waymo-driver-gen6"
+  ],
+  "summary": "公布第六代 Driver 在 Ojai 車輛上開始全自主運作，當時仍以員工及受邀乘客搭乘為主。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "第六代 Driver 開始全自動駕駛運作",
+      "publisher": "Waymo",
+      "url": "https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver/",
+      "published_date": "2026-02-12",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "由研發測試逐步擴大實際自主運作範圍。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

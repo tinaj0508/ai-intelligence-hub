@@ -1,0 +1,41 @@
+{
+  "id": "lakera-ai-guardrails",
+  "company_id": "lakera",
+  "name": "AI Guardrails",
+  "category_ids": [
+    "ai_security",
+    "ai_governance"
+  ],
+  "chain_category_ids": [
+    "ai-governance"
+  ],
+  "description": "AI Agent Security 的執行期防護層，可獨立整合至應用。",
+  "features": [
+    "提示攻擊偵測",
+    "資料外洩防護",
+    "內容政策檢核"
+  ],
+  "deployment": [
+    "saas",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "AI Guardrails 產品文件",
+      "publisher": "Lakera / Check Point",
+      "url": "https://docs.lakera.ai/guard",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AI Defense Plane",
+      "publisher": "Check Point",
+      "url": "https://docs.lakera.ai/introduction",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://docs.lakera.ai/guard",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

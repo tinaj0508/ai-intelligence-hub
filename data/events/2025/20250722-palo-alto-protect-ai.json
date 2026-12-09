@@ -1,0 +1,41 @@
+{
+  "id": "20250722-palo-alto-protect-ai",
+  "title": "Palo Alto Networks 完成收購 Protect AI",
+  "event_date": "2025-07-22",
+  "published_date": "2025-07-22",
+  "event_type": "acquisition",
+  "company_ids": [
+    "palo-alto-networks",
+    "protect-ai"
+  ],
+  "product_ids": [
+    "palo-alto-prisma-airs"
+  ],
+  "summary": "宣布交易完成，整合模型掃描、AI 紅隊、執行期及 Agent 安全功能。該公告未揭露交易金額。",
+  "status": "deal_completed",
+  "sources": [
+    {
+      "title": "Protect AI 收購完成",
+      "publisher": "Palo Alto Networks",
+      "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-completes-acquisition-protect-ai",
+      "published_date": "2025-07-22",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "大型資安公司透過收購補齊 AI 生命週期防護能力。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "relationship_ids": [
+    "palo-alto-networks-acquisition-protect-ai"
+  ],
+  "company_roles": [
+    {
+      "company_id": "palo-alto-networks",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "protect-ai",
+      "role": "acquired"
+    }
+  ]
+}

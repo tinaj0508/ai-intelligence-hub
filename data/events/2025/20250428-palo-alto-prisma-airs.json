@@ -1,0 +1,27 @@
+{
+  "id": "20250428-palo-alto-prisma-airs",
+  "title": "Palo Alto Networks 發表 Prisma AIRS",
+  "event_date": "2025-04-28",
+  "published_date": "2025-04-28",
+  "event_type": "product_launch",
+  "company_ids": [
+    "palo-alto-networks"
+  ],
+  "product_ids": [
+    "palo-alto-prisma-airs"
+  ],
+  "summary": "公布保護 AI 應用、模型、Agent 及資料的整合式安全平台。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Prisma AIRS 發表",
+      "publisher": "Palo Alto Networks",
+      "url": "https://investors.paloaltonetworks.com/news-releases/news-release-details/palo-alto-networks-introduces-prisma-airs-foundation-which-ai",
+      "published_date": "2025-04-28",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "AI 應用安全開始形成獨立於一般網路安全的產品線。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}
