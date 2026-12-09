@@ -1,0 +1,43 @@
+{
+  "id": "infiniflow",
+  "name_zh": null,
+  "name_en": "InfiniFlow",
+  "headquarters": {
+    "country_code": "CN",
+    "admin_area": "上海市",
+    "city": "上海",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "description": "RAGFlow 開發團隊，提供文件理解、檢索增強生成與 Agent 上下文基礎設施。公司所在地依其公開公司頁資訊。",
+  "sources": [
+    {
+      "title": "RAGFlow 原始碼與發展紀錄",
+      "url": "https://github.com/infiniflow/ragflow",
+      "publisher": "InfiniFlow",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "RAGFlow 版本紀錄",
+      "url": "https://github.com/infiniflow/ragflow/blob/main/docs/release_notes.md",
+      "publisher": "InfiniFlow",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "InfiniFlow 公司資訊",
+      "url": "https://cn.linkedin.com/company/infiniflow",
+      "publisher": "InfiniFlow",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "website": "https://ragflow.io/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "20250814-workday-flowise-acquisition",
+  "title": "Workday 宣布已收購 Flowise",
+  "event_date": "2025-08-14",
+  "published_date": "2025-08-14",
+  "event_type": "acquisition",
+  "company_ids": [
+    "workday",
+    "flowise"
+  ],
+  "product_ids": [
+    "flowise-builder"
+  ],
+  "summary": "Workday 公布已完成收購低程式碼 AI Agent 開發平台 Flowise，以擴充企業 Agent 建立與部署能力。交易金額未載於該公告。",
+  "status": "deal_completed",
+  "sources": [
+    {
+      "title": "Workday 收購 Flowise",
+      "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2025/Workday-Acquires-Flowise-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform-08-14-2025/default.aspx",
+      "publisher": "Workday",
+      "published_date": "2025-08-14",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "企業應用平台藉由收購開發工具補足 Agent 建置能力。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "company_roles": [
+    {
+      "company_id": "workday",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "flowise",
+      "role": "acquired"
+    }
+  ],
+  "relationship_ids": [
+    "workday-acquisition-flowise"
+  ]
+}

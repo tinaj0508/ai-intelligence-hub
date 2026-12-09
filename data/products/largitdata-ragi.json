@@ -1,0 +1,37 @@
+{
+  "id": "largitdata-ragi",
+  "company_id": "largitdata",
+  "name": "RAGi",
+  "category_ids": [
+    "rag",
+    "agentic_ai_platform"
+  ],
+  "description": "企業地端 AI Agent 與知識庫平台，結合內部文件與大型語言模型支援分析報告產製。",
+  "features": [
+    "企業知識庫",
+    "報告產製",
+    "地端部署"
+  ],
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "大數軟體企業情報與風險 AI",
+      "url": "https://www.largitdata.com/",
+      "publisher": "大數軟體",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "新北市企業 AI 方案媒合",
+      "url": "https://www.economic.ntpc.gov.tw/Custom/AITransformation",
+      "publisher": "新北市政府",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.largitdata.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "dify-platform",
+  "company_id": "langgenius",
+  "name": "Dify",
+  "category_ids": [
+    "agentic_ai_platform",
+    "rag",
+    "ai_developer_tools"
+  ],
+  "description": "視覺化 LLM 應用開發平台，可建立 Agent、RAG 與確定性工作流程。",
+  "features": [
+    "視覺化工作流程",
+    "知識庫",
+    "模型管理",
+    "外掛市場"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Dify 官方專案",
+      "url": "https://github.com/langgenius/dify",
+      "publisher": "LangGenius",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Dify 1.0 外掛生態",
+      "url": "https://www.dify.ai/blog/dify-v1-0-building-a-vibrant-plugin-ecosystem",
+      "publisher": "Dify",
+      "published_date": "2025-02-17",
+      "source_type": "official"
+    },
+    {
+      "title": "Dify 1.1 自訂 Metadata",
+      "url": "https://dify.ai/blog/dify-v1-1-0-filtering-knowledge-retrieval-with-customized-metadata",
+      "publisher": "Dify",
+      "published_date": "2025-03-18",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://github.com/langgenius/dify",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "architecture": "以工作流程節點、知識檢索及模型介面編排應用；外掛擴展模型與工具。",
+  "model_origin": "third_party",
+  "business_model": "自行部署版本依授權條款使用，另有受管理雲端及企業方案。"
+}

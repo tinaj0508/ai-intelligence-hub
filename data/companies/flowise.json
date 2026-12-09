@@ -1,0 +1,49 @@
+{
+  "id": "flowise",
+  "name_zh": null,
+  "name_en": "FlowiseAI",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "視覺化 AI Agent 開發工具公司，2025 年被 Workday 收購；2026 年宣布停止原專案主動開發。美國法人登記地可確認，獨立營運總部未確認。",
+  "sources": [
+    {
+      "title": "Flowise 產品文件",
+      "url": "https://docs.flowiseai.com/",
+      "publisher": "FlowiseAI",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Workday 收購 Flowise",
+      "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2025/Workday-Acquires-Flowise-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform-08-14-2025/default.aspx",
+      "publisher": "Workday",
+      "published_date": "2025-08-14",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Flowise 停止開發公告",
+      "url": "https://flowiseai.com/sunset",
+      "publisher": "Flowise",
+      "published_date": "2026-07-29",
+      "source_type": "official"
+    },
+    {
+      "title": "Workday 子公司揭露",
+      "url": "https://www.sec.gov/Archives/edgar/data/1327811/000132781126000014/wday-01312026xex211.htm",
+      "publisher": "SEC",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "website": "https://flowiseai.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

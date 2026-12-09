@@ -1,0 +1,27 @@
+{
+  "id": "20261106-infiniflow-ragflow-v1",
+  "title": "RAGFlow 發布 1.0 正式版本",
+  "event_date": "2026-11-06",
+  "published_date": "2026-11-06",
+  "event_type": "product_update",
+  "company_ids": [
+    "infiniflow"
+  ],
+  "product_ids": [
+    "ragflow"
+  ],
+  "summary": "官方專案紀錄列出 RAGFlow 1.0.0 發布，將產品演進為面向 Agent 的上下文基礎設施。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "RAGFlow 原始碼與發展紀錄",
+      "url": "https://github.com/infiniflow/ragflow",
+      "publisher": "InfiniFlow",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "RAG 工具由單次文件問答擴展至 Agent 資料攝取及檢索管線。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

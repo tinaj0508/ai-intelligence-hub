@@ -1,0 +1,39 @@
+{
+  "id": "ollama-runtime",
+  "company_id": "ollama",
+  "name": "Ollama",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "description": "本機模型下載與執行工具，提供命令列及 API。",
+  "features": [
+    "本機模型管理",
+    "模型推論 API",
+    "JSON Schema 結構化輸出"
+  ],
+  "deployment": [
+    "device",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Ollama 官網",
+      "url": "https://ollama.com/",
+      "publisher": "Ollama",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Structured outputs",
+      "url": "https://ollama.com/blog/structured-outputs",
+      "publisher": "Ollama",
+      "published_date": "2024-12-06",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://ollama.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "model_origin": "third_party"
+}

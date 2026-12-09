@@ -1,0 +1,29 @@
+{
+  "id": "20250220-arize-series-c",
+  "title": "Arize AI 宣布 7,000 萬美元 C 輪融資",
+  "event_date": "2025-02-20",
+  "published_date": "2025-02-20",
+  "event_type": "funding",
+  "company_ids": [
+    "arize-ai"
+  ],
+  "product_ids": [
+    "arize-phoenix"
+  ],
+  "summary": "Arize 宣布 C 輪融資，用於模型與 Agent 評估、可觀測性及除錯工具的發展。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Arize AI Series C 公告",
+      "url": "https://arize.com/blog/arize-ai-raises-70m-series-c-to-build-the-gold-standard-for-ai-evaluation-observability/",
+      "publisher": "Arize AI",
+      "published_date": "2025-02-20",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "Agent 的正式環境品質管理形成專門的 AI 工程市場。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "amount": 70000000,
+  "currency": "USD"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "langfuse-platform",
+  "company_id": "langfuse",
+  "name": "Langfuse",
+  "category_ids": [
+    "ai_developer_tools",
+    "ai_governance"
+  ],
+  "description": "LLM 應用與 Agent 工程平台，記錄執行追蹤、提示詞版本與評估。",
+  "features": [
+    "OpenTelemetry 追蹤",
+    "Prompt Management",
+    "評估與資料集"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Langfuse 公司與產品資訊",
+      "url": "https://langfuse.com/press",
+      "publisher": "Langfuse",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "ClickHouse 收購 Langfuse",
+      "url": "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability",
+      "publisher": "ClickHouse",
+      "published_date": "2026-01-16",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://langfuse.com/press",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "architecture": "模型與框架中立，透過 OpenTelemetry 及整合元件收集追蹤。"
+}

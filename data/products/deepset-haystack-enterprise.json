@@ -1,0 +1,42 @@
+{
+  "id": "deepset-haystack-enterprise",
+  "company_id": "deepset",
+  "name": "Haystack Enterprise Platform",
+  "category_ids": [
+    "agentic_ai_platform",
+    "rag"
+  ],
+  "description": "以 Haystack 開源框架為底層的企業 AI 開發與部署平台。",
+  "features": [
+    "RAG 管線",
+    "Agent 編排",
+    "自架及隔離環境部署"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Haystack Enterprise Platform 文件",
+      "url": "https://docs.cloud.deepset.ai/docs/getting-started",
+      "publisher": "deepset",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Haystack Enterprise Platform 更名",
+      "url": "https://www.deepset.ai/blog/introducing-haystack-enterprise-platform",
+      "publisher": "deepset",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://docs.cloud.deepset.ai/docs/getting-started",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "deepset AI platform"
+  ],
+  "architecture": "使用 Haystack 可組合管線元件，企業版增加受管理開發與部署能力。"
+}

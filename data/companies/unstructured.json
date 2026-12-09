@@ -1,0 +1,42 @@
+{
+  "id": "unstructured",
+  "name_zh": null,
+  "name_en": "Unstructured Technologies",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "企業非結構化資料處理商，將文件轉換成 AI 應用可使用的資料，提供連接器、轉換及輸出工作流程。",
+  "sources": [
+    {
+      "title": "Unstructured 企業文件處理",
+      "url": "https://www.unstructured.io/",
+      "publisher": "Unstructured",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Unstructured Platform 發表",
+      "url": "https://unstructured.io/blog/introducing-unstructured-platform",
+      "publisher": "Unstructured",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Unstructured 美國政府研發計畫資料",
+      "url": "https://www.sbir.gov/portfolio/2227029",
+      "publisher": "SBIR",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "website": "https://unstructured.io/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

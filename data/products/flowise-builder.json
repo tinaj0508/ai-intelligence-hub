@@ -1,0 +1,48 @@
+{
+  "id": "flowise-builder",
+  "company_id": "flowise",
+  "name": "Flowise",
+  "category_ids": [
+    "agentic_ai_platform",
+    "ai_developer_tools",
+    "rag"
+  ],
+  "description": "曾提供低程式碼視覺化 Agent 與 LLM 工作流程開發；官方於 2026 年停止主動開發，原始碼保留供社群分支使用。",
+  "features": [
+    "Chatflow",
+    "Agentflow",
+    "自訂工具",
+    "歷史自架支援"
+  ],
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Flowise 產品文件",
+      "url": "https://docs.flowiseai.com/",
+      "publisher": "FlowiseAI",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Flowise 停止開發公告",
+      "url": "https://flowiseai.com/sunset",
+      "publisher": "Flowise",
+      "published_date": "2026-07-29",
+      "source_type": "official"
+    },
+    {
+      "title": "Workday 收購 Flowise",
+      "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2025/Workday-Acquires-Flowise-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform-08-14-2025/default.aspx",
+      "publisher": "Workday",
+      "published_date": "2025-08-14",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://docs.flowiseai.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "lifecycle": "discontinued",
+  "business_model": "歷史開源程式可依 Apache 2.0 授權使用，原廠維護已停止。"
+}

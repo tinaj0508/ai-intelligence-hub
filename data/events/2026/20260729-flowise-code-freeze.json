@@ -1,0 +1,28 @@
+{
+  "id": "20260729-flowise-code-freeze",
+  "title": "Flowise 宣布停止主動開發",
+  "event_date": "2026-07-29",
+  "published_date": "2026-07-29",
+  "event_type": "other",
+  "company_ids": [
+    "flowise",
+    "workday"
+  ],
+  "product_ids": [
+    "flowise-builder"
+  ],
+  "summary": "官方宣布停止新功能開發及接受 PR，並排定 2026 年 8 月 10 日將原始碼庫移至公開封存狀態。原 Apache 2.0 程式碼仍可由社群分支維護。",
+  "status": "terminated",
+  "sources": [
+    {
+      "title": "Flowise 停止開發公告",
+      "url": "https://flowiseai.com/sunset",
+      "publisher": "Flowise",
+      "published_date": "2026-07-29",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "企業選型應區分可取得的開源程式碼與仍有原廠維護的產品。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

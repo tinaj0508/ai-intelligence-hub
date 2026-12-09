@@ -1,0 +1,45 @@
+{
+  "id": "weights-biases",
+  "name_zh": null,
+  "name_en": "Weights & Biases",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": "San Francisco",
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "機器學習及 AI 開發工具公司，提供實驗追蹤與模型開發協作；2025 年成為 CoreWeave 旗下公司。",
+  "sources": [
+    {
+      "title": "Weights & Biases 公司與產品",
+      "url": "https://wandb.ai/site/company/about-us/",
+      "publisher": "Weights & Biases",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Weights & Biases 總部",
+      "url": "https://site.wandb.ai/careers/",
+      "publisher": "Weights & Biases",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "CoreWeave 完成收購 Weights & Biases",
+      "url": "https://coreweave.com/companies/weights-and-biases",
+      "publisher": "CoreWeave",
+      "published_date": "2025-05-05",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://wandb.ai/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "W&B"
+  ]
+}

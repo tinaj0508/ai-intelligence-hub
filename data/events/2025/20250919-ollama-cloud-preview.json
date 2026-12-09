@@ -1,0 +1,27 @@
+{
+  "id": "20250919-ollama-cloud-preview",
+  "title": "Ollama 公布雲端模型預覽",
+  "event_date": "2025-09-19",
+  "published_date": "2025-09-19",
+  "event_type": "product_launch",
+  "company_ids": [
+    "ollama"
+  ],
+  "product_ids": [
+    "ollama-cloud"
+  ],
+  "summary": "提供可透過既有 Ollama 工具與相容 API 存取的雲端模型，讓較大模型可在遠端硬體執行。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Cloud models 預覽",
+      "url": "https://ollama.com/blog/cloud-models",
+      "publisher": "Ollama",
+      "published_date": "2025-09-19",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "本機模型工具開始將使用情境延伸至雲端推論。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

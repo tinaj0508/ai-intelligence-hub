@@ -1,0 +1,26 @@
+{
+  "id": "workday-acquisition-flowise",
+  "source_company_id": "workday",
+  "target_company_id": "flowise",
+  "relationship_type": "acquisition",
+  "status": "deal_completed",
+  "event_ids": [
+    "20250814-workday-flowise-acquisition"
+  ],
+  "product_ids": [
+    "flowise-builder"
+  ],
+  "description": "Workday 公布完成收購 Flowise。",
+  "sources": [
+    {
+      "title": "Workday 收購 Flowise",
+      "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2025/Workday-Acquires-Flowise-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform-08-14-2025/default.aspx",
+      "publisher": "Workday",
+      "published_date": "2025-08-14",
+      "source_type": "press_release"
+    }
+  ],
+  "start_date": "2025-08-14",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

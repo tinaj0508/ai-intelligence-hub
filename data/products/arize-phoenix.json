@@ -1,0 +1,38 @@
+{
+  "id": "arize-phoenix",
+  "company_id": "arize-ai",
+  "name": "Phoenix",
+  "category_ids": [
+    "ai_developer_tools",
+    "ai_governance"
+  ],
+  "description": "開源 AI 應用可觀測性與評估工具。",
+  "features": [
+    "追蹤",
+    "評估",
+    "實驗",
+    "除錯"
+  ],
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Arize Phoenix 官方專案",
+      "url": "https://github.com/Arize-ai/phoenix",
+      "publisher": "Arize AI",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Arize AI Series C 公告",
+      "url": "https://arize.com/blog/arize-ai-raises-70m-series-c-to-build-the-gold-standard-for-ai-evaluation-observability/",
+      "publisher": "Arize AI",
+      "published_date": "2025-02-20",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://github.com/Arize-ai/phoenix",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

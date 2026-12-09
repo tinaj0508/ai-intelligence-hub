@@ -1,0 +1,26 @@
+{
+  "id": "clickhouse-acquisition-langfuse",
+  "source_company_id": "clickhouse",
+  "target_company_id": "langfuse",
+  "relationship_type": "acquisition",
+  "status": "deal_completed",
+  "event_ids": [
+    "20260116-clickhouse-langfuse-acquisition"
+  ],
+  "product_ids": [
+    "langfuse-platform"
+  ],
+  "description": "ClickHouse 公布收購 Langfuse。",
+  "sources": [
+    {
+      "title": "ClickHouse 收購 Langfuse",
+      "url": "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability",
+      "publisher": "ClickHouse",
+      "published_date": "2026-01-16",
+      "source_type": "official"
+    }
+  ],
+  "start_date": "2026-01-16",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

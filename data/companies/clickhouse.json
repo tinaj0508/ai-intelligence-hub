@@ -1,0 +1,42 @@
+{
+  "id": "clickhouse",
+  "name_zh": null,
+  "name_en": "ClickHouse",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "即時分析資料庫與雲端資料平台公司，提供分析及向量檢索能力，並透過收購 Langfuse 擴展 AI 可觀測性。",
+  "sources": [
+    {
+      "title": "ClickHouse 公司沿革",
+      "url": "https://clickhouse.com/zh/company/our-story",
+      "publisher": "ClickHouse",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "ClickHouse 26.7 向量與全文檢索更新",
+      "url": "https://clickhouse.com/blog/clickhouse-release-26-07",
+      "publisher": "ClickHouse",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "ClickHouse 收購 Langfuse",
+      "url": "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability",
+      "publisher": "ClickHouse",
+      "published_date": "2026-01-16",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://clickhouse.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

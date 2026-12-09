@@ -1,0 +1,46 @@
+{
+  "id": "llamaparse",
+  "company_id": "llamaindex",
+  "name": "LlamaParse",
+  "category_ids": [
+    "rag",
+    "ai_developer_tools"
+  ],
+  "description": "企業複雜文件解析與資料抽取平台。",
+  "features": [
+    "PDF 與掃描件解析",
+    "表格與圖表辨識",
+    "Markdown 或 JSON 輸出"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Parse 產品文件",
+      "url": "https://developers.llamaindex.ai/llamaparse/parse/",
+      "publisher": "LlamaIndex",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "LlamaParse GA 與 A 輪公告",
+      "url": "https://llamaindex-marketing-website-clone.pr.staging.llamaindex.ai/blog/announcing-our-series-a-and-llamacloud-general-availability",
+      "publisher": "LlamaIndex",
+      "published_date": "2025-03-04",
+      "source_type": "official"
+    },
+    {
+      "title": "LlamaIndex 官方文章索引",
+      "url": "https://www.llamaindex.ai/blog",
+      "publisher": "LlamaIndex",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://developers.llamaindex.ai/llamaparse/parse/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "architecture": "版面感知 OCR 與模型解析，將複雜文件轉換成結構化或可檢索內容。",
+  "lifecycle": "ga"
+}

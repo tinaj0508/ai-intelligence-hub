@@ -1,0 +1,45 @@
+{
+  "id": "mintplex-labs",
+  "name_zh": null,
+  "name_en": "Mintplex Labs",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "AnythingLLM 開發商，提供以本機優先的個人與企業 AI 應用介面，整合模型、文件及工具。",
+  "sources": [
+    {
+      "title": "AnythingLLM 官方介紹",
+      "url": "https://docs.anythingllm.com/introduction",
+      "publisher": "Mintplex Labs",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AnythingLLM 原始碼",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "publisher": "Mintplex Labs",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Mintplex Labs 公司資料",
+      "url": "https://app.dealroom.co/companies/mintplex_labs",
+      "publisher": "Dealroom",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "website": "https://anythingllm.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "AnythingLLM"
+  ]
+}

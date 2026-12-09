@@ -1,0 +1,44 @@
+{
+  "id": "workday",
+  "name_zh": null,
+  "name_en": "Workday",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": "Pleasanton",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "人資與財務管理企業軟體商，將 AI Agent 與既有人資、財務、權限及治理流程整合。",
+  "sources": [
+    {
+      "title": "Workday 總部",
+      "url": "https://www.workday.com/en-us/company/about-workday/contact-us.html",
+      "publisher": "Workday",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Agent System of Record 發表",
+      "url": "https://newsroom.workday.com/2025-02-11-The-Next-Generation-of-Workforce-Management-is-Here-Workday-Unveils-New-Agent-System-of-Record?sf214668941=1",
+      "publisher": "Workday",
+      "published_date": "2025-02-11",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Workday 收購 Flowise",
+      "url": "https://investor.workday.com/news-and-events/press-releases/news-details/2025/Workday-Acquires-Flowise-Bringing-Powerful-AI-Agent-Builder-Capabilities-to-the-Workday-Platform-08-14-2025/default.aspx",
+      "publisher": "Workday",
+      "published_date": "2025-08-14",
+      "source_type": "press_release"
+    }
+  ],
+  "website": "https://www.workday.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "WDAY",
+  "exchange": "NASDAQ"
+}

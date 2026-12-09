@@ -1,0 +1,41 @@
+{
+  "id": "20250505-coreweave-wandb-acquisition",
+  "title": "CoreWeave 完成收購 Weights & Biases",
+  "event_date": "2025-05-05",
+  "published_date": "2025-05-05",
+  "event_type": "acquisition",
+  "company_ids": [
+    "coreweave",
+    "weights-biases"
+  ],
+  "product_ids": [
+    "wandb-model-development"
+  ],
+  "summary": "CoreWeave 官方公司資訊確認於 2025 年 5 月 5 日完成收購 Weights & Biases。",
+  "status": "deal_completed",
+  "sources": [
+    {
+      "title": "CoreWeave 完成收購 Weights & Biases",
+      "url": "https://coreweave.com/companies/weights-and-biases",
+      "publisher": "CoreWeave",
+      "published_date": "2025-05-05",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "算力服務商向模型工程工具延伸，以涵蓋從開發到運算的流程。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "company_roles": [
+    {
+      "company_id": "coreweave",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "weights-biases",
+      "role": "acquired"
+    }
+  ],
+  "relationship_ids": [
+    "coreweave-acquisition-weights-biases"
+  ]
+}

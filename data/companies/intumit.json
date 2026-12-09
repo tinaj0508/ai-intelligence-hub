@@ -1,0 +1,44 @@
+{
+  "id": "intumit",
+  "name_zh": "碩網資訊",
+  "name_en": "Intumit",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "新店區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software",
+    "it_services"
+  ],
+  "description": "企業對話式 AI 與生成式 AI 獨立軟體供應商，產品涵蓋智能客服、企業知識檢索與 Agent 管理。",
+  "sources": [
+    {
+      "title": "碩網資訊 2025 永續報告",
+      "url": "https://www.intumit.com/wp-content/uploads/Intumit_Sustainability_Report_2025_zh.html",
+      "publisher": "碩網資訊",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "碩網企業 Agentic AI",
+      "url": "https://www.intumit.tw/",
+      "publisher": "碩網資訊",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "碩網產品 Demo 清單",
+      "url": "https://www.intumit.tw/request-a-demo_zh/",
+      "publisher": "碩網資訊",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.intumit.tw/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "exchange": "TPEx"
+}

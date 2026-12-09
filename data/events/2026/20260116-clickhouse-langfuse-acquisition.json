@@ -1,0 +1,41 @@
+{
+  "id": "20260116-clickhouse-langfuse-acquisition",
+  "title": "ClickHouse 宣布收購 Langfuse",
+  "event_date": "2026-01-16",
+  "published_date": "2026-01-16",
+  "event_type": "acquisition",
+  "company_ids": [
+    "clickhouse",
+    "langfuse"
+  ],
+  "product_ids": [
+    "langfuse-platform"
+  ],
+  "summary": "ClickHouse 宣布收購 Langfuse，擴展開源 LLM 追蹤、評估及提示詞管理能力。公告未提供交易金額。",
+  "status": "deal_completed",
+  "sources": [
+    {
+      "title": "ClickHouse 收購 Langfuse",
+      "url": "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability",
+      "publisher": "ClickHouse",
+      "published_date": "2026-01-16",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "即時分析資料庫與 AI 應用可觀測性資料的整合具有產品協同價值。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "company_roles": [
+    {
+      "company_id": "clickhouse",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "langfuse",
+      "role": "acquired"
+    }
+  ],
+  "relationship_ids": [
+    "clickhouse-acquisition-langfuse"
+  ]
+}

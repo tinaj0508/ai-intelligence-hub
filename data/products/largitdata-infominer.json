@@ -1,0 +1,29 @@
+{
+  "id": "largitdata-infominer",
+  "company_id": "largitdata",
+  "name": "InfoMiner",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "description": "企業即時輿情與外部情報分析平台。",
+  "features": [
+    "新聞與社群監測",
+    "公開資訊分析",
+    "風險訊號"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "大數軟體企業情報與風險 AI",
+      "url": "https://www.largitdata.com/",
+      "publisher": "大數軟體",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.largitdata.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

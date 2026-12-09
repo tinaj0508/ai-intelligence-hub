@@ -1,0 +1,48 @@
+{
+  "id": "anythingllm",
+  "company_id": "mintplex-labs",
+  "name": "AnythingLLM",
+  "category_ids": [
+    "rag",
+    "ai_agent"
+  ],
+  "description": "以本機優先的文件問答與 Agent 應用，支援多種模型、向量資料庫及工具。",
+  "features": [
+    "桌面應用",
+    "文件知識庫",
+    "Agent",
+    "本地與遠端模型"
+  ],
+  "deployment": [
+    "on_premise",
+    "device"
+  ],
+  "sources": [
+    {
+      "title": "AnythingLLM 官方介紹",
+      "url": "https://docs.anythingllm.com/introduction",
+      "publisher": "Mintplex Labs",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AnythingLLM 原始碼",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "publisher": "Mintplex Labs",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AMD 與 AnythingLLM 地端助理",
+      "url": "https://www.amd.com/zh-tw/ecosystem/isv/consumer-partners/anythingllm.html",
+      "publisher": "AMD",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://docs.anythingllm.com/introduction",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "architecture": "以工作區管理文件及模型，可接本機或遠端 LLM；隱私取決於所選模型及服務。",
+  "model_origin": "third_party"
+}

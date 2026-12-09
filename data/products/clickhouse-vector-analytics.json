@@ -1,0 +1,38 @@
+{
+  "id": "clickhouse-vector-analytics",
+  "company_id": "clickhouse",
+  "name": "ClickHouse",
+  "category_ids": [
+    "ai_infrastructure",
+    "rag"
+  ],
+  "description": "即時分析資料庫，支援向量資料型態及檢索相關能力，可作為 AI 分析與檢索的資料底層。",
+  "features": [
+    "即時分析",
+    "向量檢索",
+    "全文搜尋"
+  ],
+  "deployment": [
+    "cloud",
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "ClickHouse 26.7 向量與全文檢索更新",
+      "url": "https://clickhouse.com/blog/clickhouse-release-26-07",
+      "publisher": "ClickHouse",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "ClickHouse 公司沿革",
+      "url": "https://clickhouse.com/zh/company/our-story",
+      "publisher": "ClickHouse",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://clickhouse.com/blog/clickhouse-release-26-07",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

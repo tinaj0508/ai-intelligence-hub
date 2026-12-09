@@ -1,0 +1,42 @@
+{
+  "id": "deepset",
+  "name_zh": null,
+  "name_en": "deepset",
+  "headquarters": {
+    "country_code": "DE",
+    "admin_area": "Berlin",
+    "city": "Berlin",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "Haystack 開源 AI 編排框架及企業平台開發商，支援 RAG、Agent 與客戶自有環境部署。",
+  "sources": [
+    {
+      "title": "Haystack Enterprise Platform 文件",
+      "url": "https://docs.cloud.deepset.ai/docs/getting-started",
+      "publisher": "deepset",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "deepset 公司介紹",
+      "url": "https://www.deepset.ai/about",
+      "publisher": "deepset",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Haystack Enterprise Platform 更名",
+      "url": "https://www.deepset.ai/blog/introducing-haystack-enterprise-platform",
+      "publisher": "deepset",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.deepset.ai/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

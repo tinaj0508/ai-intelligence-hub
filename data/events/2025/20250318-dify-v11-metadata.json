@@ -1,0 +1,27 @@
+{
+  "id": "20250318-dify-v11-metadata",
+  "title": "Dify 1.1 新增知識檢索 Metadata 篩選",
+  "event_date": "2025-03-18",
+  "published_date": "2025-03-18",
+  "event_type": "product_update",
+  "company_ids": [
+    "langgenius"
+  ],
+  "product_ids": [
+    "dify-platform"
+  ],
+  "summary": "新增自訂 Metadata 作為知識檢索篩選條件，改善檢索精確性及資料存取管理。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Dify 1.1 自訂 Metadata",
+      "url": "https://dify.ai/blog/dify-v1-1-0-filtering-knowledge-retrieval-with-customized-metadata",
+      "publisher": "Dify",
+      "published_date": "2025-03-18",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "企業 RAG 除語意相似度外，也需要文件屬性篩選。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

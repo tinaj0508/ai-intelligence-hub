@@ -1,0 +1,27 @@
+{
+  "id": "20250211-workday-agent-system-of-record",
+  "title": "Workday 發表 Agent System of Record",
+  "event_date": "2025-02-11",
+  "published_date": "2025-02-11",
+  "event_type": "product_launch",
+  "company_ids": [
+    "workday"
+  ],
+  "product_ids": [
+    "workday-asor"
+  ],
+  "summary": "宣布集中管理自有及第三方 AI Agent 的產品，公告時仍在開發。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Agent System of Record 發表",
+      "url": "https://newsroom.workday.com/2025-02-11-The-Next-Generation-of-Workforce-Management-is-Here-Workday-Unveils-New-Agent-System-of-Record?sf214668941=1",
+      "publisher": "Workday",
+      "published_date": "2025-02-11",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "企業管理軟體開始將 Agent 納入身分、治理及工作績效管理。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

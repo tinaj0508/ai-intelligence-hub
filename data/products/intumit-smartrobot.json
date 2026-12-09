@@ -1,0 +1,37 @@
+{
+  "id": "intumit-smartrobot",
+  "company_id": "intumit",
+  "name": "SmartRobot",
+  "category_ids": [
+    "ai_agent",
+    "vertical_ai_application"
+  ],
+  "description": "企業智能客服產品，協助以對話介面處理服務需求與知識查詢。",
+  "features": [
+    "智能客服",
+    "企業知識",
+    "對話服務"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "碩網資訊 2025 永續報告",
+      "url": "https://www.intumit.com/wp-content/uploads/Intumit_Sustainability_Report_2025_zh.html",
+      "publisher": "碩網資訊",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "碩網產品 Demo 清單",
+      "url": "https://www.intumit.tw/request-a-demo_zh/",
+      "publisher": "碩網資訊",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.intumit.com/wp-content/uploads/Intumit_Sustainability_Report_2025_zh.html",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "llamaindex-framework",
+  "company_id": "llamaindex",
+  "name": "LlamaIndex Framework",
+  "category_ids": [
+    "rag",
+    "ai_developer_tools"
+  ],
+  "description": "開源資料與 Agent 開發框架，提供資料連接、索引、檢索及工作流程組件。",
+  "features": [
+    "資料連接",
+    "RAG",
+    "Agent 工作流程"
+  ],
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "LlamaIndex 開發者文件",
+      "url": "https://developers.llamaindex.ai/home/",
+      "publisher": "LlamaIndex",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://developers.llamaindex.ai/home/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

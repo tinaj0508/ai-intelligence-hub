@@ -1,0 +1,43 @@
+{
+  "id": "ollama",
+  "name_zh": null,
+  "name_en": "Ollama",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": "San Francisco",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "description": "開放權重模型執行與部署工具開發商，提供本機模型下載、推論 API 及雲端模型存取。",
+  "sources": [
+    {
+      "title": "Ollama 官網",
+      "url": "https://ollama.com/",
+      "publisher": "Ollama",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Ollama YC 公司檔案",
+      "url": "https://www.ycombinator.com/companies/ollama",
+      "publisher": "Y Combinator",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Cloud models 預覽",
+      "url": "https://ollama.com/blog/cloud-models",
+      "publisher": "Ollama",
+      "published_date": "2025-09-19",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://ollama.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

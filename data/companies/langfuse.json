@@ -1,0 +1,35 @@
+{
+  "id": "langfuse",
+  "name_zh": null,
+  "name_en": "Langfuse",
+  "headquarters": {
+    "country_code": "DE",
+    "admin_area": "Berlin",
+    "city": "Berlin",
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "開源 LLM 工程工具商，涵蓋追蹤、提示詞管理與評估；2026 年被 ClickHouse 收購，官網列有柏林研發及舊金山市場團隊。",
+  "sources": [
+    {
+      "title": "Langfuse 公司與產品資訊",
+      "url": "https://langfuse.com/press",
+      "publisher": "Langfuse",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "ClickHouse 收購 Langfuse",
+      "url": "https://clickhouse.com/blog/clickhouse-acquires-langfuse-open-source-llm-observability",
+      "publisher": "ClickHouse",
+      "published_date": "2026-01-16",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://langfuse.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

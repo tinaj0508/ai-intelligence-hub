@@ -1,0 +1,39 @@
+{
+  "id": "ikala-kolr",
+  "company_id": "ikala",
+  "name": "Kolr",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "description": "AI 驅動的行銷情報與影響力搜尋平台，協助品牌分析創作者與社群資訊。",
+  "features": [
+    "創作者搜尋",
+    "社群情報",
+    "AI 行銷分析"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "KOL Radar 更名 Kolr",
+      "url": "https://ikala.ai/zh-tw/news/ikala-kolr-rebranding/",
+      "publisher": "iKala",
+      "published_date": "2025-01-15",
+      "source_type": "official"
+    },
+    {
+      "title": "iKala 公司介紹",
+      "url": "https://ikala.ai/zh-tw/about-page/",
+      "publisher": "iKala",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://ikala.ai/zh-tw/news/ikala-kolr-rebranding/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "KOL Radar"
+  ]
+}

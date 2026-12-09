@@ -1,0 +1,39 @@
+{
+  "id": "langgenius",
+  "name_zh": null,
+  "name_en": "LangGenius",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": "Menlo Park",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "description": "Dify 開發商，提供視覺化 LLM 應用、Agent、RAG 工作流程及模型管理平台。依其 EULA 所載主要營業地標記。",
+  "sources": [
+    {
+      "title": "Dify 官方專案",
+      "url": "https://github.com/langgenius/dify",
+      "publisher": "LangGenius",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Dify EULA",
+      "url": "https://www.dify.ai/ko/legal/end-user-license-agreement",
+      "publisher": "LangGenius",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "website": "https://dify.ai/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "Dify"
+  ]
+}
