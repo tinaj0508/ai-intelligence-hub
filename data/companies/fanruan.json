@@ -36,5 +36,8 @@
     "FineBI",
     "FineChatBI",
     "FineBI Next"
+  ],
+  "chain_category_ids": [
+    "genbi"
   ]
 }

@@ -32,5 +32,10 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://fireworks.ai/"
+  "website": "https://fireworks.ai/",
+  "chain_category_ids": [
+    "inference-engine",
+    "model-training",
+    "model-deployment"
+  ]
 }

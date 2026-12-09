@@ -42,5 +42,8 @@
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
   "architecture": "版面感知 OCR 與模型解析，將複雜文件轉換成結構化或可檢索內容。",
-  "lifecycle": "ga"
+  "lifecycle": "ga",
+  "chain_category_ids": [
+    "rag"
+  ]
 }

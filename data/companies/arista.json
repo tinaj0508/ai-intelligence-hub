@@ -26,5 +26,8 @@
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
   "stock_code": "ANET",
-  "exchange": "NYSE"
+  "exchange": "NYSE",
+  "chain_category_ids": [
+    "ai-networking"
+  ]
 }

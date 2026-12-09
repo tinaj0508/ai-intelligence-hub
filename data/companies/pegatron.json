@@ -33,5 +33,9 @@
   "updated_at": "2026-12-09",
   "stock_code": "4938",
   "exchange": "TWSE",
-  "website": "https://www.pegatroncorp.com/"
+  "website": "https://www.pegatroncorp.com/",
+  "chain_category_ids": [
+    "ai-server",
+    "server-rack"
+  ]
 }

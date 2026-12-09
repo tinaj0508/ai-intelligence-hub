@@ -41,5 +41,8 @@
   "updated_at": "2026-12-09",
   "aliases": [
     "W&B"
+  ],
+  "chain_category_ids": [
+    "mlops"
   ]
 }

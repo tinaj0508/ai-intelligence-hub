@@ -44,5 +44,10 @@
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
   "architecture": "以工作區管理文件及模型，可接本機或遠端 LLM；隱私取決於所選模型及服務。",
-  "model_origin": "third_party"
+  "model_origin": "third_party",
+  "chain_category_ids": [
+    "ai-agent",
+    "rag",
+    "knowledge-management"
+  ]
 }

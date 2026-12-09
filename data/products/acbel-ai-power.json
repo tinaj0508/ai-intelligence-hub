@@ -27,5 +27,8 @@
   "architecture": null,
   "official_url": "https://www.moneydj.com/KMDJ/News/NewsViewer.aspx?a=7fc79e56-1361-4547-8f10-6c1d1e82522b",
   "created_at": "2026-12-09",
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "chain_category_ids": [
+    "data-center-power"
+  ]
 }

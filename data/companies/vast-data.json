@@ -39,5 +39,9 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.vastdata.com/"
+  "website": "https://www.vastdata.com/",
+  "chain_category_ids": [
+    "ai-storage",
+    "rag"
+  ]
 }

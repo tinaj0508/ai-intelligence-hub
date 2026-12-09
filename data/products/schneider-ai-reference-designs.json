@@ -40,5 +40,10 @@
   ],
   "official_url": "https://www.se.com/us/en/work/solutions/ai-factory/reference-designs/",
   "created_at": "2026-12-09",
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "chain_category_ids": [
+    "data-center-cooling",
+    "data-center-power",
+    "server-rack"
+  ]
 }

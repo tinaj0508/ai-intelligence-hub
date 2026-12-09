@@ -33,5 +33,9 @@
   "official_url": "https://ollama.com/blog/cloud-models",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "model_origin": "third_party"
+  "model_origin": "third_party",
+  "chain_category_ids": [
+    "inference-engine",
+    "model-deployment"
+  ]
 }

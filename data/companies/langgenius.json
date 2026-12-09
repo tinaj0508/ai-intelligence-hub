@@ -35,5 +35,9 @@
   "updated_at": "2026-12-09",
   "aliases": [
     "Dify"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "rag"
   ]
 }

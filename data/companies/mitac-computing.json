@@ -42,5 +42,9 @@
   "aliases": [
     "神雲",
     "MiTAC Computing"
+  ],
+  "chain_category_ids": [
+    "ai-server",
+    "server-rack"
   ]
 }

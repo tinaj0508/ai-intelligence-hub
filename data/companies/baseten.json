@@ -32,5 +32,9 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.baseten.co/"
+  "website": "https://www.baseten.co/",
+  "chain_category_ids": [
+    "inference-engine",
+    "model-deployment"
+  ]
 }

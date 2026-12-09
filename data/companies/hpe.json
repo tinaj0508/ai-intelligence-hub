@@ -37,5 +37,9 @@
   "exchange": "NYSE",
   "aliases": [
     "HPE"
+  ],
+  "chain_category_ids": [
+    "ai-server",
+    "ai-storage"
   ]
 }

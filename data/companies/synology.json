@@ -42,5 +42,9 @@
   "updated_at": "2026-12-09",
   "aliases": [
     "群暉"
+  ],
+  "chain_category_ids": [
+    "ai-storage",
+    "ai-governance"
   ]
 }

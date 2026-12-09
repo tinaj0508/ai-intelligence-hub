@@ -48,5 +48,11 @@
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
   "stock_code": "7735",
-  "website": "https://www.twcloud.ai/"
+  "website": "https://www.twcloud.ai/",
+  "chain_category_ids": [
+    "sovereign-ai",
+    "llm",
+    "model-training",
+    "ai-consulting"
+  ]
 }

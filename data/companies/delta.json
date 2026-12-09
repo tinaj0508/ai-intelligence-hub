@@ -43,5 +43,9 @@
   "exchange": "TWSE",
   "aliases": [
     "台達電"
+  ],
+  "chain_category_ids": [
+    "data-center-cooling",
+    "data-center-power"
   ]
 }

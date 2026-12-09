@@ -34,5 +34,8 @@
   "website": "https://aws.amazon.com/",
   "aliases": [
     "AWS"
+  ],
+  "chain_category_ids": [
+    "gpu-cloud"
   ]
 }

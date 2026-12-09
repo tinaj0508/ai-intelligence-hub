@@ -27,5 +27,8 @@
   "model_origin": "undisclosed",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "lifecycle": "ga"
+  "lifecycle": "ga",
+  "chain_category_ids": [
+    "genbi"
+  ]
 }

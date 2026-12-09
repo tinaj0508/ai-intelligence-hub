@@ -33,5 +33,9 @@
   "updated_at": "2026-12-09",
   "stock_code": "CRWV",
   "exchange": "NASDAQ",
-  "website": "https://www.coreweave.com/"
+  "website": "https://www.coreweave.com/",
+  "chain_category_ids": [
+    "gpu-cloud",
+    "model-deployment"
+  ]
 }

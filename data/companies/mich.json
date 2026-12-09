@@ -32,5 +32,10 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.michai.com/zh-Hant"
+  "website": "https://www.michai.com/zh-Hant",
+  "chain_category_ids": [
+    "ai-server",
+    "ai-agent",
+    "genbi"
+  ]
 }

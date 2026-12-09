@@ -40,5 +40,11 @@
   "website": "https://www.intumit.tw/",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "exchange": "TPEx"
+  "exchange": "TPEx",
+  "chain_category_ids": [
+    "ai-agent",
+    "rag",
+    "knowledge-management",
+    "ai-governance"
+  ]
 }

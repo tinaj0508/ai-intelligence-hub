@@ -35,5 +35,9 @@
   "official_url": "https://github.com/infiniflow/ragflow",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "architecture": "將來源文件解析並建立檢索索引，再整合 LLM 及 Agent 工作流程。"
+  "architecture": "將來源文件解析並建立檢索索引，再整合 LLM 及 Agent 工作流程。",
+  "chain_category_ids": [
+    "ai-agent",
+    "rag"
+  ]
 }

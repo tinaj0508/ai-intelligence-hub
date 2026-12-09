@@ -35,5 +35,8 @@
   "official_url": "https://unstructured.io/blog/introducing-unstructured-platform",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "business_model": "按量、訂閱或客製企業方案。"
+  "business_model": "按量、訂閱或客製企業方案。",
+  "chain_category_ids": [
+    "rag"
+  ]
 }

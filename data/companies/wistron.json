@@ -44,5 +44,9 @@
   "exchange": "TWSE",
   "aliases": [
     "緯創"
+  ],
+  "chain_category_ids": [
+    "ai-server",
+    "ai-networking"
   ]
 }

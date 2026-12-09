@@ -46,5 +46,10 @@
   "updated_at": "2026-12-09",
   "architecture": "以工作流程節點、知識檢索及模型介面編排應用；外掛擴展模型與工具。",
   "model_origin": "third_party",
-  "business_model": "自行部署版本依授權條款使用，另有受管理雲端及企業方案。"
+  "business_model": "自行部署版本依授權條款使用，另有受管理雲端及企業方案。",
+  "chain_category_ids": [
+    "ai-agent",
+    "rag",
+    "knowledge-management"
+  ]
 }

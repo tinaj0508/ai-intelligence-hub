@@ -33,5 +33,8 @@
   "updated_at": "2026-12-09",
   "stock_code": "2324",
   "exchange": "TWSE",
-  "website": "https://www.compal.com/"
+  "website": "https://www.compal.com/",
+  "chain_category_ids": [
+    "ai-server"
+  ]
 }

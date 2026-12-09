@@ -33,5 +33,9 @@
   "updated_at": "2026-12-09",
   "stock_code": "NBIS",
   "exchange": "NASDAQ",
-  "website": "https://nebius.com/"
+  "website": "https://nebius.com/",
+  "chain_category_ids": [
+    "gpu-cloud",
+    "model-deployment"
+  ]
 }

@@ -44,5 +44,13 @@
     "AI/BI Genie",
     "Agent Bricks",
     "Model Serving"
+  ],
+  "chain_category_ids": [
+    "model-deployment",
+    "ai-gateway",
+    "ai-agent",
+    "rag",
+    "genbi",
+    "ai-governance"
   ]
 }

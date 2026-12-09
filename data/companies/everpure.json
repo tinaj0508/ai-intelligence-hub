@@ -50,5 +50,8 @@
   ],
   "stock_code": "P",
   "exchange": "NYSE",
-  "website": "https://www.everpuredata.com/"
+  "website": "https://www.everpuredata.com/",
+  "chain_category_ids": [
+    "ai-storage"
+  ]
 }

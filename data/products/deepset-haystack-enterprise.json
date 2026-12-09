@@ -38,5 +38,9 @@
   "aliases": [
     "deepset AI platform"
   ],
-  "architecture": "使用 Haystack 可組合管線元件，企業版增加受管理開發與部署能力。"
+  "architecture": "使用 Haystack 可組合管線元件，企業版增加受管理開發與部署能力。",
+  "chain_category_ids": [
+    "ai-agent",
+    "rag"
+  ]
 }

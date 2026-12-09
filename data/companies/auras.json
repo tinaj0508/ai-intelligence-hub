@@ -38,5 +38,8 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.auras.com.tw/"
+  "website": "https://www.auras.com.tw/",
+  "chain_category_ids": [
+    "data-center-cooling"
+  ]
 }

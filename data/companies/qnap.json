@@ -43,5 +43,10 @@
   "aliases": [
     "威聯通",
     "QNAP"
+  ],
+  "chain_category_ids": [
+    "ai-storage",
+    "ai-governance",
+    "edge-ai"
   ]
 }

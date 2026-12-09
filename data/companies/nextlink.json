@@ -53,5 +53,14 @@
   "representative_products": [
     "AICOM",
     "LEMMA"
+  ],
+  "chain_category_ids": [
+    "ai-gateway",
+    "ai-agent",
+    "ai-governance",
+    "system-integration",
+    "ai-consulting",
+    "technical-integration",
+    "managed-services"
   ]
 }

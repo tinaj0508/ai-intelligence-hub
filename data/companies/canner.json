@@ -51,5 +51,9 @@
   ],
   "representative_products": [
     "Wren AI"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "genbi"
   ]
 }

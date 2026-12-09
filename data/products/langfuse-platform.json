@@ -35,5 +35,8 @@
   "official_url": "https://langfuse.com/press",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "architecture": "模型與框架中立，透過 OpenTelemetry 及整合元件收集追蹤。"
+  "architecture": "模型與框架中立，透過 OpenTelemetry 及整合元件收集追蹤。",
+  "chain_category_ids": [
+    "model-evaluation-observability"
+  ]
 }

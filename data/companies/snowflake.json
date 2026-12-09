@@ -46,5 +46,10 @@
     "Cortex Analyst",
     "Cortex Search",
     "Snowflake Intelligence"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "rag",
+    "genbi"
   ]
 }

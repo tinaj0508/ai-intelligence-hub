@@ -26,5 +26,8 @@
   "updated_at": "2026-12-09",
   "stock_code": "ETN",
   "exchange": "NYSE",
-  "website": "https://www.eaton.com/"
+  "website": "https://www.eaton.com/",
+  "chain_category_ids": [
+    "data-center-power"
+  ]
 }

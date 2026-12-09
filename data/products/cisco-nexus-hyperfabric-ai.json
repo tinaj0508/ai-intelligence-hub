@@ -35,5 +35,10 @@
   ],
   "official_url": "https://investor.cisco.com/news/news-details/2024/Cisco-Reveals-Nexus-HyperFabric-AI-Clusters-A-New-Simplified-Data-Center-Infrastructure-Solution-with-NVIDIA-for-Generative-AI/default.aspx",
   "created_at": "2026-12-09",
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "chain_category_ids": [
+    "ai-server",
+    "ai-storage",
+    "ai-networking"
+  ]
 }

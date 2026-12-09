@@ -43,5 +43,8 @@
   "exchange": "TWSE",
   "aliases": [
     "廣達"
+  ],
+  "chain_category_ids": [
+    "ai-server"
   ]
 }

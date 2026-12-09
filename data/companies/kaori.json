@@ -40,5 +40,8 @@
   "updated_at": "2026-12-09",
   "stock_code": "8996",
   "exchange": "TWSE",
-  "website": "https://www.kaori.com.tw/"
+  "website": "https://www.kaori.com.tw/",
+  "chain_category_ids": [
+    "data-center-cooling"
+  ]
 }

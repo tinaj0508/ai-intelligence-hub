@@ -32,5 +32,10 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://vanna.ai/"
+  "website": "https://vanna.ai/",
+  "chain_category_ids": [
+    "ai-agent",
+    "rag",
+    "genbi"
+  ]
 }

@@ -37,5 +37,8 @@
   "model_origin": "undisclosed",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "business_model": "開源核心可自行部署；其他服務依官方方案。"
+  "business_model": "開源核心可自行部署；其他服務依官方方案。",
+  "chain_category_ids": [
+    "genbi"
+  ]
 }

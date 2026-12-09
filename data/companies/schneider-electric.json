@@ -38,5 +38,9 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.se.com/"
+  "website": "https://www.se.com/",
+  "chain_category_ids": [
+    "data-center-cooling",
+    "data-center-power"
+  ]
 }

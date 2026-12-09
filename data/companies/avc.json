@@ -40,5 +40,9 @@
   "updated_at": "2026-12-09",
   "stock_code": "3017",
   "exchange": "TWSE",
-  "website": "https://www.avc.co/"
+  "website": "https://www.avc.co/",
+  "chain_category_ids": [
+    "data-center-cooling",
+    "server-rack"
+  ]
 }

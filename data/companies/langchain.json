@@ -39,5 +39,9 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.langchain.com/"
+  "website": "https://www.langchain.com/",
+  "chain_category_ids": [
+    "model-evaluation-observability",
+    "ai-agent"
+  ]
 }

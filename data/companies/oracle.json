@@ -27,5 +27,8 @@
   "updated_at": "2026-12-09",
   "stock_code": "ORCL",
   "exchange": "NYSE",
-  "website": "https://www.oracle.com/"
+  "website": "https://www.oracle.com/",
+  "chain_category_ids": [
+    "gpu-cloud"
+  ]
 }

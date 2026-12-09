@@ -39,5 +39,10 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.together.ai/"
+  "website": "https://www.together.ai/",
+  "chain_category_ids": [
+    "inference-engine",
+    "model-training",
+    "model-deployment"
+  ]
 }

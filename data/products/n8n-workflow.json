@@ -36,5 +36,8 @@
   "official_url": "https://n8n.io/",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "business_model": "雲端訂閱及自行部署方案；依官方授權與企業功能條款。"
+  "business_model": "雲端訂閱及自行部署方案；依官方授權與企業功能條款。",
+  "chain_category_ids": [
+    "ai-agent"
+  ]
 }

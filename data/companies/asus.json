@@ -44,5 +44,9 @@
   "exchange": "TWSE",
   "aliases": [
     "ASUS"
+  ],
+  "chain_category_ids": [
+    "ai-server",
+    "server-rack"
   ]
 }

@@ -44,5 +44,8 @@
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
   "lifecycle": "discontinued",
-  "business_model": "歷史開源程式可依 Apache 2.0 授權使用，原廠維護已停止。"
+  "business_model": "歷史開源程式可依 Apache 2.0 授權使用，原廠維護已停止。",
+  "chain_category_ids": [
+    "ai-agent"
+  ]
 }

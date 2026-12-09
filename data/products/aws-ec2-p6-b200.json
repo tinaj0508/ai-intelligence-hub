@@ -26,5 +26,8 @@
   ],
   "official_url": "https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-ec2-p6-b200-instances-now-available/",
   "created_at": "2026-12-09",
-  "updated_at": "2026-12-09"
+  "updated_at": "2026-12-09",
+  "chain_category_ids": [
+    "gpu-cloud"
+  ]
 }

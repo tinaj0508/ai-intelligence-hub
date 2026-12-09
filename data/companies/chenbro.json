@@ -34,5 +34,8 @@
   "updated_at": "2026-12-09",
   "stock_code": "8210",
   "exchange": "TWSE",
-  "website": "https://www.chenbro.com/"
+  "website": "https://www.chenbro.com/",
+  "chain_category_ids": [
+    "server-rack"
+  ]
 }

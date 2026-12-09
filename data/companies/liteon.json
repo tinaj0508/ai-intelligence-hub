@@ -41,5 +41,9 @@
   "updated_at": "2026-12-09",
   "stock_code": "2301",
   "exchange": "TWSE",
-  "website": "https://www.liteon.com/"
+  "website": "https://www.liteon.com/",
+  "chain_category_ids": [
+    "data-center-cooling",
+    "data-center-power"
+  ]
 }

@@ -44,5 +44,10 @@
   "exchange": "TWSE",
   "aliases": [
     "技嘉"
+  ],
+  "chain_category_ids": [
+    "ai-server",
+    "data-center-cooling",
+    "server-rack"
   ]
 }

@@ -40,5 +40,8 @@
   "updated_at": "2026-12-09",
   "stock_code": "2345",
   "exchange": "TWSE",
-  "website": "https://www.accton.com/"
+  "website": "https://www.accton.com/",
+  "chain_category_ids": [
+    "ai-networking"
+  ]
 }

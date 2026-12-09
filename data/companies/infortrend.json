@@ -41,5 +41,10 @@
   "updated_at": "2026-12-09",
   "stock_code": "2495",
   "exchange": "TWSE",
-  "website": "https://www.infortrend.com/"
+  "website": "https://www.infortrend.com/",
+  "chain_category_ids": [
+    "ai-server",
+    "ai-storage",
+    "edge-ai"
+  ]
 }

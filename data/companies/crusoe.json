@@ -38,5 +38,10 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.crusoe.ai/"
+  "website": "https://www.crusoe.ai/",
+  "chain_category_ids": [
+    "gpu-cloud",
+    "idc",
+    "model-deployment"
+  ]
 }

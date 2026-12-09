@@ -43,5 +43,9 @@
   "updated_at": "2026-12-09",
   "aliases": [
     "GenAI Admin Portal"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "ai-governance"
   ]
 }

@@ -40,5 +40,9 @@
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
   "stock_code": "WDAY",
-  "exchange": "NASDAQ"
+  "exchange": "NASDAQ",
+  "chain_category_ids": [
+    "ai-agent",
+    "ai-governance"
+  ]
 }

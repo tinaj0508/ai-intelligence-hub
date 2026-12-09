@@ -27,5 +27,8 @@
   "official_url": "https://nebius.com/blog/posts/introducing-self-service-nvidia-blackwell-gpus",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "business_model": "按需計費及保留算力。"
+  "business_model": "按需計費及保留算力。",
+  "chain_category_ids": [
+    "gpu-cloud"
+  ]
 }

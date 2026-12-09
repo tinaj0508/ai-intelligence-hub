@@ -25,5 +25,9 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://datamunger.ai/"
+  "website": "https://datamunger.ai/",
+  "chain_category_ids": [
+    "ai-agent",
+    "knowledge-management"
+  ]
 }

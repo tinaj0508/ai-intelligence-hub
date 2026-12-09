@@ -44,5 +44,11 @@
   "exchange": "TWSE",
   "aliases": [
     "緯穎"
+  ],
+  "chain_category_ids": [
+    "ai-server",
+    "ai-storage",
+    "data-center-cooling",
+    "server-rack"
   ]
 }

@@ -41,5 +41,10 @@
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
   "stock_code": "2356",
-  "exchange": "TWSE"
+  "exchange": "TWSE",
+  "chain_category_ids": [
+    "ai-server",
+    "data-center-cooling",
+    "smart-manufacturing"
+  ]
 }

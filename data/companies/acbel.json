@@ -31,5 +31,8 @@
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "website": "https://www.acbel.com.tw/"
+  "website": "https://www.acbel.com.tw/",
+  "chain_category_ids": [
+    "data-center-power"
+  ]
 }

@@ -29,5 +29,8 @@
   "aliases": [
     "Google Cloud",
     "GCP"
+  ],
+  "chain_category_ids": [
+    "gpu-cloud"
   ]
 }

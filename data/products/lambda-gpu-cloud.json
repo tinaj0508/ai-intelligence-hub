@@ -33,5 +33,8 @@
   "official_url": "https://lambda.ai/cloud",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "business_model": "按使用量或長期算力契約。"
+  "business_model": "按使用量或長期算力契約。",
+  "chain_category_ids": [
+    "gpu-cloud"
+  ]
 }
