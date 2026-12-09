@@ -1,0 +1,47 @@
+{
+  "id": "20240319-mediatek-dimensity-auto",
+  "title": "聯發科推出支援 NVIDIA DRIVE OS 的智慧座艙晶片",
+  "event_date": "2024-03-19",
+  "published_date": "2024-03-19",
+  "event_type": "product_launch",
+  "company_ids": [
+    "mediatek",
+    "nvidia"
+  ],
+  "company_roles": [
+    {
+      "company_id": "mediatek",
+      "role": "primary"
+    },
+    {
+      "company_id": "nvidia",
+      "role": "partner"
+    }
+  ],
+  "product_ids": [
+    "mediatek-dimensity-auto"
+  ],
+  "relationship_ids": [
+    "mediatek-technology-partnership-nvidia"
+  ],
+  "summary": "發布 C-X1、C-Y1、C-M1、C-V1 四款座艙 SoC，涵蓋不同車款市場區隔。",
+  "company_context": "聯發科：IC 設計商，產品包括行動通訊及車用系統單晶片。\n輝達：GPU、加速運算及 AI 軟體平台供應商。",
+  "product_details": null,
+  "technical_details": "四款 SoC 支援 NVIDIA DRIVE OS，平台可支援車內大型語言模型應用。",
+  "business_details": null,
+  "strategic_analysis": "由行動晶片延伸至車載 AI。",
+  "status": "product_released",
+  "amount": null,
+  "currency": null,
+  "sources": [
+    {
+      "title": "Dimensity Auto 智慧座艙晶片組",
+      "publisher": "聯發科",
+      "url": "https://www.mediatek.com/zh-tw/press-room/mediatek-brings-advanced-ai-capabilities-to-vehicles-with-new-dimensity-auto-cockpit-chipsets-enabled-by-nvidia-technology?hs_amp=true",
+      "published_date": "2024-03-19",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

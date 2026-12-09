@@ -1,0 +1,33 @@
+{
+  "id": "fet",
+  "name_zh": "遠傳電信",
+  "name_en": "Far EasTone Telecommunications",
+  "aliases": [
+    "遠傳電信"
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "電信及企業資通訊服務商。",
+  "website": "https://enterprise.fetnet.net/",
+  "stock_code": "4904",
+  "exchange": "TWSE",
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Far EasTone Telecommunications",
+      "url": "https://enterprise.fetnet.net/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

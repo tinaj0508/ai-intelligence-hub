@@ -1,0 +1,20 @@
+{
+  "id": "canva-cora",
+  "company_id": "canva",
+  "name": "Cora",
+  "category_ids": [
+    "ai_agent"
+  ],
+  "description": "Canva 的設計工作助理。",
+  "sources": [
+    {
+      "title": "Canva 發布 Cora",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "published_date": "2026-12-08",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

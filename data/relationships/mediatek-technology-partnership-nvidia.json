@@ -1,0 +1,12 @@
+{
+  "id": "mediatek-technology-partnership-nvidia",
+  "source_company_id": "mediatek",
+  "target_company_id": "nvidia",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20240319-mediatek-dimensity-auto"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

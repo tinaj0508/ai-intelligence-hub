@@ -1,0 +1,47 @@
+{
+  "id": "20261208-litellm-funding",
+  "title": "LiteLLM 宣布獲 2,470 萬美元融資",
+  "event_date": "2026-12-08",
+  "published_date": "2026-12-08",
+  "event_type": "funding",
+  "company_ids": [
+    "litellm",
+    "kleiner-perkins"
+  ],
+  "company_roles": [
+    {
+      "company_id": "litellm",
+      "role": "investee"
+    },
+    {
+      "company_id": "kleiner-perkins",
+      "role": "investor"
+    }
+  ],
+  "product_ids": [
+    "litellm-gateway"
+  ],
+  "relationship_ids": [
+    "kleiner-perkins-investment-litellm"
+  ],
+  "summary": "LiteLLM 宣布由 Kleiner Perkins 領投的 2,470 萬美元融資，發展企業 AI Gateway。",
+  "company_context": "LiteLLM：開源 AI Gateway 開發商，提供統一模型存取介面。\nKleiner Perkins：創投機構，投資科技及成長企業。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": null,
+  "strategic_analysis": "多模型環境提高統一存取及治理層的重要性。",
+  "status": "announced",
+  "amount": 24700000,
+  "currency": "USD",
+  "sources": [
+    {
+      "title": "LiteLLM 融資公告",
+      "publisher": "LiteLLM",
+      "url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
+      "published_date": "2026-12-08",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

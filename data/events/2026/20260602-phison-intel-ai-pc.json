@@ -1,0 +1,47 @@
+{
+  "id": "20260602-phison-intel-ai-pc",
+  "title": "群聯攜手 Intel 擴大地端 AI PC 工作負載",
+  "event_date": "2026-06-02",
+  "published_date": "2026-06-02",
+  "event_type": "technology_partnership",
+  "company_ids": [
+    "phison",
+    "intel"
+  ],
+  "company_roles": [
+    {
+      "company_id": "phison",
+      "role": "primary"
+    },
+    {
+      "company_id": "intel",
+      "role": "partner"
+    }
+  ],
+  "product_ids": [
+    "phison-aidaptiv"
+  ],
+  "relationship_ids": [
+    "phison-technology-partnership-intel"
+  ],
+  "summary": "結合 Intel Core Ultra Series 3 與 Pascari aiDAPTIV 記憶體延伸技術，以支援較大型 MoE 模型、長工作階段及代理式 AI。",
+  "company_context": "群聯電子：NAND 控制晶片與儲存解決方案供應商。\n英特爾：處理器及運算平台供應商。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": null,
+  "strategic_analysis": "把儲存與記憶體整合能力延伸至個人端 AI 平台。",
+  "status": "announced",
+  "amount": null,
+  "currency": null,
+  "sources": [
+    {
+      "title": "群聯與 Intel AI PC 合作",
+      "publisher": "群聯",
+      "url": "https://www.phison.com/zh-tw/phison-collaborates-with-intel-to-bring-larger-local-ai-workloads-to-intel-ai-pc-platforms/",
+      "published_date": "2026-06-02",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

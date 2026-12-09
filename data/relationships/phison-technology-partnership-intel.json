@@ -1,0 +1,12 @@
+{
+  "id": "phison-technology-partnership-intel",
+  "source_company_id": "phison",
+  "target_company_id": "intel",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20260602-phison-intel-ai-pc"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

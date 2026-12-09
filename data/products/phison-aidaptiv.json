@@ -1,0 +1,20 @@
+{
+  "id": "phison-aidaptiv",
+  "company_id": "phison",
+  "name": "aiDAPTIV+",
+  "category_ids": [
+    "ai_storage"
+  ],
+  "description": "結合硬體與軟體的本地大型模型微調方案，後續延伸至推論。",
+  "sources": [
+    {
+      "title": "GTC 2024 aiDAPTIV+ 戰略合作",
+      "publisher": "群聯",
+      "url": "https://www.phison.com/zh-tw/phison-announces-strategic-partnerships-deploying-aidaptiv-at-nvidia-gtc-2024/",
+      "published_date": "2024-03-18",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

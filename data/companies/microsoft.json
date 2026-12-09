@@ -1,0 +1,33 @@
+{
+  "id": "microsoft",
+  "name_zh": "微軟",
+  "name_en": "Microsoft",
+  "aliases": [
+    "微軟"
+  ],
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "企業軟體及 Azure 雲端服務供應商。",
+  "website": "https://www.microsoft.com/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Microsoft",
+      "url": "https://www.microsoft.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

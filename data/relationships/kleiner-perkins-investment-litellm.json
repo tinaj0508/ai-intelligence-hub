@@ -1,0 +1,13 @@
+{
+  "id": "kleiner-perkins-investment-litellm",
+  "source_company_id": "kleiner-perkins",
+  "target_company_id": "litellm",
+  "relationship_type": "investment",
+  "status": "announced",
+  "event_ids": [
+    "20261208-litellm-funding"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "investor_kind": "fund"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "cht-technology-partnership-nokia",
+  "source_company_id": "cht",
+  "target_company_id": "nokia",
+  "relationship_type": "technology_partnership",
+  "status": "mou_signed",
+  "event_ids": [
+    "20250304-cht-nokia-mou"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

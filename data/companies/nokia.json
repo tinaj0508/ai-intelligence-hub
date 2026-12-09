@@ -1,0 +1,33 @@
+{
+  "id": "nokia",
+  "name_zh": "諾基亞",
+  "name_en": "Nokia",
+  "aliases": [
+    "諾基亞"
+  ],
+  "headquarters": {
+    "country_code": "FI",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_networking"
+  ],
+  "description": "電信網路基礎設施及相關軟體供應商。",
+  "website": "https://www.nokia.com/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Nokia",
+      "url": "https://www.nokia.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

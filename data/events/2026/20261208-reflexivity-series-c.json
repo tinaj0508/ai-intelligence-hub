@@ -1,0 +1,45 @@
+{
+  "id": "20261208-reflexivity-series-c",
+  "title": "LSEG 領投 Reflexivity 5,200 萬美元 C 輪",
+  "event_date": "2026-12-08",
+  "published_date": "2026-12-08",
+  "event_type": "funding",
+  "company_ids": [
+    "reflexivity",
+    "lseg"
+  ],
+  "company_roles": [
+    {
+      "company_id": "reflexivity",
+      "role": "investee"
+    },
+    {
+      "company_id": "lseg",
+      "role": "investor"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "lseg-investment-reflexivity"
+  ],
+  "summary": "Reflexivity 宣布由 LSEG 領投新一輪融資，深化面向金融機構的 AI 研究合作。",
+  "company_context": "Reflexivity：面向機構投資人的 AI 投資研究平台。\nLondon Stock Exchange Group：金融市場基礎設施、金融資料及分析服務集團。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": null,
+  "strategic_analysis": "金融資料平台與研究 Agent 的整合可能提高工作流程黏著度。",
+  "status": "announced",
+  "amount": 52000000,
+  "currency": "USD",
+  "sources": [
+    {
+      "title": "Reflexivity 與 LSEG 合作",
+      "publisher": "Reflexivity",
+      "url": "https://reflexivity.com/en/blog/lseg-partnership",
+      "published_date": "2026-12-08",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

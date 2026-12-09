@@ -1,0 +1,33 @@
+{
+  "id": "phison",
+  "name_zh": "群聯電子",
+  "name_en": "Phison Electronics",
+  "aliases": [
+    "群聯電子"
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_storage"
+  ],
+  "description": "NAND 控制晶片與儲存解決方案供應商。",
+  "website": "https://www.phison.com/",
+  "stock_code": "8299",
+  "exchange": "TPEx",
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Phison Electronics",
+      "url": "https://www.phison.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

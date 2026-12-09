@@ -1,0 +1,31 @@
+{
+  "id": "robotec-ai",
+  "name_zh": null,
+  "name_en": "Robotec.ai",
+  "aliases": [],
+  "headquarters": {
+    "country_code": "PL",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "robotics"
+  ],
+  "description": "機器人及自主系統模擬技術開發商。",
+  "website": "https://robotec.ai/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Robotec.ai",
+      "url": "https://robotec.ai/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

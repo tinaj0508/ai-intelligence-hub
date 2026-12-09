@@ -1,0 +1,33 @@
+{
+  "id": "nvidia",
+  "name_zh": "輝達",
+  "name_en": "NVIDIA",
+  "aliases": [
+    "輝達"
+  ],
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "semiconductor"
+  ],
+  "description": "GPU、加速運算及 AI 軟體平台供應商。",
+  "website": "https://www.nvidia.com/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "amd-acquisition-robotec-ai",
+  "source_company_id": "amd",
+  "target_company_id": "robotec-ai",
+  "relationship_type": "acquisition",
+  "status": "announced",
+  "event_ids": [
+    "20261207-amd-robotec-acquisition"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

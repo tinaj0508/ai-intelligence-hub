@@ -1,0 +1,31 @@
+{
+  "id": "canva",
+  "name_zh": null,
+  "name_en": "Canva",
+  "aliases": [],
+  "headquarters": {
+    "country_code": "AU",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "線上視覺設計及內容創作平台。",
+  "website": "https://www.canva.com/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Canva",
+      "url": "https://www.canva.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

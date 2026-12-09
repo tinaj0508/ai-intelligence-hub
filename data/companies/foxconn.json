@@ -1,0 +1,33 @@
+{
+  "id": "foxconn",
+  "name_zh": "鴻海",
+  "name_en": "Hon Hai Precision Industry",
+  "aliases": [
+    "鴻海"
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server"
+  ],
+  "description": "電子製造服務與伺服器製造集團。",
+  "website": "https://www.foxconn.com/",
+  "stock_code": "2317",
+  "exchange": "TWSE",
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Hon Hai Precision Industry",
+      "url": "https://www.foxconn.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

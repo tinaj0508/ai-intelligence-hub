@@ -1,0 +1,12 @@
+{
+  "id": "foxconn-strategic-partnership-nvidia",
+  "source_company_id": "foxconn",
+  "target_company_id": "nvidia",
+  "relationship_type": "strategic_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20240604-foxconn-kaohsiung-compute"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

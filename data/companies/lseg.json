@@ -1,0 +1,31 @@
+{
+  "id": "lseg",
+  "name_zh": null,
+  "name_en": "London Stock Exchange Group",
+  "aliases": [],
+  "headquarters": {
+    "country_code": "GB",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "fintech"
+  ],
+  "description": "金融市場基礎設施、金融資料及分析服務集團。",
+  "website": "https://www.lseg.com/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "London Stock Exchange Group",
+      "url": "https://www.lseg.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "20240318-phison-aidaptiv-gtc",
+  "title": "群聯於 GTC 公布 aiDAPTIV+ 戰略合作",
+  "event_date": "2024-03-18",
+  "published_date": "2024-03-18",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "phison"
+  ],
+  "company_roles": [
+    {
+      "company_id": "phison",
+      "role": "primary"
+    }
+  ],
+  "product_ids": [
+    "phison-aidaptiv"
+  ],
+  "relationship_ids": [],
+  "summary": "群聯與合作夥伴展示地端大型模型微調方案，讓企業保留敏感訓練資料的本地控制權。",
+  "company_context": "群聯電子：NAND 控制晶片與儲存解決方案供應商。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": null,
+  "strategic_analysis": "以儲存技術降低本地 AI 導入門檻。",
+  "status": "announced",
+  "amount": null,
+  "currency": null,
+  "sources": [
+    {
+      "title": "GTC 2024 aiDAPTIV+ 戰略合作",
+      "publisher": "群聯",
+      "url": "https://www.phison.com/zh-tw/phison-announces-strategic-partnerships-deploying-aidaptiv-at-nvidia-gtc-2024/",
+      "published_date": "2024-03-18",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

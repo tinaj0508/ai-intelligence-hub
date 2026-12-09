@@ -1,0 +1,33 @@
+{
+  "id": "mediatek",
+  "name_zh": "聯發科",
+  "name_en": "MediaTek",
+  "aliases": [
+    "聯發科"
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "semiconductor"
+  ],
+  "description": "IC 設計商，產品包括行動通訊及車用系統單晶片。",
+  "website": "https://www.mediatek.com/",
+  "stock_code": "2454",
+  "exchange": "TWSE",
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "MediaTek",
+      "url": "https://www.mediatek.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

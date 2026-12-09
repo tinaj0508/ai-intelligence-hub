@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "title": "AI 產業日報｜首批查證版",
+  "summary": "本期先收錄已重新核對來源的四則事件，涵蓋設計助理、AI Gateway、金融研究 AI 與機器人模擬。",
+  "event_ids": [
+    "20261208-canva-cora",
+    "20261208-litellm-funding",
+    "20261208-reflexivity-series-c",
+    "20261207-amd-robotec-acquisition"
+  ],
+  "industry_analysis": "企業 AI 的競爭逐漸擴展至模型存取、垂直工作流程及模擬工具。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

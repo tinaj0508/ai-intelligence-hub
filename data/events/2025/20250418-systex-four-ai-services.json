@@ -1,0 +1,38 @@
+{
+  "id": "20250418-systex-four-ai-services",
+  "title": "精誠發布四項 AI 服務",
+  "event_date": "2025-04-18",
+  "published_date": "2025-04-18",
+  "event_type": "product_launch",
+  "company_ids": [
+    "systex"
+  ],
+  "company_roles": [
+    {
+      "company_id": "systex",
+      "role": "primary"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [],
+  "summary": "同場推出 WinnerTalk、CODEXAI、AI 個股摘要及 AI+先探，涵蓋金融資訊與軟體開發。",
+  "company_context": "精誠資訊：資訊服務、系統整合及金融科技業者。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": null,
+  "strategic_analysis": "運用既有金融客群與軟體服務能力拓展垂直 AI。",
+  "status": "product_released",
+  "amount": null,
+  "currency": null,
+  "sources": [
+    {
+      "title": "四大 AI 創新服務",
+      "publisher": "精誠資訊",
+      "url": "https://tw.systex.com/nr_250418/",
+      "published_date": "2025-04-18",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

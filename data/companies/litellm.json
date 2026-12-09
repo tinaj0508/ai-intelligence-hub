@@ -1,0 +1,31 @@
+{
+  "id": "litellm",
+  "name_zh": null,
+  "name_en": "LiteLLM",
+  "aliases": [],
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "開源 AI Gateway 開發商，提供統一模型存取介面。",
+  "website": "https://www.litellm.ai/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "LiteLLM",
+      "url": "https://www.litellm.ai/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

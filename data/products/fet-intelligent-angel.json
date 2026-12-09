@@ -1,0 +1,20 @@
+{
+  "id": "fet-intelligent-angel",
+  "company_id": "fet",
+  "name": "遠傳智靈",
+  "category_ids": [
+    "agentic_ai_platform"
+  ],
+  "description": "以 Azure OpenAI 開發的企業 AI 平台，支援內部流程與企業導入。",
+  "sources": [
+    {
+      "title": "遠傳深化 AI 布局",
+      "publisher": "遠傳",
+      "url": "https://enterprise.fetnet.net/content/ebu/tw/news-service/2025/news/news-service-20250625.html",
+      "published_date": "2025-06-25",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

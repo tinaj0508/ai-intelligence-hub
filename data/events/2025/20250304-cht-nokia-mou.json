@@ -1,0 +1,45 @@
+{
+  "id": "20250304-cht-nokia-mou",
+  "title": "中華電信與 Nokia 簽署 AI 及網路演進 MOU",
+  "event_date": "2025-03-04",
+  "published_date": "2025-03-04",
+  "event_type": "technology_partnership",
+  "company_ids": [
+    "cht",
+    "nokia"
+  ],
+  "company_roles": [
+    {
+      "company_id": "cht",
+      "role": "primary"
+    },
+    {
+      "company_id": "nokia",
+      "role": "partner"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "cht-technology-partnership-nokia"
+  ],
+  "summary": "雙方簽署涵蓋 5G Advanced、6G 與人工智慧的合作備忘錄。",
+  "company_context": "中華電信：綜合電信、網路與企業 ICT 服務商。\n諾基亞：電信網路基礎設施及相關軟體供應商。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": null,
+  "strategic_analysis": "AI 網路營運與下一代通訊技術的整合布局。",
+  "status": "mou_signed",
+  "amount": null,
+  "currency": null,
+  "sources": [
+    {
+      "title": "5G Advanced／6G 暨 AI 合作備忘錄",
+      "publisher": "中華電信",
+      "url": "https://www.cht.com.tw/zh-tw/home/cht/messages/2025/0304-1730",
+      "published_date": "2025-03-04",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

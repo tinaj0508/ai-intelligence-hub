@@ -1,0 +1,33 @@
+{
+  "id": "cht",
+  "name_zh": "中華電信",
+  "name_en": "Chunghwa Telecom",
+  "aliases": [
+    "中華電信"
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "綜合電信、網路與企業 ICT 服務商。",
+  "website": "https://www.cht.com.tw/",
+  "stock_code": "2412",
+  "exchange": "TWSE",
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Chunghwa Telecom",
+      "url": "https://www.cht.com.tw/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

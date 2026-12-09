@@ -1,0 +1,31 @@
+{
+  "id": "kleiner-perkins",
+  "name_zh": null,
+  "name_en": "Kleiner Perkins",
+  "aliases": [],
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "fintech"
+  ],
+  "description": "創投機構，投資科技及成長企業。",
+  "website": "https://www.kleinerperkins.com/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Kleiner Perkins",
+      "url": "https://www.kleinerperkins.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

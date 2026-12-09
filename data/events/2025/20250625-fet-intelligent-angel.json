@@ -1,0 +1,45 @@
+{
+  "id": "20250625-fet-intelligent-angel",
+  "title": "遠傳公布智靈 AI 平台內外部導入成果",
+  "event_date": "2025-06-25",
+  "published_date": "2025-06-25",
+  "event_type": "enterprise_adoption",
+  "company_ids": [
+    "fet",
+    "microsoft"
+  ],
+  "company_roles": [
+    {
+      "company_id": "fet",
+      "role": "primary"
+    },
+    {
+      "company_id": "microsoft",
+      "role": "partner"
+    }
+  ],
+  "product_ids": [
+    "fet-intelligent-angel"
+  ],
+  "relationship_ids": [],
+  "summary": "遠傳以 Azure OpenAI 自行開發智靈，應用於客服、維運、防詐與推薦，並向企業客戶輸出平台及經驗。",
+  "company_context": "遠傳電信：電信及企業資通訊服務商。\n微軟：企業軟體及 Azure 雲端服務供應商。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": null,
+  "strategic_analysis": "內部實際導入可作為對外商業化的驗證場域。",
+  "status": "announced",
+  "amount": null,
+  "currency": null,
+  "sources": [
+    {
+      "title": "遠傳深化 AI 布局",
+      "publisher": "遠傳",
+      "url": "https://enterprise.fetnet.net/content/ebu/tw/news-service/2025/news/news-service-20250625.html",
+      "published_date": "2025-06-25",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

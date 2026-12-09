@@ -1,0 +1,20 @@
+{
+  "id": "mediatek-dimensity-auto",
+  "company_id": "mediatek",
+  "name": "Dimensity Auto Cockpit",
+  "category_ids": [
+    "edge_ai"
+  ],
+  "description": "車載智慧座艙 SoC 平台，支援車內 AI 應用。",
+  "sources": [
+    {
+      "title": "Dimensity Auto 智慧座艙晶片組",
+      "publisher": "聯發科",
+      "url": "https://www.mediatek.com/zh-tw/press-room/mediatek-brings-advanced-ai-capabilities-to-vehicles-with-new-dimensity-auto-cockpit-chipsets-enabled-by-nvidia-technology?hs_amp=true",
+      "published_date": "2024-03-19",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "intel",
+  "name_zh": "英特爾",
+  "name_en": "Intel",
+  "aliases": [
+    "英特爾"
+  ],
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "semiconductor"
+  ],
+  "description": "處理器及運算平台供應商。",
+  "website": "https://www.intel.com/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

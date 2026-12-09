@@ -1,0 +1,33 @@
+{
+  "id": "amd",
+  "name_zh": "超微",
+  "name_en": "AMD",
+  "aliases": [
+    "超微"
+  ],
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "semiconductor"
+  ],
+  "description": "CPU、GPU 與加速運算產品供應商。",
+  "website": "https://www.amd.com/",
+  "stock_code": null,
+  "exchange": null,
+  "sources": [
+    {
+      "title": "公司網站",
+      "publisher": "AMD",
+      "url": "https://www.amd.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

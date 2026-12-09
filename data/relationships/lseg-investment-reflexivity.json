@@ -1,0 +1,13 @@
+{
+  "id": "lseg-investment-reflexivity",
+  "source_company_id": "lseg",
+  "target_company_id": "reflexivity",
+  "relationship_type": "investment",
+  "status": "announced",
+  "event_ids": [
+    "20261208-reflexivity-series-c"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "investor_kind": "company"
+}
