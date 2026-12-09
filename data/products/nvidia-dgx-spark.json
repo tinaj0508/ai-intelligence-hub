@@ -22,6 +22,20 @@
       "url": "https://www.mediatek.com/zh-tw/press-room/newly-launched-nvidia-dgx-spark-features-gb10-superchip-co-designed-by-mediatek",
       "published_date": "2025-10-14",
       "source_type": "press_release"
+    },
+    {
+      "title": "DGX Spark specifications",
+      "publisher": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "DGX Spark hardware overview",
+      "publisher": "NVIDIA",
+      "url": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "created_at": "2026-12-09",
@@ -29,5 +43,35 @@
   "chain_category_ids": [
     "model-training",
     "model-deployment"
+  ],
+  "product_overview": "DGX Spark 是 NVIDIA 的桌上型 AI 運算系統，面向開發者、研究人員與資料科學團隊，用來進行模型原型設計、微調與推論。它採用 GB10 Grace Blackwell 超級晶片，將 CPU、GPU 與一致性統一系統記憶體整合於小型設備。原廠提供不同記憶體配置，包含 64 GB 與 128 GB 版本。這類設備適合在本機評估 AI 工作負載，不必一開始就採購大型資料中心叢集；是否能執行特定模型仍須考量精度、記憶體與軟體支援。",
+  "feature_details": [
+    {
+      "name": "桌面 AI 開發",
+      "description": "在個人工作環境執行模型原型、微調及推論。"
+    },
+    {
+      "name": "統一系統記憶體",
+      "description": "CPU 與 GPU 使用一致性統一記憶體架構，原廠提供不同容量配置。"
+    },
+    {
+      "name": "Blackwell 加速",
+      "description": "使用 GB10 的 GPU 加速 AI 運算，支援 Tensor Core 相關低精度能力。"
+    }
+  ],
+  "technical_principle": "GB10 將 Grace CPU 與 Blackwell GPU 結合，CPU 執行系統及一般程式工作，GPU 提供平行 AI 運算。兩者可使用一致性統一系統記憶體，而非把標示的全部系統記憶體視為獨立 GPU VRAM。模型推論時，權重與中間資料需要占用記憶體；Tensor Core 加速矩陣運算，支援特定低精度格式。原廠標示的峰值 AI 運算能力與實際模型速度不能直接畫等號，仍受到記憶體頻寬、模型架構、精度與框架等因素影響。",
+  "technical_principle_basis": "mixed",
+  "workflow_steps": [],
+  "use_case_examples": [
+    {
+      "title": "模型開發工作站",
+      "scenario": "AI 團隊希望在桌面上測試本地模型再移至正式環境。",
+      "application": "在 DGX Spark 安裝相容框架及模型，評估推論速度、記憶體與輸出品質。",
+      "expected_outcome": "建立可供後續正式部署參考的原型。"
+    }
+  ],
+  "not_applicable_fields": [
+    "model_origin",
+    "models"
   ]
 }

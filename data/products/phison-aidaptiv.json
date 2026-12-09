@@ -13,6 +13,20 @@
       "url": "https://www.phison.com/zh-tw/phison-announces-strategic-partnerships-deploying-aidaptiv-at-nvidia-gtc-2024/",
       "published_date": "2024-03-18",
       "source_type": "official"
+    },
+    {
+      "title": "aiDAPTIV+ AI Data Storage Solution",
+      "publisher": "群聯",
+      "url": "https://www.phison.com/zh-tw/aidaptiv-plus-ai-data-storage-solution",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "aiDAPTIV official project",
+      "publisher": "群聯",
+      "url": "https://github.com/aiDAPTIV-Phison/aiDAPTIV",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "created_at": "2026-12-09",
@@ -21,5 +35,31 @@
     "ai-storage",
     "model-training",
     "model-deployment"
+  ],
+  "product_overview": "aiDAPTIV+ 是群聯以 NAND 快閃儲存技術搭配記憶體管理軟體發展的本地 AI 運算方案，原先聚焦大型語言模型微調，後續延伸至推論。大型模型常因 GPU 顯示記憶體容量不足而難以在較小規模的系統執行，aiDAPTIV+ 的方向是利用 SSD 與 DRAM 形成額外記憶體層級，改善模型資料的配置與存取。適合希望評估本地微調或推論、但受硬體資源限制的企業與開發團隊。它並不等同於增加實體 GPU 記憶體。",
+  "feature_details": [
+    {
+      "name": "分層記憶體管理",
+      "description": "以中介軟體搭配 GPU 記憶體、DRAM 與高速 SSD 管理 AI 工作負載的資料。"
+    },
+    {
+      "name": "本地模型微調",
+      "description": "透過額外的儲存記憶體層級支援本地模型微調情境。"
+    },
+    {
+      "name": "推論快取卸載",
+      "description": "原廠專案文件亦說明將部分推論 KV cache 卸載至 SSD 的方向。"
+    }
+  ],
+  "technical_principle": "原廠描述 aiDAPTIV+ 以記憶體管理中介軟體整合 GPU VRAM、主機 DRAM 與快閃儲存，讓部分模型運算相關資料可以配置在其他記憶體層級，再於需要時移動。以下是通用分層記憶體原理：GPU 記憶體接近運算核心且頻寬高，但容量及成本受限；SSD 容量較大，存取速度與延遲不等同 GPU 記憶體。卸載機制能降低容量壓力，卻也可能產生資料搬移成本。實際可支援的模型規模及速度取決於工作負載、硬體、軟體版本與設定，不能只由 SSD 容量推算。",
+  "technical_principle_basis": "mixed",
+  "workflow_steps": [],
+  "use_case_examples": [
+    {
+      "title": "本地模型微調評估",
+      "scenario": "企業希望使用內部資料微調模型，但現有 GPU 記憶體不足。",
+      "application": "依原廠相容性及效能文件評估 aiDAPTIV+ 硬體與軟體組合，實測目標模型。",
+      "expected_outcome": "確認在可用硬體下能否達到所需容量、速度及品質。"
+    }
   ]
 }

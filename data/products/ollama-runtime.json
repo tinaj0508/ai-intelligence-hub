@@ -30,6 +30,13 @@
       "publisher": "Ollama",
       "published_date": "2024-12-06",
       "source_type": "official"
+    },
+    {
+      "title": "Ollama API reference",
+      "publisher": "Ollama",
+      "url": "https://github.com/ollama/ollama/blob/main/docs/api.md",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "official_url": "https://ollama.com/",
@@ -39,5 +46,48 @@
   "chain_category_ids": [
     "inference-engine",
     "model-deployment"
+  ],
+  "product_overview": "Ollama 是讓開發者在個人電腦或自行管理的伺服器上執行語言模型的工具。它將模型下載、設定、載入與推論服務包裝在命令列和 API 介面之下，降低測試開放權重模型的環境設定門檻。使用者可依硬體容量選擇不同規模及量化版本的模型，並從其他程式呼叫本機服務。Ollama 並非所有模型的研發者，也不代表任何模型都可以在任意電腦上有效運行。",
+  "feature_details": [
+    {
+      "name": "本機模型管理",
+      "description": "下載、列出與選擇模型，管理不同模型版本的使用。"
+    },
+    {
+      "name": "推論 API",
+      "description": "透過本機 HTTP 介面提交提示或聊天訊息並取得生成結果。"
+    },
+    {
+      "name": "結構化輸出",
+      "description": "支援依指定的 JSON Schema 約束回覆格式，仍需檢查內容是否正確。"
+    }
+  ],
+  "technical_principle": "Ollama 的 API 讓應用指定模型及輸入內容，由執行服務載入模型並產生回覆。以下為本機語言模型推論的通用原理：輸入文字先轉換為 token，模型依已訓練權重計算後續 token 的可能性，再逐步產生文字。模型權重與執行期間的資料會占用記憶體，GPU 加速及量化有助於改善資源需求，但效能取決於模型、硬體及上下文大小。Ollama 將這些使用操作包裝成可呼叫的服務；不同版本的底層引擎及細節不在此推定。",
+  "technical_principle_basis": "mixed",
+  "workflow_steps": [
+    {
+      "title": "下載模型",
+      "description": "使用 Ollama 的模型下載功能取得所需模型。"
+    },
+    {
+      "title": "指定模型及輸入",
+      "description": "由命令列或 API 提供提示及模型名稱。"
+    },
+    {
+      "title": "執行推論",
+      "description": "本機服務使用所選模型生成結果。"
+    },
+    {
+      "title": "回傳結果",
+      "description": "應用接收串流或完整回覆。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "地端模型 PoC",
+      "scenario": "工程團隊希望先在本機測試文件摘要。",
+      "application": "安裝適合硬體的模型，透過本機 API 呼叫並比較摘要品質。",
+      "expected_outcome": "在導入正式伺服器前了解模型能力與資源需求。"
+    }
   ]
 }

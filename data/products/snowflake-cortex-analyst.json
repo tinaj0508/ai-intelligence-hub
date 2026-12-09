@@ -22,6 +22,20 @@
       "publisher": "Snowflake",
       "published_date": "2024-08-14",
       "source_type": "official"
+    },
+    {
+      "title": "Cortex Analyst REST API",
+      "publisher": "Snowflake",
+      "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-analyst/rest-api",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Snowflake recommends transitioning from Cortex Analyst to Cortex Agents",
+      "publisher": "Snowflake",
+      "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-08-28-cortex-analyst-transition-cortex-agents?trk=public_post_comment-text",
+      "published_date": "2026-08-28",
+      "source_type": "official"
     }
   ],
   "official_url": "https://docs.snowflake.com/en/release-notes/2024/other/2024-08-14-cortex-analyst",
@@ -30,5 +44,48 @@
   "updated_at": "2026-12-09",
   "chain_category_ids": [
     "genbi"
+  ],
+  "product_overview": "Cortex Analyst 是 Snowflake 提供的自然語言資料分析服務，讓應用根據企業結構化資料的語意模型或語意視圖產生 SQL。它主要服務已使用 Snowflake 資料平台的分析團隊與開發者，降低使用者必須熟悉實際資料表結構的門檻。企業可將資料定義、商業指標與自然語言互動結合到內部應用。原廠於 2026 年 8 月建議將新方向轉向 Cortex Agents，並說明既有 Cortex Analyst REST API 仍可使用；不是立即停止服務。",
+  "feature_details": [
+    {
+      "name": "自然語言轉 SQL",
+      "description": "根據問題與提供的語意定義產生查詢。"
+    },
+    {
+      "name": "語意模型與語意視圖",
+      "description": "提供資料及業務定義作為生成查詢的上下文。"
+    },
+    {
+      "name": "REST API",
+      "description": "應用傳入問題與語意資源，接收 SQL 或其他回應內容；問題不明確時可能收到建議。"
+    }
+  ],
+  "technical_principle": "應用呼叫 Cortex Analyst REST API，提供使用者問題與語意模型檔案或語意視圖等資訊。服務依上下文理解問題並產生對應查詢，回傳內容可能包含 SQL 或澄清建議。應用取得 SQL 後，可透過具備相應資料權限的 Snowflake 查詢流程執行，再呈現結果。語意定義提供商業指標與資料結構的依據，而非任由模型猜測原始資料表。模型內部架構未在所引用文件中完整公開，生成查詢仍須依資料權限及實際指標驗證。",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    {
+      "title": "設定語意資源",
+      "description": "準備語意模型或語意視圖。"
+    },
+    {
+      "title": "提交分析問題",
+      "description": "應用透過 REST API 傳送問題及語意資訊。"
+    },
+    {
+      "title": "取得回應",
+      "description": "服務回傳 SQL 或相關建議。"
+    },
+    {
+      "title": "執行及呈現",
+      "description": "應用取得 SQL 後依資料權限查詢並展示結果。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "營運分析助理",
+      "scenario": "公司已在 Snowflake 建立銷售資料，需要自然語言分析入口。",
+      "application": "為營收與區域建立語意定義，由應用呼叫 Analyst API 並執行回傳查詢。",
+      "expected_outcome": "取得依業務定義生成的資料查詢，保留查核流程。"
+    }
   ]
 }

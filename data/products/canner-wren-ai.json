@@ -31,6 +31,20 @@
       "publisher": "Canner",
       "published_date": null,
       "source_type": "official"
+    },
+    {
+      "title": "How Wren AI works",
+      "publisher": "Canner",
+      "url": "https://docs.getwren.ai/oss/overview/how_wrenai_works",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "What is MDL?",
+      "publisher": "Canner",
+      "url": "https://docs.getwren.ai/oss/engine/concept/what_is_mdl",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "official_url": "https://canner.ai/",
@@ -40,5 +54,52 @@
   "business_model": "開源核心可自行部署；其他服務依官方方案。",
   "chain_category_ids": [
     "genbi"
+  ],
+  "product_overview": "Wren AI 是 Canner 開發的生成式商業智慧（GenBI）工具，讓業務、營運與資料團隊透過自然語言探索企業資料，不必每次都請工程師撰寫 SQL。它的特色是先建立企業資料的語意上下文，再由 AI 產生查詢。例如同一個「營收」可能涉及折讓、退貨與不同日期欄位，語意模型能事先描述這些規則。Wren AI 不取代企業資料庫，而是提供連接資料、定義商業邏輯與互動分析的中間層。",
+  "feature_details": [
+    {
+      "name": "自然語言資料查詢",
+      "description": "讓使用者提出業務問題，由 AI 結合資料上下文生成 SQL，再回傳查詢結果。"
+    },
+    {
+      "name": "MDL 語意建模",
+      "description": "以 Modeling Definition Language 定義資料實體、關聯和商業計算，提供可重複使用的企業定義。"
+    },
+    {
+      "name": "結果檢視與視覺化",
+      "description": "透過介面檢視答案、資料預覽及相關圖表，支援後續追問。"
+    }
+  ],
+  "technical_principle": "依原廠 OSS 架構說明，Wren UI 負責互動與資料來源設定；Wren AI Service 負責擷取相關商業上下文、組合提示與生成 SQL；Wren AI Core（原 Wren Engine）管理語意定義並處理查詢轉換。MDL 將資料表與商業意義連接，語意引擎可將建模查詢展開成底層資料來源可執行的 SQL。這樣的分工使語言模型專注理解問題，程式化引擎負責語意與查詢處理。它能改善查詢依據，但不能保證所有問題都得到正確答案，仍需驗證商業指標及查詢結果。",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    {
+      "title": "提出問題",
+      "description": "使用者在 Wren UI 輸入自然語言問題。"
+    },
+    {
+      "title": "取得上下文",
+      "description": "AI Service 擷取相關商業定義及資料語意。"
+    },
+    {
+      "title": "生成查詢",
+      "description": "AI Service 依上下文產生 SQL。"
+    },
+    {
+      "title": "語意轉換與執行",
+      "description": "Wren AI Core 處理查詢並對連接的資料來源執行。"
+    },
+    {
+      "title": "呈現分析",
+      "description": "介面呈現答案、資料預覽或圖表。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "營收自助分析",
+      "scenario": "業務主管要比較各區域的季度營收，但不熟悉資料庫。",
+      "application": "資料團隊先建模營收與區域欄位，主管以自然語言查詢。",
+      "expected_outcome": "取得符合已定義商業口徑的查詢結果，仍需核對資料。"
+    }
   ]
 }

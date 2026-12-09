@@ -23,6 +23,27 @@
       "publisher": "Qdrant",
       "published_date": null,
       "source_type": "official"
+    },
+    {
+      "title": "Hybrid Cloud overview",
+      "publisher": "Qdrant",
+      "url": "https://qdrant.tech/documentation/hybrid-cloud/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Configure, Scale & Update Clusters",
+      "publisher": "Qdrant",
+      "url": "https://qdrant.tech/documentation/hybrid-cloud/configure-scale-upgrade/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Shared Responsibility",
+      "publisher": "Qdrant",
+      "url": "https://qdrant.tech/documentation/shared-responsibility/",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "architecture": null,
@@ -31,5 +52,48 @@
   "updated_at": "2026-12-09",
   "chain_category_ids": [
     "rag"
+  ],
+  "product_overview": "Qdrant Hybrid Cloud 是將向量資料庫部署於企業自己管理的 Kubernetes 環境，同時由 Qdrant 雲端管理服務協助操作叢集的方案。它面向有資料位置、資源控制或既有基礎設施要求的團隊，讓企業可保留向量資料庫運算與儲存的位置，又使用受管理的叢集操作介面。常見應用包含企業文件語意檢索及 RAG。這種混合雲模式不同於由企業完全獨立維護的 Private Cloud，兩者的管理連線及責任界線需要分開評估。",
+  "feature_details": [
+    {
+      "name": "企業自有環境部署",
+      "description": "在企業的 Kubernetes 叢集使用自己的運算及儲存資源。"
+    },
+    {
+      "name": "受管理叢集",
+      "description": "透過 Qdrant Cloud 管理介面及叢集內 Operator 執行配置與擴充。"
+    },
+    {
+      "name": "資料位置控制",
+      "description": "資料庫運行在企業環境，管理面仍需依產品要求連線。"
+    }
+  ],
+  "technical_principle": "原廠混合雲架構在客戶 Kubernetes 環境安裝 Operator 與 Cloud Agent，管理端的叢集設定由 Operator 在客戶環境套用，資料庫本身使用客戶的運算及儲存。以下為向量檢索通用原理：外部嵌入模型把文件與查詢轉成向量，向量資料庫依相似度及過濾條件取得候選資料，供上層應用使用。向量庫並不自行生成完整的 RAG 回答。Hybrid Cloud 的特色在於資料庫執行位置與管理平面的分工；實際資料傳輸、遙測與權限仍需依原廠責任界線及合約確認。",
+  "technical_principle_basis": "mixed",
+  "workflow_steps": [
+    {
+      "title": "接入 Kubernetes",
+      "description": "在企業環境安裝原廠指定的 Operator 與 Cloud Agent。"
+    },
+    {
+      "title": "設定資料庫叢集",
+      "description": "透過 Qdrant 管理介面設定叢集。"
+    },
+    {
+      "title": "套用資源",
+      "description": "Operator 將設定套用至客戶環境。"
+    },
+    {
+      "title": "管理叢集",
+      "description": "依需求調整、擴充或更新資料庫叢集。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "企業地端 RAG",
+      "scenario": "企業希望文件向量保留在自己的 Kubernetes 環境。",
+      "application": "部署 Hybrid Cloud 叢集，將應用的向量索引與檢索接到資料庫。",
+      "expected_outcome": "在既有基礎設施下建立可管理的檢索服務。"
+    }
   ]
 }

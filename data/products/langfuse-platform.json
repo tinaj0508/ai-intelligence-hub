@@ -30,6 +30,20 @@
       "publisher": "ClickHouse",
       "published_date": "2026-01-16",
       "source_type": "official"
+    },
+    {
+      "title": "Observability & Application Tracing",
+      "publisher": "Langfuse",
+      "url": "https://langfuse.com/docs/observability/overview",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Prompt Management",
+      "publisher": "Langfuse",
+      "url": "https://langfuse.com/docs/prompt-management/overview",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "official_url": "https://langfuse.com/press",
@@ -38,5 +52,48 @@
   "architecture": "模型與框架中立，透過 OpenTelemetry 及整合元件收集追蹤。",
   "chain_category_ids": [
     "model-evaluation-observability"
+  ],
+  "product_overview": "Langfuse 是針對 LLM 應用與 AI Agent 的工程觀測及評估平台。當企業應用包含知識檢索、模型呼叫、工具執行與多步工作流程時，單看最終答案往往無法知道問題發生在哪裡。Langfuse 可記錄請求內的執行步驟、輸入輸出與模型使用資訊，並結合提示詞版本及評估資料，協助工程團隊除錯、比較版本與持續改善應用品質。它不是替代模型的產品，而是模型應用的管理工具。",
+  "feature_details": [
+    {
+      "name": "執行追蹤",
+      "description": "將模型呼叫、檢索及工具操作組織為關聯的追蹤紀錄，方便定位錯誤。"
+    },
+    {
+      "name": "提示詞管理",
+      "description": "集中管理提示詞版本，並可將版本與執行追蹤連結。"
+    },
+    {
+      "name": "評估及實驗",
+      "description": "使用資料集、人工或自動評估等方式比較應用結果及版本差異。"
+    }
+  ],
+  "technical_principle": "應用程式透過 SDK 或追蹤整合記錄各項操作，將一次使用者請求中的相關步驟組成 Trace，保留操作關係、時間及輸入輸出等資訊。Langfuse 可依模型使用量、時間或評估結果分析執行情況，並將提示詞版本與追蹤連結，讓團隊知道某次回答使用哪一版設定。評估不等於自動保證正確性，而是提供可重複比較的品質檢查方法。若追蹤包含企業敏感資料，仍需由導入團隊設計遮罩、存取權限與保留政策。",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    {
+      "title": "應用執行",
+      "description": "使用者觸發已整合追蹤的 AI 應用。"
+    },
+    {
+      "title": "收集操作紀錄",
+      "description": "記錄模型、檢索、工具等執行步驟。"
+    },
+    {
+      "title": "關聯追蹤",
+      "description": "在平台檢視各操作的關係及結果。"
+    },
+    {
+      "title": "評估與改善",
+      "description": "比較品質、成本及延遲，調整應用設定。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "客服 RAG 除錯",
+      "scenario": "智能客服經常回答錯誤的退貨規定。",
+      "application": "檢視追蹤中取回的文件、提示版本與模型回答，再建立測試資料集。",
+      "expected_outcome": "區分檢索失敗與生成錯誤，追蹤調整後的品質。"
+    }
   ]
 }

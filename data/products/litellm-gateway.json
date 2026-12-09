@@ -13,11 +13,79 @@
       "url": "https://www.prnewswire.com/news-releases/litellm-raises-24-7m-led-by-kleiner-perkins-to-become-the-control-layer-for-enterprise-ai-302960566.html",
       "published_date": "2026-12-08",
       "source_type": "press_release"
+    },
+    {
+      "title": "LiteLLM Getting Started",
+      "publisher": "LiteLLM",
+      "url": "https://docs.litellm.ai/docs/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Life of a Request",
+      "publisher": "LiteLLM",
+      "url": "https://docs.litellm.ai/docs/proxy/architecture",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Virtual Keys",
+      "publisher": "LiteLLM",
+      "url": "https://docs.litellm.ai/docs/proxy/virtual_keys",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
   "chain_category_ids": [
     "ai-gateway"
+  ],
+  "product_overview": "LiteLLM Gateway 是集中管理 AI 模型存取的中介服務。企業應用可透過統一 API 呼叫不同模型供應商，而不必在每個應用中分別維護供應商的介面、金鑰與計費邏輯。平台團隊可集中設定模型路由、備援、使用額度與紀錄。它本身不是基礎模型，主要負責請求管理與轉送，適合多模型環境以及希望統一管理開發團隊模型使用方式的企業。",
+  "feature_details": [
+    {
+      "name": "統一 API",
+      "description": "將相容客戶端的模型請求轉換為上游供應商需要的呼叫格式。"
+    },
+    {
+      "name": "模型路由與備援",
+      "description": "依設定選擇部署，請求失敗時可在權限與路由規則允許下改用備援模型。"
+    },
+    {
+      "name": "虛擬金鑰與預算",
+      "description": "為使用者或團隊配置存取權限、用量限制及預算。"
+    },
+    {
+      "name": "成本與紀錄",
+      "description": "集中收集模型呼叫的使用資訊，以便分析消耗及維運。"
+    }
+  ],
+  "technical_principle": "應用把模型請求送到 LiteLLM Proxy，而不是直接送至各原廠 API。Gateway 先驗證呼叫端的金鑰及相關存取條件，再依路由設定選出符合條件的模型部署。統一介面將請求交給對應的供應商連接邏輯；上游模型負責生成內容，Gateway 再將結果回傳。平台可記錄用量、成本及錯誤，並依配置處理重試與備援。這將跨供應商的管理責任從每個應用移到共用服務，但不代表不同模型能力、輸出品質或費用完全相同。",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    {
+      "title": "接收 API 請求",
+      "description": "應用程式呼叫 Gateway 的相容模型介面。"
+    },
+    {
+      "title": "驗證存取",
+      "description": "檢查金鑰、模型權限與適用的限制。"
+    },
+    {
+      "title": "選擇模型部署",
+      "description": "路由器依設定選擇上游部署。"
+    },
+    {
+      "title": "轉送及回傳",
+      "description": "呼叫上游模型，依政策處理失敗並回傳結果。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "多部門模型管理",
+      "scenario": "客服與資料分析團隊使用不同的模型供應商。",
+      "application": "統一透過 Gateway 設定團隊金鑰、可用模型及預算。",
+      "expected_outcome": "減少各應用重複整合，並集中查看用量。"
+    }
   ]
 }

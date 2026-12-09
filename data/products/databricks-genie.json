@@ -22,6 +22,13 @@
       "publisher": "Databricks",
       "published_date": "2024-06-12",
       "source_type": "official"
+    },
+    {
+      "title": "Tune Genie Agent quality",
+      "publisher": "Databricks",
+      "url": "https://docs.databricks.com/gcp/en/genie-agents/tune-quality",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "official_url": "https://www.databricks.com/blog/introducing-aibi-intelligent-analytics-real-world-data",
@@ -30,5 +37,52 @@
   "updated_at": "2026-12-09",
   "chain_category_ids": [
     "genbi"
+  ],
+  "product_overview": "Databricks Genie 是 Databricks 資料平台的自然語言分析能力，讓業務使用者以對話方式探索企業資料，不必自行撰寫每個 SQL 查詢。資料團隊可設定可用資料、商業定義、範例 SQL 及相關說明，以改善回答的一致性與可靠性。Genie 並非單獨的資料庫，而是建立在既有 Databricks 資料與運算環境上的分析入口。官方 2026 年文件稱 Genie Agents（原 Genie Spaces），本紀錄保留既有產品 ID，並說明名稱沿革。",
+  "feature_details": [
+    {
+      "name": "自然語言資料分析",
+      "description": "根據使用者問題與分析上下文提供查詢及回答。"
+    },
+    {
+      "name": "Knowledge Store",
+      "description": "提供資料表描述、JOIN 關聯及指標、篩選條件等 SQL 表達式。"
+    },
+    {
+      "name": "範例 SQL 與函式",
+      "description": "可直接使用符合問題的範例查詢，或參考其邏輯生成類似查詢。"
+    }
+  ],
+  "technical_principle": "資料團隊先設定 Genie Agent 的資料及知識內容，包括表欄位描述、關聯、商業指標及常見問題的 SQL 範例。使用者提問時，Genie 可利用相符範例直接作答，或以範例、知識設定及其他說明生成查詢。執行結果供使用者查看，具適當權限的管理者也能檢視相關 SQL 以改善設定。原廠指出 Genie 的生成行為並非完全確定，因此應排除互相衝突的商業定義，持續用實際問題及資料驗證。",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    {
+      "title": "設定分析上下文",
+      "description": "資料團隊配置資料來源、關聯、指標及常見問題。"
+    },
+    {
+      "title": "使用者提問",
+      "description": "以自然語言提交商業分析問題。"
+    },
+    {
+      "title": "比對與生成查詢",
+      "description": "依範例 SQL、函式及知識設定形成查詢。"
+    },
+    {
+      "title": "提供結果",
+      "description": "回傳分析結果，管理者可檢視相關查詢進行改善。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "業務商機分析",
+      "scenario": "業務主管需查詢各區域未結案商機金額。",
+      "application": "資料團隊先定義商機狀態、區域及金額，提供常見查詢範例。",
+      "expected_outcome": "讓使用者自助分析，並可對照既有報表驗證。"
+    }
+  ],
+  "aliases": [
+    "Genie Spaces",
+    "Genie Agents"
   ]
 }

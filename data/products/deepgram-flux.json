@@ -23,10 +23,63 @@
       "url": "https://developers.deepgram.com/changelog/2025/10/2",
       "published_date": "2025-10-02",
       "source_type": "official"
+    },
+    {
+      "title": "Getting started with Flux",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/docs/flux/quickstart",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "End-of-turn detection parameters",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/docs/flux/configuration",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "official_url": "https://developers.deepgram.com/changelog/2025/10/2",
   "created_at": "2026-12-09",
   "updated_at": "2026-12-09",
-  "launch_date": "2025-10-02"
+  "launch_date": "2025-10-02",
+  "product_overview": "Flux 是 Deepgram 為即時語音 Agent 設計的串流語音辨識模型，除了將音訊轉成文字，也提供對話輪次判斷資訊。一般即時語音應用若太早判斷使用者說完，可能打斷對方；若等待太久，則讓對話變得不自然。Flux 將語音辨識與模型原生的輪次判斷整合，讓語音 Agent 開發者可以依輸出事件及門檻決定何時開始回答。它本身不是完整客服機器人，仍需搭配後續對話邏輯與語音合成。",
+  "feature_details": [
+    {
+      "name": "串流語音辨識",
+      "description": "持續接收音訊並輸出轉錄及對話相關事件。"
+    },
+    {
+      "name": "輪次判斷",
+      "description": "提供使用者可能說完的訊號，支援調整輪次結束門檻。"
+    },
+    {
+      "name": "WebSocket 整合",
+      "description": "透過即時連線傳送音訊及接收辨識和輪次資訊。"
+    }
+  ],
+  "technical_principle": "語音應用以 WebSocket 將音訊持續傳送至 Flux，模型回傳轉錄內容與輪次相關事件。原廠文件描述可調整輪次結束判斷參數，並提供較早的結束預測及後續確認訊號，應用可根據事件安排對話回覆。這使語音辨識不僅提供文字，也提供控制交談時機的資訊。完整語音 Agent 通常還需對話模型、業務工具及 TTS；這些是應用整合組件，不代表 Flux 內部包含所有功能。其未公開的模型神經網路細節不在此推定。",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    {
+      "title": "傳送串流音訊",
+      "description": "應用透過 WebSocket 連續送入使用者語音。"
+    },
+    {
+      "title": "辨識與輪次判斷",
+      "description": "Flux 產生轉錄及輪次相關資訊。"
+    },
+    {
+      "title": "接收結束訊號",
+      "description": "應用依輪次事件及設定判斷是否開始後續處理。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "即時語音客服",
+      "scenario": "來電者在說明問題時常停頓或補充資訊。",
+      "application": "以 Flux 提供轉錄與輪次事件，將結果交給客服對話流程。",
+      "expected_outcome": "改善接話時機，實際成效需以真實通話測試。"
+    }
+  ]
 }

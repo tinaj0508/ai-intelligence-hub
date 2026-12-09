@@ -39,6 +39,20 @@
       "publisher": "Dify",
       "published_date": "2025-03-18",
       "source_type": "official"
+    },
+    {
+      "title": "Dify Workflow Studio",
+      "publisher": "Dify",
+      "url": "https://www.dify.ai/workflows",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Dify Knowledge Pipeline",
+      "publisher": "Dify",
+      "url": "https://www.dify.ai/rag",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "official_url": "https://github.com/langgenius/dify",
@@ -51,5 +65,56 @@
     "ai-agent",
     "rag",
     "knowledge-management"
+  ],
+  "product_overview": "Dify 是面向企業與開發者的 AI 應用開發平台。團隊可用視覺化方式組合語言模型、知識庫、工具、程式碼和流程判斷，建立客服、文件問答、Agent 或跨系統工作流程。它解決的不只是如何呼叫模型，而是如何把模型嵌入可測試、可維護的業務邏輯。企業可以依授權及環境選擇自行部署或雲端服務；模型供應商、知識來源與工具仍需依需求設定。",
+  "feature_details": [
+    {
+      "name": "視覺化工作流程",
+      "description": "以節點連接輸入、模型、條件判斷、工具與輸出，可檢視各步驟的資料。"
+    },
+    {
+      "name": "知識檢索",
+      "description": "將企業文件整理為知識庫，依問題取得相關內容並提供給模型。"
+    },
+    {
+      "name": "模型與工具整合",
+      "description": "在流程中選擇模型、串接工具或外部 API，組合不同系統能力。"
+    },
+    {
+      "name": "發布及除錯",
+      "description": "檢查節點輸出、變數與執行紀錄，再依需求將應用提供為介面或 API。"
+    }
+  ],
+  "technical_principle": "Dify 將應用邏輯拆成有明確輸入與輸出的節點。以文件問答為例，使用者輸入問題後，知識檢索節點先從已建立的知識庫取回相關片段，LLM 節點接收問題及檢索結果，依提示生成回答。流程可再加入條件分支、程式碼或工具節點，處理確定性規則及外部系統操作。知識來源的攝取與索引可獨立管理。這種架構讓團隊在不必重寫整套應用的情況下調整模型或流程，但最終品質仍受資料、檢索、提示與模型能力影響。",
+  "technical_principle_basis": "official",
+  "workflow_steps": [
+    {
+      "title": "設定流程輸入",
+      "description": "定義使用者問題或其他輸入變數。"
+    },
+    {
+      "title": "檢索知識",
+      "description": "由 Knowledge Retrieval 節點取得相關內容。"
+    },
+    {
+      "title": "呼叫模型",
+      "description": "LLM 節點使用問題及檢索上下文生成結果。"
+    },
+    {
+      "title": "執行後續節點",
+      "description": "依設計加入判斷、工具或資料處理。"
+    },
+    {
+      "title": "回傳輸出",
+      "description": "將結果提供給應用使用者或 API 呼叫方。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "內部制度問答",
+      "scenario": "員工需要查詢差旅、請假及報銷規定。",
+      "application": "將政策文件整理進知識庫，再設計檢索及回答流程。",
+      "expected_outcome": "提供可依文件核對的回答，未找到依據時交由人員處理。"
+    }
   ]
 }
