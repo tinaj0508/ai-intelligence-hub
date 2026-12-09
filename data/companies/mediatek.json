@@ -7,9 +7,10 @@
   ],
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
+    "admin_area": "新竹市",
     "city": null,
-    "coordinates": null
+    "coordinates": null,
+    "address": "新竹市新竹科學園區篤行一路1號"
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -24,6 +25,13 @@
       "title": "公司網站",
       "publisher": "MediaTek",
       "url": "https://www.mediatek.com/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "MediaTek",
+      "url": "https://www.mediatek.com/zh-tw/company/contact-us",
       "published_date": null,
       "source_type": "official"
     }

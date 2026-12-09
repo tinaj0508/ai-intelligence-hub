@@ -7,9 +7,10 @@
   ],
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
+    "admin_area": "臺北市",
     "city": null,
-    "coordinates": null
+    "coordinates": null,
+    "address": null
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -24,6 +25,13 @@
       "title": "公司網站",
       "publisher": "SYSTEX",
       "url": "https://tw.systex.com/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "SYSTEX",
+      "url": "https://tw.systex.com/service-center/",
       "published_date": null,
       "source_type": "official"
     }

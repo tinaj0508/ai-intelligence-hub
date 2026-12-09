@@ -7,9 +7,10 @@
   ],
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
-    "city": null,
-    "coordinates": null
+    "admin_area": "苗栗縣",
+    "city": "竹南鎮",
+    "coordinates": null,
+    "address": "苗栗縣竹南鎮群義路1號"
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -24,6 +25,13 @@
       "title": "公司網站",
       "publisher": "Phison Electronics",
       "url": "https://www.phison.com/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "Phison Electronics",
+      "url": "https://www.phison.com/zh-tw/contact/",
       "published_date": null,
       "source_type": "official"
     }

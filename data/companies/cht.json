@@ -7,9 +7,10 @@
   ],
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
-    "city": null,
-    "coordinates": null
+    "admin_area": "臺北市",
+    "city": "中正區",
+    "coordinates": null,
+    "address": "臺北市中正區信義路一段21-3號"
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -24,6 +25,13 @@
       "title": "公司網站",
       "publisher": "Chunghwa Telecom",
       "url": "https://www.cht.com.tw/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "Chunghwa Telecom",
+      "url": "https://www.cht.com.tw/zh-tw/home/cht/contact-cht",
       "published_date": null,
       "source_type": "official"
     }

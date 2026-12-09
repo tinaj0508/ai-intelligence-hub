@@ -6,9 +6,10 @@
   "exchange": "TWSE",
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
+    "admin_area": "新竹市",
     "city": null,
-    "coordinates": null
+    "coordinates": null,
+    "address": "新竹市力行六路8號"
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -30,6 +31,13 @@
       "url": "https://pr.tsmc.com/chinese/news/3136",
       "published_date": "2024-04-24",
       "source_type": "press_release"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "Taiwan Semiconductor Manufacturing Company",
+      "url": "https://www.tsmc.com/chinese/aboutTSMC/business_contacts",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "created_at": "2026-12-09",

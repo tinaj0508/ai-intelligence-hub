@@ -7,9 +7,10 @@
   ],
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
-    "city": null,
-    "coordinates": null
+    "admin_area": "新北市",
+    "city": "土城區",
+    "coordinates": null,
+    "address": "新北市土城區自由街2號"
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -24,6 +25,13 @@
       "title": "公司網站",
       "publisher": "Hon Hai Precision Industry",
       "url": "https://www.foxconn.com/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "Hon Hai Precision Industry",
+      "url": "https://ningxia.foxconn.com/zh-tw/contact",
       "published_date": null,
       "source_type": "official"
     }

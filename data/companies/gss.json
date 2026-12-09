@@ -6,9 +6,10 @@
   "exchange": "TPEx",
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
-    "city": null,
-    "coordinates": null
+    "admin_area": "臺北市",
+    "city": "中山區",
+    "coordinates": null,
+    "address": "臺北市中山區德惠街9號5樓"
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -24,6 +25,13 @@
       "url": "https://www.gss.com.tw/focus/news-center/4377-20250617-1-AICopilot",
       "published_date": "2025-06-18",
       "source_type": "press_release"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "Galaxy Software Services",
+      "url": "https://www.gss.com.tw/about/contact-us",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "created_at": "2026-12-09",

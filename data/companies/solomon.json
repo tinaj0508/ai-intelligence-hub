@@ -6,9 +6,10 @@
   "exchange": "TWSE",
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
+    "admin_area": "臺北市",
     "city": null,
-    "coordinates": null
+    "coordinates": null,
+    "address": null
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -24,6 +25,13 @@
       "url": "https://www.solomon-3d.com/news-events/press-releases/solomon-nvidia-isaac-robotics-computex-2024/",
       "published_date": "2024-06-03",
       "source_type": "press_release"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "Solomon",
+      "url": "https://www.solomon-3d.com/tw/%E9%97%9C%E6%96%BC%E6%88%91%E5%80%91/",
+      "published_date": null,
+      "source_type": "official"
     }
   ],
   "created_at": "2026-12-09",

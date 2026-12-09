@@ -7,9 +7,10 @@
   ],
   "headquarters": {
     "country_code": "TW",
-    "admin_area": null,
-    "city": null,
-    "coordinates": null
+    "admin_area": "臺北市",
+    "city": "內湖區",
+    "coordinates": null,
+    "address": "臺北市內湖區瑞光路468號"
   },
   "company_type": "public_company",
   "industry_ids": [
@@ -24,6 +25,13 @@
       "title": "公司網站",
       "publisher": "Far EasTone Telecommunications",
       "url": "https://enterprise.fetnet.net/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司官方總部／聯絡資訊",
+      "publisher": "Far EasTone Telecommunications",
+      "url": "https://www.fetnet.net/content/corp/tw/join-us/howtoget.html",
       "published_date": null,
       "source_type": "official"
     }
