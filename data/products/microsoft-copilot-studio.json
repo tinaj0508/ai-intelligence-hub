@@ -1,0 +1,32 @@
+{
+  "id": "microsoft-copilot-studio",
+  "company_id": "microsoft",
+  "name": "Copilot Studio",
+  "category_ids": [
+    "agentic_ai_platform",
+    "ai_agent"
+  ],
+  "description": "低程式碼企業 Agent 建立與發布平台。",
+  "features": [
+    "低程式碼設計",
+    "知識來源整合",
+    "工作流程與連接器"
+  ],
+  "architecture": "透過受管理的服務與企業連接器組合 Agent。",
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Copilot Studio 知識與 Azure AI 整合",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/copilot-studio-is-enhancing-its-platform-with-knowledge-improvements-azure-ai-integration-and-more/",
+      "publisher": "Microsoft",
+      "published_date": "2024-11-19",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/copilot-studio-is-enhancing-its-platform-with-knowledge-improvements-azure-ai-integration-and-more/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

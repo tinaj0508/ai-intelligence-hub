@@ -1,0 +1,31 @@
+{
+  "id": "fanruan-finebi-cloud",
+  "company_id": "fanruan",
+  "name": "FineBI Cloud／九數雲",
+  "category_ids": [
+    "genbi_text_to_sql",
+    "vertical_ai_application"
+  ],
+  "description": "帆軟產品組合中的雲端 AI 資料分析平台。",
+  "features": [
+    "雲端資料分析",
+    "九思 AI 引擎"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "帆軟產品組合",
+      "url": "https://www.fanruan.com/",
+      "publisher": "FanRuan",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.fanruan.com/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

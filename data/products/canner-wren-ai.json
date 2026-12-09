@@ -1,0 +1,41 @@
+{
+  "id": "canner-wren-ai",
+  "company_id": "canner",
+  "name": "Wren AI",
+  "category_ids": [
+    "genbi_text_to_sql",
+    "ai_developer_tools"
+  ],
+  "description": "以企業語意上下文為基礎的自然語言資料分析與 Agent 查詢工具。",
+  "features": [
+    "自然語言轉 SQL",
+    "商業定義與關聯建模",
+    "查詢與視覺化"
+  ],
+  "architecture": "MDL 描述實體、關聯與商業計算，由 Rust 語意引擎將定義映射至 SQL。",
+  "deployment": [
+    "on_premise",
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Canner：Wren AI",
+      "url": "https://canner.ai/",
+      "publisher": "Canner",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "MDL 語意模型文件",
+      "url": "https://github.com/Canner/WrenAI/blob/main/docs/core/concepts/what_is_mdl.md",
+      "publisher": "Canner",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://canner.ai/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "business_model": "開源核心可自行部署；其他服務依官方方案。"
+}

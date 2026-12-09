@@ -1,0 +1,32 @@
+{
+  "id": "microsoft-foundry",
+  "company_id": "microsoft",
+  "name": "Azure AI Foundry",
+  "category_ids": [
+    "ai_developer_tools",
+    "agentic_ai_platform"
+  ],
+  "description": "整合模型、搜尋、Agent 與 AI 應用開發管理的雲端平台。",
+  "features": [
+    "模型探索",
+    "Agent 開發",
+    "AI 搜尋整合"
+  ],
+  "architecture": "整合 Azure AI Studio、Azure AI Search 與 Agent 服務；此為 2024 年公告時產品名稱。",
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Ignite 2024 AI 平台公告",
+      "url": "https://news.microsoft.com/zh-tw/ignite-2024/",
+      "publisher": "Microsoft",
+      "published_date": "2024-11-19",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://news.microsoft.com/zh-tw/ignite-2024/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

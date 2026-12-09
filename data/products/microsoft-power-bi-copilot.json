@@ -1,0 +1,31 @@
+{
+  "id": "microsoft-power-bi-copilot",
+  "company_id": "microsoft",
+  "name": "Power BI Copilot",
+  "category_ids": [
+    "genbi_text_to_sql"
+  ],
+  "description": "在 Fabric 與 Power BI 中以生成式 AI 輔助資料分析及報表工作。",
+  "features": [
+    "自然語言輔助分析",
+    "報表與摘要輔助"
+  ],
+  "architecture": "使用 Power BI 語意模型及 Fabric 平台能力。",
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Fabric Copilot 正式商用",
+      "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/05/21/unlock-real-time-insights-with-ai-powered-analytics-in-microsoft-fabric/",
+      "publisher": "Microsoft",
+      "published_date": "2024-05-21",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/05/21/unlock-real-time-insights-with-ai-powered-analytics-in-microsoft-fabric/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "lifecycle": "ga"
+}

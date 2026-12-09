@@ -1,0 +1,28 @@
+{
+  "id": "20241119-microsoft-ignite-foundry",
+  "title": "Microsoft Ignite 發表 Azure AI Foundry 平台",
+  "event_date": "2024-11-19",
+  "published_date": "2024-11-19",
+  "event_type": "product_launch",
+  "company_ids": [
+    "microsoft"
+  ],
+  "product_ids": [
+    "microsoft-foundry"
+  ],
+  "summary": "將 Azure AI Studio 產品線擴大至搜尋、模型與 Agent 開發服務，提供一致的開發入口。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Ignite 2024 AI 平台公告",
+      "url": "https://news.microsoft.com/zh-tw/ignite-2024/",
+      "publisher": "Microsoft",
+      "published_date": "2024-11-19",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "以統一開發平台降低企業 AI 工程整合複雜度。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

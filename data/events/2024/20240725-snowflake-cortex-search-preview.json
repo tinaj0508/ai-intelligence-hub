@@ -1,0 +1,28 @@
+{
+  "id": "20240725-snowflake-cortex-search-preview",
+  "title": "Snowflake Cortex Search 進入公開預覽",
+  "event_date": "2024-07-25",
+  "published_date": "2024-07-25",
+  "event_type": "product_launch",
+  "company_ids": [
+    "snowflake"
+  ],
+  "product_ids": [
+    "snowflake-cortex-search"
+  ],
+  "summary": "提供非結構化文字的受管理混合檢索服務，支援語意及詞彙搜尋。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Cortex Search 混合檢索",
+      "url": "https://www.snowflake.com/en/blog/cortex-search-ai-hybrid-search/",
+      "publisher": "Snowflake",
+      "published_date": "2024-07-25",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "將 RAG 的檢索環節納入資料平台，降低外部搜尋服務整合負擔。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

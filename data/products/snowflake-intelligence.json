@@ -1,0 +1,32 @@
+{
+  "id": "snowflake-intelligence",
+  "company_id": "snowflake",
+  "name": "Snowflake Intelligence",
+  "category_ids": [
+    "agentic_ai_platform",
+    "genbi_text_to_sql"
+  ],
+  "description": "將結構化與非結構化資料分析整合為企業資料 Agent。",
+  "features": [
+    "企業問答",
+    "資料 Agent",
+    "結構化與文件查詢"
+  ],
+  "architecture": "公告架構以 Cortex Analyst 與 Cortex Search 為核心。",
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Snowflake Intelligence 發表",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-unveils-snowflake-intelligence-the-future-of-data-agents-for-enterprise-ai/",
+      "publisher": "Snowflake",
+      "published_date": "2024-11-12",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.snowflake.com/en/news/press-releases/snowflake-unveils-snowflake-intelligence-the-future-of-data-agents-for-enterprise-ai/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

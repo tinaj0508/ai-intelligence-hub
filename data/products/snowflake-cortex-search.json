@@ -1,0 +1,32 @@
+{
+  "id": "snowflake-cortex-search",
+  "company_id": "snowflake",
+  "name": "Cortex Search",
+  "category_ids": [
+    "rag",
+    "ai_infrastructure"
+  ],
+  "description": "企業文件及非結構化文字的受管理搜尋服務。",
+  "features": [
+    "語意搜尋",
+    "詞彙搜尋",
+    "RAG 檢索"
+  ],
+  "architecture": "結合語意與詞彙檢索，沿用 Snowflake 治理。",
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Cortex Search 混合檢索",
+      "url": "https://www.snowflake.com/en/blog/cortex-search-ai-hybrid-search/",
+      "publisher": "Snowflake",
+      "published_date": "2024-07-25",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.snowflake.com/en/blog/cortex-search-ai-hybrid-search/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

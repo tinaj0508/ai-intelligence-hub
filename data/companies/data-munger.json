@@ -1,0 +1,29 @@
+{
+  "id": "data-munger",
+  "name_zh": null,
+  "name_en": "Data Munger",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "description": "企業 AI 上下文與工作流程產品團隊，以擷取業務知識、規則及操作流程為重點；正式登記地址待確認。",
+  "sources": [
+    {
+      "title": "Enterprise AI Context Engine",
+      "url": "https://datamunger.ai/",
+      "publisher": "Data Munger",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://datamunger.ai/"
+}

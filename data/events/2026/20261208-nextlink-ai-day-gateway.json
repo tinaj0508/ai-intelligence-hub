@@ -1,0 +1,30 @@
+{
+  "id": "20261208-nextlink-ai-day-gateway",
+  "title": "博弘 Next AI Day 發表 AICOM AI Gateway 應用",
+  "event_date": "2026-12-08",
+  "published_date": "2026-12-08",
+  "event_type": "product_update",
+  "company_ids": [
+    "nextlink",
+    "databricks"
+  ],
+  "product_ids": [
+    "nextlink-aicom",
+    "databricks-genie"
+  ],
+  "summary": "博弘與子公司宏庭舉辦 Next AI Day，展示 AI Gateway 管理工具成本及用量；Databricks 分享 Genie 分析應用。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Next AI Day 與 AI Gateway",
+      "url": "https://www.nextlink.cloud/news/%E5%8D%9A%E5%BC%98%E9%9B%B2%E7%AB%AF%E5%95%9F%E5%8B%95-next-ai-%E6%88%B0%E7%95%A5%EF%BC%8C%E7%A0%B4%E8%A7%A3%E4%BC%81%E6%A5%AD-ai-%E6%88%90%E6%9C%AC%E8%88%87%E8%B3%87%E5%AE%89%E9%9B%A3%E9%A1%8C/",
+      "publisher": "Nextlink",
+      "published_date": "2026-12-08",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "SI 業者由導入服務擴展至自有 AI 治理工具；同場分享不等於建立新策略合作。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "vanna-ai",
+  "name_zh": null,
+  "name_en": "Vanna AI",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "description": "開源 SQL Agent 工具開發商，以 LLM 與檢索產生 SQL 並整合企業資料庫。",
+  "sources": [
+    {
+      "title": "Vanna 開源專案",
+      "url": "https://github.com/vanna-ai/vanna",
+      "publisher": "Vanna AI",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Vanna 公司資料",
+      "url": "https://www.cbinsights.com/company/vanna-ai",
+      "publisher": "CB Insights",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://vanna.ai/"
+}

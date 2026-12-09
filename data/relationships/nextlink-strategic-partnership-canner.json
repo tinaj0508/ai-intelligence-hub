@@ -1,0 +1,26 @@
+{
+  "id": "nextlink-strategic-partnership-canner",
+  "source_company_id": "nextlink",
+  "target_company_id": "canner",
+  "relationship_type": "strategic_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20260113-nextlink-canner-genbi-partnership"
+  ],
+  "product_ids": [
+    "canner-wren-ai"
+  ],
+  "start_date": "2026-01-13",
+  "description": "共同推廣 Wren AI 至台灣、香港及東南亞企業市場。",
+  "sources": [
+    {
+      "title": "Nextlink 與 Canner 策略合作",
+      "url": "https://www.nextlink.cloud/news/nextlink-technology-partners-with-canner-to-target-genbi-market-across-taiwan-hong-kong-and-southeast-asia/",
+      "publisher": "Nextlink",
+      "published_date": "2026-01-13",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

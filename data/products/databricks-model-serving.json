@@ -1,0 +1,32 @@
+{
+  "id": "databricks-model-serving",
+  "company_id": "databricks",
+  "name": "Model Serving",
+  "category_ids": [
+    "ai_infrastructure",
+    "ai_developer_tools"
+  ],
+  "description": "提供 ML 模型、生成式 AI 模型及 Agent 的推論部署服務。",
+  "features": [
+    "模型端點",
+    "推論服務",
+    "Agent 部署"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Model Serving",
+      "url": "https://www.databricks.com/product/model-serving",
+      "publisher": "Databricks",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.databricks.com/product/model-serving",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

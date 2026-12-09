@@ -1,0 +1,33 @@
+{
+  "id": "vanna-ai-vanna",
+  "company_id": "vanna-ai",
+  "name": "Vanna",
+  "category_ids": [
+    "genbi_text_to_sql",
+    "rag",
+    "ai_developer_tools"
+  ],
+  "description": "開源 LLM SQL Agent 框架，可整合企業資料庫與自選模型。",
+  "features": [
+    "SQL 生成",
+    "Agentic Retrieval",
+    "資料庫整合"
+  ],
+  "architecture": "透過檢索提供 schema 與查詢上下文，再由 LLM 產生 SQL。",
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Vanna 開源專案",
+      "url": "https://github.com/vanna-ai/vanna",
+      "publisher": "Vanna AI",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://github.com/vanna-ai/vanna",
+  "model_origin": "third_party",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

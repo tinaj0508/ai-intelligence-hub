@@ -1,0 +1,28 @@
+{
+  "id": "20250611-databricks-agent-bricks-launch",
+  "title": "Databricks 發表 Agent Bricks",
+  "event_date": "2025-06-11",
+  "published_date": "2025-06-11",
+  "event_type": "product_launch",
+  "company_ids": [
+    "databricks"
+  ],
+  "product_ids": [
+    "databricks-agent-bricks"
+  ],
+  "summary": "發表以企業資料為基礎、自動化建立高效能 AI Agent 的新方法。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Agent Bricks 發表",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-agent-bricks-new-approach-building-ai-agents",
+      "publisher": "Databricks",
+      "published_date": "2025-06-11",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "從模型與資料工具拓展至 Agent 品質最佳化。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

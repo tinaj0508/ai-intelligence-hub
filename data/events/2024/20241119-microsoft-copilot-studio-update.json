@@ -1,0 +1,28 @@
+{
+  "id": "20241119-microsoft-copilot-studio-update",
+  "title": "Copilot Studio 擴充企業知識與 Azure AI 整合",
+  "event_date": "2024-11-19",
+  "published_date": "2024-11-19",
+  "event_type": "product_update",
+  "company_ids": [
+    "microsoft"
+  ],
+  "product_ids": [
+    "microsoft-copilot-studio"
+  ],
+  "summary": "Ignite 公布 Agent 建立工具、知識能力及 Azure AI 整合的更新。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Copilot Studio 知識與 Azure AI 整合",
+      "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/copilot-studio-is-enhancing-its-platform-with-knowledge-improvements-azure-ai-integration-and-more/",
+      "publisher": "Microsoft",
+      "published_date": "2024-11-19",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "讓低程式碼工具與專業開發平台形成互補。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

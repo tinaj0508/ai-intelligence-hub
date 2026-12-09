@@ -1,0 +1,31 @@
+{
+  "id": "databricks-ai-gateway",
+  "company_id": "databricks",
+  "name": "AI Gateway",
+  "category_ids": [
+    "ai_gateway",
+    "ai_governance"
+  ],
+  "description": "管理企業模型存取與 AI 工作負載的治理層。",
+  "features": [
+    "模型存取管理",
+    "多模型整合"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Databricks AI Gateway 與模型",
+      "url": "https://www.databricks.com/blog/build-intelligent-agents-every-leading-model-databricks",
+      "publisher": "Databricks",
+      "published_date": "2025-11-05",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.databricks.com/blog/build-intelligent-agents-every-leading-model-databricks",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

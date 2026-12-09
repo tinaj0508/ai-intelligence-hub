@@ -1,0 +1,31 @@
+{
+  "id": "databricks-agent-bricks",
+  "company_id": "databricks",
+  "name": "Agent Bricks",
+  "category_ids": [
+    "agentic_ai_platform"
+  ],
+  "description": "以企業資料建立及最佳化 AI Agent 的平台。",
+  "features": [
+    "Agent 建立",
+    "品質最佳化",
+    "企業資料治理"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Agent Bricks 發表",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-agent-bricks-new-approach-building-ai-agents",
+      "publisher": "Databricks",
+      "published_date": "2025-06-11",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-agent-bricks-new-approach-building-ai-agents",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

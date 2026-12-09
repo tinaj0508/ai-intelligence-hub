@@ -1,0 +1,30 @@
+{
+  "id": "20241112-snowflake-intelligence-announcement",
+  "title": "Snowflake 宣布 Snowflake Intelligence",
+  "event_date": "2024-11-12",
+  "published_date": "2024-11-12",
+  "event_type": "product_launch",
+  "company_ids": [
+    "snowflake"
+  ],
+  "product_ids": [
+    "snowflake-intelligence",
+    "snowflake-cortex-analyst",
+    "snowflake-cortex-search"
+  ],
+  "summary": "宣布企業資料 Agent 平台，當時規劃私人預覽；整合 Cortex Search 與 Cortex Analyst。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Snowflake Intelligence 發表",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-unveils-snowflake-intelligence-the-future-of-data-agents-for-enterprise-ai/",
+      "publisher": "Snowflake",
+      "published_date": "2024-11-12",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "將結構化及非結構化查詢組合為可採取行動的資料 Agent。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

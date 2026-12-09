@@ -1,0 +1,28 @@
+{
+  "id": "20240612-databricks-aibi-genie",
+  "title": "Databricks 發表 AI/BI 與 Genie",
+  "event_date": "2024-06-12",
+  "published_date": "2024-06-12",
+  "event_type": "product_launch",
+  "company_ids": [
+    "databricks"
+  ],
+  "product_ids": [
+    "databricks-genie"
+  ],
+  "summary": "AI/BI 整合儀表板與自然語言分析；Genie 使用平台資料上下文及分工式 Agent 處理查詢。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Databricks AI/BI 發表",
+      "url": "https://www.databricks.com/blog/introducing-aibi-intelligent-analytics-real-world-data",
+      "publisher": "Databricks",
+      "published_date": "2024-06-12",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "資料平台向商業使用者延伸，降低分析介面使用門檻。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

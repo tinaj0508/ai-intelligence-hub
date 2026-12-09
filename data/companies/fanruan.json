@@ -1,0 +1,40 @@
+{
+  "id": "fanruan",
+  "name_zh": "帆軟",
+  "name_en": "FanRuan Software",
+  "headquarters": {
+    "country_code": "CN",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "企業報表、自助式 BI 與資料分析軟體供應商，將對話式 AI 功能整合進既有 BI 產品組合。",
+  "sources": [
+    {
+      "title": "帆軟產品組合",
+      "url": "https://www.fanruan.com/",
+      "publisher": "FanRuan",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "FineChatBI 產品文件",
+      "url": "https://help.fanruan.com/finebi-en6.0/doc-view-6063.html",
+      "publisher": "FanRuan",
+      "published_date": "2025-09-16",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.fanruan.com/",
+  "representative_products": [
+    "FineBI",
+    "FineChatBI",
+    "FineBI Next"
+  ]
+}

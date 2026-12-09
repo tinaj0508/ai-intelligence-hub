@@ -1,0 +1,32 @@
+{
+  "id": "nextlink-lemma",
+  "company_id": "nextlink",
+  "name": "LEMMA",
+  "category_ids": [
+    "ai_agent",
+    "ai_governance"
+  ],
+  "description": "企業 AI 應用代理平台，強調依職權控制資料來源及存取範圍。",
+  "features": [
+    "企業 AI 代理",
+    "角色權限",
+    "知識存取"
+  ],
+  "architecture": null,
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "LEMMA 企業 AI 代理",
+      "url": "https://lemma.nextlink.cloud/",
+      "publisher": "Nextlink",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://lemma.nextlink.cloud/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

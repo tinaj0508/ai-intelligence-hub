@@ -1,0 +1,32 @@
+{
+  "id": "databricks-agent-framework",
+  "company_id": "databricks",
+  "name": "Mosaic AI Agent Framework",
+  "category_ids": [
+    "ai_developer_tools",
+    "rag"
+  ],
+  "description": "建構、部署及評估企業 RAG 與 Agent 應用的開發工具。",
+  "features": [
+    "Agent 開發",
+    "品質評估",
+    "部署"
+  ],
+  "architecture": "與 Mosaic AI 資料及模型工具整合。",
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Mosaic AI 2024 公告",
+      "url": "https://www.databricks.com/blog/mosaic-ai-build-and-deploy-production-quality-compound-ai-systems",
+      "publisher": "Databricks",
+      "published_date": "2024-06-12",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.databricks.com/blog/mosaic-ai-build-and-deploy-production-quality-compound-ai-systems",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

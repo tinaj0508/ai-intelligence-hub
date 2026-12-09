@@ -1,0 +1,40 @@
+{
+  "id": "mich-lowsiteos",
+  "company_id": "mich",
+  "name": "LowsiteOS",
+  "category_ids": [
+    "agentic_ai_platform",
+    "genbi_text_to_sql"
+  ],
+  "description": "部署於企業機房的 AI 資料整合與應用平台。",
+  "features": [
+    "ERP 與 MES 整合",
+    "文件與 IoT 資料查詢",
+    "地端 AI"
+  ],
+  "architecture": "與 MICH AI Server 搭配交付，整合企業既有系統。",
+  "deployment": [
+    "on_premise",
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "MICH 地端企業 AI",
+      "url": "https://www.michai.com/zh-Hant",
+      "publisher": "MICH",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "MICH 公司介紹與總部",
+      "url": "https://www.michai.com/en/about",
+      "publisher": "MICH",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.michai.com/zh-Hant",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "20240521-microsoft-power-bi-copilot-ga",
+  "title": "Microsoft Fabric 的 Copilot 自 Power BI 起正式商用",
+  "event_date": "2024-05-21",
+  "published_date": "2024-05-21",
+  "event_type": "product_launch",
+  "company_ids": [
+    "microsoft"
+  ],
+  "product_ids": [
+    "microsoft-power-bi-copilot"
+  ],
+  "summary": "微軟宣布 Fabric Copilot 進入 GA，先從 Power BI 體驗開始，將 AI 輔助分析帶入既有 BI 生態。",
+  "status": "commercially_available",
+  "sources": [
+    {
+      "title": "Fabric Copilot 正式商用",
+      "url": "https://www.microsoft.com/en-us/microsoft-fabric/blog/2024/05/21/unlock-real-time-insights-with-ai-powered-analytics-in-microsoft-fabric/",
+      "publisher": "Microsoft",
+      "published_date": "2024-05-21",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "以既有資料模型與企業客戶群加速 GenBI 採用。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

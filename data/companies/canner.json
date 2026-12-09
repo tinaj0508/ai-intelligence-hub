@@ -1,0 +1,55 @@
+{
+  "id": "canner",
+  "name_zh": "易開科技",
+  "name_en": "Canner",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "description": "資料虛擬化與企業語意上下文技術開發商，開發 Wren AI，讓 AI Agent 依受治理的商業定義查詢資料。",
+  "sources": [
+    {
+      "title": "Canner：Wren AI",
+      "url": "https://canner.ai/",
+      "publisher": "Canner",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "易開科技公司登記",
+      "url": "https://findbiz.nat.gov.tw/fts/company/65189006",
+      "publisher": "經濟部",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "MDL 語意模型文件",
+      "url": "https://github.com/Canner/WrenAI/blob/main/docs/core/concepts/what_is_mdl.md",
+      "publisher": "Canner",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "易開",
+    "Canner Co.,Ltd."
+  ],
+  "website": "https://canner.ai/",
+  "core_business": [
+    "資料整合",
+    "語意建模",
+    "GenBI"
+  ],
+  "representative_products": [
+    "Wren AI"
+  ]
+}

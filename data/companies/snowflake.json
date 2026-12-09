@@ -1,0 +1,50 @@
+{
+  "id": "snowflake",
+  "name_zh": null,
+  "name_en": "Snowflake",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software",
+    "telecom_cloud"
+  ],
+  "description": "AI Data Cloud 供應商，以受治理的企業資料平台提供分析、資料共享、AI 檢索與 Agent 工具；官方公告採無單一總部的公司定位。",
+  "sources": [
+    {
+      "title": "Snowflake Intelligence 發表",
+      "url": "https://www.snowflake.com/en/news/press-releases/snowflake-unveils-snowflake-intelligence-the-future-of-data-agents-for-enterprise-ai/",
+      "publisher": "Snowflake",
+      "published_date": "2024-11-12",
+      "source_type": "official"
+    },
+    {
+      "title": "Cortex Analyst 預覽",
+      "url": "https://docs.snowflake.com/en/release-notes/2024/other/2024-08-14-cortex-analyst",
+      "publisher": "Snowflake",
+      "published_date": "2024-08-14",
+      "source_type": "official"
+    },
+    {
+      "title": "Cortex Search 混合檢索",
+      "url": "https://www.snowflake.com/en/blog/cortex-search-ai-hybrid-search/",
+      "publisher": "Snowflake",
+      "published_date": "2024-07-25",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.snowflake.com/",
+  "stock_code": "SNOW",
+  "exchange": "NYSE",
+  "representative_products": [
+    "Cortex Analyst",
+    "Cortex Search",
+    "Snowflake Intelligence"
+  ]
+}

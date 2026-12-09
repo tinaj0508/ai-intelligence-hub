@@ -1,0 +1,48 @@
+{
+  "id": "databricks",
+  "name_zh": null,
+  "name_en": "Databricks",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "ai_model"
+  ],
+  "description": "資料與 AI 平台供應商，以 Lakehouse、Unity Catalog 和 AI/BI、模型服務及 Agent 開發工具整合企業資料與 AI 工作負載。",
+  "sources": [
+    {
+      "title": "Databricks AI/BI 發表",
+      "url": "https://www.databricks.com/blog/introducing-aibi-intelligent-analytics-real-world-data",
+      "publisher": "Databricks",
+      "published_date": "2024-06-12",
+      "source_type": "official"
+    },
+    {
+      "title": "Mosaic AI 2024 公告",
+      "url": "https://www.databricks.com/blog/mosaic-ai-build-and-deploy-production-quality-compound-ai-systems",
+      "publisher": "Databricks",
+      "published_date": "2024-06-12",
+      "source_type": "official"
+    },
+    {
+      "title": "Agent Bricks 發表",
+      "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-launches-agent-bricks-new-approach-building-ai-agents",
+      "publisher": "Databricks",
+      "published_date": "2025-06-11",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.databricks.com/",
+  "representative_products": [
+    "AI/BI Genie",
+    "Agent Bricks",
+    "Model Serving"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20260113-nextlink-canner-genbi-partnership",
+  "title": "博弘雲端與 Canner 建立 GenBI 策略合作",
+  "event_date": "2026-01-13",
+  "published_date": "2026-01-13",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "nextlink",
+    "canner"
+  ],
+  "product_ids": [
+    "canner-wren-ai"
+  ],
+  "summary": "雙方宣布合作推廣 Wren AI，結合雲端顧問與企業 GenBI 技術，拓展台灣、香港及東南亞市場。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Nextlink 與 Canner 策略合作",
+      "url": "https://www.nextlink.cloud/news/nextlink-technology-partners-with-canner-to-target-genbi-market-across-taiwan-hong-kong-and-southeast-asia/",
+      "publisher": "Nextlink",
+      "published_date": "2026-01-13",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "原廠與區域 SI 的合作有助於擴大交付及技術支援能力。",
+  "relationship_ids": [
+    "nextlink-strategic-partnership-canner"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

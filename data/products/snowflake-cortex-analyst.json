@@ -1,0 +1,31 @@
+{
+  "id": "snowflake-cortex-analyst",
+  "company_id": "snowflake",
+  "name": "Cortex Analyst",
+  "category_ids": [
+    "genbi_text_to_sql"
+  ],
+  "description": "受管理的結構化資料自然語言分析服務。",
+  "features": [
+    "自然語言轉 SQL",
+    "商業語意模型",
+    "REST API"
+  ],
+  "architecture": "以 Snowflake 資料及語意定義約束查詢生成。",
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Cortex Analyst 預覽",
+      "url": "https://docs.snowflake.com/en/release-notes/2024/other/2024-08-14-cortex-analyst",
+      "publisher": "Snowflake",
+      "published_date": "2024-08-14",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://docs.snowflake.com/en/release-notes/2024/other/2024-08-14-cortex-analyst",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

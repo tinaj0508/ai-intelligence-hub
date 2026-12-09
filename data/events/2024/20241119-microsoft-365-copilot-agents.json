@@ -1,0 +1,28 @@
+{
+  "id": "20241119-microsoft-365-copilot-agents",
+  "title": "Microsoft 365 Copilot 公布新 Agent 與 Actions",
+  "event_date": "2024-11-19",
+  "published_date": "2024-11-19",
+  "event_type": "product_update",
+  "company_ids": [
+    "microsoft"
+  ],
+  "product_ids": [
+    "microsoft-365-copilot"
+  ],
+  "summary": "公布面向辦公流程的 Agent 及 Copilot Actions 等能力，涵蓋企業協作情境。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Microsoft 365 Copilot 新代理",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2024/11/19/introducing-copilot-actions-new-agents-and-tools-to-empower-it-teams/",
+      "publisher": "Microsoft",
+      "published_date": "2024-11-19",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "由辦公助理向流程自動化擴展。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

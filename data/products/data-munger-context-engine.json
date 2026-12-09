@@ -1,0 +1,32 @@
+{
+  "id": "data-munger-context-engine",
+  "company_id": "data-munger",
+  "name": "Munger AI Context Engine",
+  "category_ids": [
+    "agentic_ai_platform",
+    "vertical_ai_application"
+  ],
+  "description": "擷取企業知識與操作程序，轉換為可重複執行的工作流程。",
+  "features": [
+    "業務上下文擷取",
+    "流程生成",
+    "企業資料整合"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Enterprise AI Context Engine",
+      "url": "https://datamunger.ai/",
+      "publisher": "Data Munger",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://datamunger.ai/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

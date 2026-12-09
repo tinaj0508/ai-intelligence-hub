@@ -1,0 +1,31 @@
+{
+  "id": "microsoft-365-copilot",
+  "company_id": "microsoft",
+  "name": "Microsoft 365 Copilot",
+  "category_ids": [
+    "ai_agent",
+    "vertical_ai_application"
+  ],
+  "description": "整合 Microsoft 365 工作應用的 AI 助理。",
+  "features": [
+    "文件與會議輔助",
+    "企業工作流程代理"
+  ],
+  "architecture": "與 Microsoft 365 應用及企業資料權限整合。",
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "Microsoft 365 Copilot 新代理",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/blog/2024/11/19/introducing-copilot-actions-new-agents-and-tools-to-empower-it-teams/",
+      "publisher": "Microsoft",
+      "published_date": "2024-11-19",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.microsoft.com/en-us/microsoft-365/blog/2024/11/19/introducing-copilot-actions-new-agents-and-tools-to-empower-it-teams/",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

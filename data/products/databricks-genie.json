@@ -1,0 +1,31 @@
+{
+  "id": "databricks-genie",
+  "company_id": "databricks",
+  "name": "AI/BI Genie",
+  "category_ids": [
+    "genbi_text_to_sql"
+  ],
+  "description": "以企業資料與語意資訊為基礎的對話式商業分析。",
+  "features": [
+    "自然語言資料查詢",
+    "SQL 生成",
+    "視覺化"
+  ],
+  "architecture": "透過 Databricks 平台的資料上下文與多種專責分析 Agent 協作。",
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Databricks AI/BI 發表",
+      "url": "https://www.databricks.com/blog/introducing-aibi-intelligent-analytics-real-world-data",
+      "publisher": "Databricks",
+      "published_date": "2024-06-12",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.databricks.com/blog/introducing-aibi-intelligent-analytics-real-world-data",
+  "model_origin": "undisclosed",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}
