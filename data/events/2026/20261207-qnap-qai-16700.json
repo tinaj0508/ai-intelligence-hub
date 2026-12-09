@@ -1,0 +1,28 @@
+{
+  "id": "20261207-qnap-qai-16700",
+  "title": "威聯通發布 QAI-16700 地端 AI NAS",
+  "event_date": "2026-12-07",
+  "published_date": "2026-12-07",
+  "event_type": "product_launch",
+  "company_ids": [
+    "qnap"
+  ],
+  "product_ids": [
+    "qnap-qai-16700"
+  ],
+  "summary": "推出桌上型 Edge AI NAS，整合 HDD/NVMe SSD 混合儲存、虛擬化及地端 AI 推論引擎。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "QAI-16700 Edge AI NAS 發布",
+      "url": "https://www.qnap.com/en/news/2026/qnap-launches-the-qai-16700-edge-ai-nas-unifying-private-ai-virtualization-and-hybrid-storage-in-one-desktop-system",
+      "publisher": "QNAP",
+      "published_date": "2026-12-07",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "企業私有儲存與地端 AI 運算設備的界線逐漸融合。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

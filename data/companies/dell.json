@@ -1,0 +1,38 @@
+{
+  "id": "dell",
+  "name_zh": "戴爾科技",
+  "name_en": "Dell Technologies",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "ai_storage"
+  ],
+  "description": "企業 IT 設備供應商，以 PowerEdge 伺服器、儲存與 AI Factory 參考架構提供企業 AI 系統。",
+  "website": "https://www.dell.com/",
+  "sources": [
+    {
+      "title": "PowerEdge XE9680",
+      "url": "https://www.dell.com/support/product-details/zh-tw/product/poweredge-XE9680",
+      "publisher": "Dell",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Dell AI Factory GPU worker node",
+      "url": "https://infohub.delltechnologies.com/en-us/l/dell-ai-factory-with-nvidia-and-dell-networking/gpu-worker-node-configuration-26/3/",
+      "publisher": "Dell",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "DELL",
+  "exchange": "NYSE"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "20261116-mitac-sc26-ai-infra",
+  "title": "神雲在 SC26 展出代理式 AI 基礎設施",
+  "event_date": "2026-11-16",
+  "published_date": "2026-11-16",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "mitac-computing",
+    "nvidia"
+  ],
+  "product_ids": [],
+  "summary": "展示從伺服器到機櫃與叢集的 AI 基礎設施，包含 NVIDIA RTX PRO Blackwell Server Edition GPU 的邊緣運算整合。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "神雲於 SC26 展出全棧基礎設施",
+      "url": "https://mitac.com/zh-TW/news_room/detail/SC26",
+      "publisher": "神達",
+      "published_date": "2026-11-16",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "運算產品向 Agentic AI 與邊緣部署延伸。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "20250519-inventec-isaac-manufacturing",
+  "title": "英業達與 NVIDIA、所羅門合作導入 AI 伺服器智慧製造",
+  "event_date": "2025-05-19",
+  "published_date": "2025-05-19",
+  "event_type": "enterprise_adoption",
+  "company_ids": [
+    "inventec",
+    "nvidia",
+    "solomon"
+  ],
+  "product_ids": [],
+  "summary": "英業達公布以 NVIDIA Isaac cuMotion 與所羅門視覺技術整合機器人製造流程的方案。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "英業達、NVIDIA、所羅門智慧製造合作",
+      "url": "https://www.inventec.com/zh-TW/news/78",
+      "publisher": "英業達",
+      "published_date": "2025-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "AI 基礎設施廠商同時將實體 AI 應用於自身生產。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

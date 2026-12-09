@@ -1,0 +1,37 @@
+{
+  "id": "netapp",
+  "name_zh": null,
+  "name_en": "NetApp",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_storage"
+  ],
+  "description": "企業資料基礎設施與儲存管理供應商，提供整合 GPU 伺服器與儲存的 AIPod 方案。",
+  "website": "https://www.netapp.com/",
+  "sources": [
+    {
+      "title": "NetApp AIPod 與 Lenovo 合作",
+      "url": "https://www.netapp.com/newsroom/press-releases/news-rel-20240514-813887/",
+      "publisher": "NetApp",
+      "published_date": "2024-05-14",
+      "source_type": "press_release"
+    },
+    {
+      "title": "NetApp AIPod 支援 NVIDIA AI Data Platform",
+      "url": "https://www.netapp.com/newsroom/press-releases/news-rel-20250518-700517/",
+      "publisher": "NetApp",
+      "published_date": "2025-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "NTAP",
+  "exchange": "NASDAQ"
+}

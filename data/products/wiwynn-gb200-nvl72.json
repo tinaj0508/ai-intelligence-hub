@@ -1,0 +1,31 @@
+{
+  "id": "wiwynn-gb200-nvl72",
+  "company_id": "wiwynn",
+  "name": "GB200 NVL72 機櫃級方案",
+  "category_ids": [
+    "ai_server",
+    "ai_infrastructure"
+  ],
+  "description": "緯穎展示以 NVIDIA GB200 架構為基礎的 AI 運算機櫃。",
+  "features": [
+    "GPU 整櫃",
+    "液冷",
+    "大規模 AI 訓練及推論"
+  ],
+  "architecture": "NVIDIA GB200 NVL72，採機櫃級整合。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "OCP 2024 AI 系統及散熱方案",
+      "url": "https://www.wiwynn.com/news/wiwynn-launches-state-of-the-art-ai-data-center-and-cooling-solutions-at-ocp-global-summit-2024",
+      "publisher": "緯穎",
+      "published_date": "2024-10-14",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.wiwynn.com/news/wiwynn-launches-state-of-the-art-ai-data-center-and-cooling-solutions-at-ocp-global-summit-2024",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

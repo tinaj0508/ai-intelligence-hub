@@ -1,0 +1,29 @@
+{
+  "id": "20250519-netapp-nvidia-data-platform",
+  "title": "NetApp AIPod 布局 NVIDIA AI Data Platform",
+  "event_date": "2025-05-19",
+  "published_date": "2025-05-19",
+  "event_type": "technology_partnership",
+  "company_ids": [
+    "netapp",
+    "nvidia"
+  ],
+  "product_ids": [
+    "netapp-aipod"
+  ],
+  "summary": "NetApp 宣布支援 NVIDIA AI Data Platform 參考設計，以加速企業 Agentic AI 採用。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "NetApp AIPod 支援 NVIDIA AI Data Platform",
+      "url": "https://www.netapp.com/newsroom/press-releases/news-rel-20250518-700517/",
+      "publisher": "NetApp",
+      "published_date": "2025-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "儲存基礎設施向 AI 資料處理與治理延伸。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

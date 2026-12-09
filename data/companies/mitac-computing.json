@@ -1,0 +1,46 @@
+{
+  "id": "mitac-computing",
+  "name_zh": "神雲科技",
+  "name_en": "MiTAC Computing Technology",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新竹市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "ai_server"
+  ],
+  "description": "神達控股旗下伺服器設計製造公司，提供從 GPU 伺服器至整櫃與叢集的系統整合。",
+  "website": "https://www.mitaccomputing.com/",
+  "sources": [
+    {
+      "title": "神雲科技公司介紹與總部",
+      "url": "https://www.mitaccomputing.com/en/company/about_mitac",
+      "publisher": "神雲",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "神雲發表 G4527G6",
+      "url": "https://www.mitac.com/zh-TW/news_room/detail/COMPUTEX_2025_NVIDIA",
+      "publisher": "神達",
+      "published_date": "2025-05-19",
+      "source_type": "press_release"
+    },
+    {
+      "title": "神雲於 SC26 展出全棧基礎設施",
+      "url": "https://mitac.com/zh-TW/news_room/detail/SC26",
+      "publisher": "神達",
+      "published_date": "2026-11-16",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "神雲",
+    "MiTAC Computing"
+  ]
+}

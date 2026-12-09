@@ -1,0 +1,29 @@
+{
+  "id": "20250424-qct-japan-it-week-gb200",
+  "title": "雲達科技在日本 IT Week 展示 GB200 NVL72",
+  "event_date": "2025-04-24",
+  "published_date": "2025-04-24",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "qct",
+    "quanta"
+  ],
+  "product_ids": [
+    "qct-quantagrid-d75b-1u"
+  ],
+  "summary": "報導指出 QCT 在展會展示 18 個 D75B-1U 節點組成的 GB200 NVL72 系統，共整合 72 GPU 與 36 CPU。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "QCT 於 Japan IT Week 展示 GB200 系統",
+      "url": "https://dempa-digital.com/article/654675",
+      "publisher": "電波新聞",
+      "published_date": "2025-04-24",
+      "source_type": "news"
+    }
+  ],
+  "strategic_analysis": "從單機伺服器延伸至機櫃級 AI 基礎設施。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

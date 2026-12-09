@@ -1,0 +1,38 @@
+{
+  "id": "netapp-aipod",
+  "company_id": "netapp",
+  "name": "NetApp AIPod",
+  "category_ids": [
+    "ai_storage",
+    "ai_infrastructure"
+  ],
+  "description": "整合儲存、GPU 伺服器與 AI 軟體的企業 AI 基礎設施。",
+  "features": [
+    "企業資料管理",
+    "GPU 系統整合",
+    "AI 工作負載"
+  ],
+  "architecture": "與 Lenovo ThinkSystem NVIDIA OVX 整合，另布局 NVIDIA AI Data Platform 參考設計。",
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "NetApp AIPod 與 Lenovo 合作",
+      "url": "https://www.netapp.com/newsroom/press-releases/news-rel-20240514-813887/",
+      "publisher": "NetApp",
+      "published_date": "2024-05-14",
+      "source_type": "press_release"
+    },
+    {
+      "title": "NetApp AIPod 支援 NVIDIA AI Data Platform",
+      "url": "https://www.netapp.com/newsroom/press-releases/news-rel-20250518-700517/",
+      "publisher": "NetApp",
+      "published_date": "2025-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.netapp.com/newsroom/press-releases/news-rel-20240514-813887/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

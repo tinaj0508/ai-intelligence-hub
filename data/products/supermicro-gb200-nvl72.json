@@ -1,0 +1,38 @@
+{
+  "id": "supermicro-gb200-nvl72",
+  "company_id": "supermicro",
+  "name": "SRS-GB200-NVL72",
+  "category_ids": [
+    "ai_server",
+    "ai_infrastructure"
+  ],
+  "description": "液冷機櫃級 GB200 NVL72 系統。",
+  "features": [
+    "72 B200 GPU",
+    "36 Grace CPU",
+    "直接液冷"
+  ],
+  "architecture": "提供液對液及液對氣冷卻方案，依機房條件部署。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "Supermicro GB200 NVL72 系統",
+      "url": "https://www.supermicro.com/en/products/rack/srs-gb200-nvl72",
+      "publisher": "Supermicro",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Supermicro AI SuperCluster",
+      "url": "https://www.supermicro.com/en/solutions/ai-supercluster",
+      "publisher": "Supermicro",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.supermicro.com/en/products/rack/srs-gb200-nvl72",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

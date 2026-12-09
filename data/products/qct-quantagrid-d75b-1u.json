@@ -1,0 +1,29 @@
+{
+  "id": "qct-quantagrid-d75b-1u",
+  "company_id": "qct",
+  "name": "QuantaGrid D75B-1U",
+  "category_ids": [
+    "ai_server"
+  ],
+  "description": "QCT GB200 NVL72 整櫃中的液冷運算托盤。",
+  "features": [
+    "GB200 運算托盤",
+    "整櫃部署"
+  ],
+  "architecture": "18 個 D75B-1U 運算節點組合為 72 GPU、36 CPU 的 GB200 NVL72 系統。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "QCT 於 Japan IT Week 展示 GB200 系統",
+      "url": "https://dempa-digital.com/article/654675",
+      "publisher": "電波新聞",
+      "published_date": "2025-04-24",
+      "source_type": "news"
+    }
+  ],
+  "official_url": "https://dempa-digital.com/article/654675",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

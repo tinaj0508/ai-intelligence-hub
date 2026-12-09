@@ -1,0 +1,29 @@
+{
+  "id": "20260616-hpe-agentic-ai",
+  "title": "HPE 公布企業 Agentic AI 安全治理及部署更新",
+  "event_date": "2026-06-16",
+  "published_date": "2026-06-16",
+  "event_type": "product_update",
+  "company_ids": [
+    "hpe",
+    "nvidia"
+  ],
+  "product_ids": [
+    "hpe-private-cloud-ai"
+  ],
+  "summary": "HPE 公布 Private Cloud AI 擴充，包括 Agent 可觀測性、資料智慧與 NVIDIA 工具支援；公告當時預定部分功能第四季提供。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "HPE Agentic AI 公告",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/06/hpe-brings-agentic-ai-into-production-with-nvidia-delivering-security-governance-scale-and-sovereignty.html",
+      "publisher": "HPE",
+      "published_date": "2026-06-16",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "基礎設施商將交付範圍延伸至 Agent 治理與主權需求。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

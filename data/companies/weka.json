@@ -1,0 +1,28 @@
+{
+  "id": "weka",
+  "name_zh": null,
+  "name_en": "WEKA",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_storage"
+  ],
+  "description": "AI 資料與記憶體基礎設施供應商，提供面向高密度 AI 工作負載的 WEKApod 儲存設備。",
+  "website": "https://www.weka.io/",
+  "sources": [
+    {
+      "title": "WEKApod 第三代儲存設備",
+      "url": "https://www.weka.io/news/wekapod-3-densest-ai-storage-memory-system",
+      "publisher": "WEKA",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "20240602-asus-esc-ai-pod",
+  "title": "華碩預告 Computex 2024 ESC AI POD",
+  "event_date": "2024-06-02",
+  "published_date": "2024-06-02",
+  "event_type": "product_launch",
+  "company_ids": [
+    "asus",
+    "nvidia"
+  ],
+  "product_ids": [
+    "asus-ai-pod"
+  ],
+  "summary": "華碩宣布展示採用 GB200 NVL72 的 ESC AI POD 與其他 AI 伺服器，面向生成式 AI 工作負載。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Computex 2024 ESC AI POD",
+      "url": "https://press.asus.com/news/press-releases/asus-presents-esc-ai-pod-nvidia-gb200-nvl72-computex-2024/",
+      "publisher": "華碩",
+      "published_date": "2024-06-02",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "整合 GPU 機櫃與部署服務使品牌商進入企業 AI 系統市場。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

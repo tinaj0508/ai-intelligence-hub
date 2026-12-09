@@ -1,0 +1,45 @@
+{
+  "id": "inventec",
+  "name_zh": "英業達",
+  "name_en": "Inventec",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "士林區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "smart_manufacturing"
+  ],
+  "description": "筆記型電腦與伺服器研發製造商，提供 AI 伺服器與相關智慧製造、熱管理技術。",
+  "website": "https://www.inventec.com/",
+  "sources": [
+    {
+      "title": "英業達企業總部",
+      "url": "https://ame.inventec.com/tw/contact",
+      "publisher": "英業達",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "英業達 2024 伺服器公告與產品",
+      "url": "https://ebg.inventec.com/cn/news/%E6%96%B0%E9%97%BB%E4%B8%8E%E5%85%AC%E5%91%8A/2024",
+      "publisher": "英業達",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "英業達、NVIDIA、所羅門智慧製造合作",
+      "url": "https://www.inventec.com/zh-TW/news/78",
+      "publisher": "英業達",
+      "published_date": "2025-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "2356",
+  "exchange": "TWSE"
+}

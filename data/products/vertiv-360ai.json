@@ -1,0 +1,30 @@
+{
+  "id": "vertiv-360ai",
+  "company_id": "vertiv",
+  "name": "Vertiv 360AI",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "AI 與 HPC 資料中心高密度供電及散熱方案組合。",
+  "features": [
+    "電源",
+    "冷卻",
+    "整合部署"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "Vertiv 360AI 歐洲中東非洲推出",
+      "url": "https://www.vertiv.com/en-emea/about/news-and-events/news-releases/vertiv-unveils-end-to-end-ai-power-and-cooling-solutions-to-simplify-data-center-infrastructure-selection-and-deployment-in-emea/",
+      "publisher": "Vertiv",
+      "published_date": "2024-06-04",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.vertiv.com/en-emea/about/news-and-events/news-releases/vertiv-unveils-end-to-end-ai-power-and-cooling-solutions-to-simplify-data-center-infrastructure-selection-and-deployment-in-emea/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

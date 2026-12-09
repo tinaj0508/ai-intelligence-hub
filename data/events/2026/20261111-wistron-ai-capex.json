@@ -1,0 +1,26 @@
+{
+  "id": "20261111-wistron-ai-capex",
+  "title": "緯創董事會通過 AI 業務相關擴產支出",
+  "event_date": "2026-11-11",
+  "published_date": "2026-11-11",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "wistron"
+  ],
+  "product_ids": [],
+  "summary": "董事會通過臺南及新竹廠區分別新臺幣119億元與9.39億元資本支出，主要用於設備與廠房升級以擴展 AI 相關業務。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "董事會通過第三季財報與重要議案",
+      "url": "https://www.wistron.com/en/Newsroom/2026-11-11",
+      "publisher": "緯創",
+      "published_date": "2026-11-11",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "產能與設備投資顯示 AI 系統交付需要製造資源配套。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

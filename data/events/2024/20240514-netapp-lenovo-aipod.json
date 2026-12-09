@@ -1,0 +1,32 @@
+{
+  "id": "20240514-netapp-lenovo-aipod",
+  "title": "NetApp 與 Lenovo 宣布生成式 AI 整合基礎設施",
+  "event_date": "2024-05-14",
+  "published_date": "2024-05-14",
+  "event_type": "technology_partnership",
+  "company_ids": [
+    "netapp",
+    "lenovo",
+    "nvidia"
+  ],
+  "product_ids": [
+    "netapp-aipod"
+  ],
+  "summary": "NetApp 宣布以 Lenovo ThinkSystem 伺服器與 NVIDIA OVX 整合 AIPod，提供生成式 AI 所需資料與運算基礎設施。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "NetApp AIPod 與 Lenovo 合作",
+      "url": "https://www.netapp.com/newsroom/press-releases/news-rel-20240514-813887/",
+      "publisher": "NetApp",
+      "published_date": "2024-05-14",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "儲存商、伺服器商與加速運算平台共同降低企業整合複雜度。",
+  "relationship_ids": [
+    "netapp-technology-partnership-lenovo"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

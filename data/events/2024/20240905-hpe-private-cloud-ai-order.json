@@ -1,0 +1,29 @@
+{
+  "id": "20240905-hpe-private-cloud-ai-order",
+  "title": "HPE Private Cloud AI 開放訂購",
+  "event_date": "2024-09-05",
+  "published_date": "2024-09-05",
+  "event_type": "product_launch",
+  "company_ids": [
+    "hpe",
+    "nvidia"
+  ],
+  "product_ids": [
+    "hpe-private-cloud-ai"
+  ],
+  "summary": "HPE 宣布 Private Cloud AI 可訂購，並推出簡化 AI 應用部署的方案加速器。",
+  "status": "commercially_available",
+  "sources": [
+    {
+      "title": "HPE Private Cloud AI 開放訂購",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2024/09/hewlett-packard-enterprise-introduces-one-click-deploy-ai-applications-in-hpe-private-cloud-ai.html",
+      "publisher": "HPE",
+      "published_date": "2024-09-05",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "從共同開發轉向可購買的企業交付方案。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

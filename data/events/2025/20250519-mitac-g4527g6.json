@@ -1,0 +1,29 @@
+{
+  "id": "20250519-mitac-g4527g6",
+  "title": "神雲科技預告 Computex 2025 G4527G6",
+  "event_date": "2025-05-19",
+  "published_date": "2025-05-19",
+  "event_type": "product_launch",
+  "company_ids": [
+    "mitac-computing",
+    "nvidia"
+  ],
+  "product_ids": [
+    "mitac-g4527g6"
+  ],
+  "summary": "神雲宣布展示支援 NVIDIA MGX 架構的橫向擴充 AI 伺服器 G4527G6。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "神雲發表 G4527G6",
+      "url": "https://www.mitac.com/zh-TW/news_room/detail/COMPUTEX_2025_NVIDIA",
+      "publisher": "神達",
+      "published_date": "2025-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "模組化平台可縮短不同 GPU 系統的整合工作。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

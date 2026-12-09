@@ -1,0 +1,48 @@
+{
+  "id": "wistron",
+  "name_zh": "緯創資通",
+  "name_en": "Wistron",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "內湖區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "ai_networking"
+  ],
+  "description": "電子產品設計及製造服務商，企業網通業務包括 AI 伺服器、通用伺服器與網路交換器。",
+  "website": "https://www.wistron.com/",
+  "sources": [
+    {
+      "title": "緯創總部及聯絡資訊",
+      "url": "https://www.wistron.com/en/ContactUS",
+      "publisher": "緯創",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Enterprise & Networking",
+      "url": "https://www.wistron.com/en/Product%26Services/Enterprise%26Networking",
+      "publisher": "緯創",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "董事會通過第三季財報與重要議案",
+      "url": "https://www.wistron.com/en/Newsroom/2026-11-11",
+      "publisher": "緯創",
+      "published_date": "2026-11-11",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "3231",
+  "exchange": "TWSE",
+  "aliases": [
+    "緯創"
+  ]
+}

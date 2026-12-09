@@ -1,0 +1,29 @@
+{
+  "id": "inventec-p8000ig6",
+  "company_id": "inventec",
+  "name": "P8000IG6",
+  "category_ids": [
+    "ai_server"
+  ],
+  "description": "面向 AI 運算的 8U GPU 伺服器。",
+  "features": [
+    "Intel Xeon",
+    "NVIDIA HGX"
+  ],
+  "architecture": "8U 機架伺服器採 Intel Xeon 及 NVIDIA HGX GPU 架構。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "英業達 2024 伺服器公告與產品",
+      "url": "https://ebg.inventec.com/cn/news/%E6%96%B0%E9%97%BB%E4%B8%8E%E5%85%AC%E5%91%8A/2024",
+      "publisher": "英業達",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://ebg.inventec.com/cn/news/%E6%96%B0%E9%97%BB%E4%B8%8E%E5%85%AC%E5%91%8A/2024",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

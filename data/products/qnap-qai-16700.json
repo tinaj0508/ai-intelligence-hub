@@ -1,0 +1,32 @@
+{
+  "id": "qnap-qai-16700",
+  "company_id": "qnap",
+  "name": "QAI-16700",
+  "category_ids": [
+    "ai_storage",
+    "edge_ai"
+  ],
+  "description": "桌上型 Edge AI NAS，整合地端 AI 推論、虛擬化與混合儲存。",
+  "features": [
+    "HDD/NVMe SSD 混合儲存",
+    "虛擬化",
+    "本地推論引擎"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance",
+    "edge"
+  ],
+  "sources": [
+    {
+      "title": "QAI-16700 Edge AI NAS 發布",
+      "url": "https://www.qnap.com/en/news/2026/qnap-launches-the-qai-16700-edge-ai-nas-unifying-private-ai-virtualization-and-hybrid-storage-in-one-desktop-system",
+      "publisher": "QNAP",
+      "published_date": "2026-12-07",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.qnap.com/en/news/2026/qnap-launches-the-qai-16700-edge-ai-nas-unifying-private-ai-virtualization-and-hybrid-storage-in-one-desktop-system",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

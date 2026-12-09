@@ -1,0 +1,28 @@
+{
+  "id": "20240604-vertiv-360ai-emea",
+  "title": "Vertiv 於 EMEA 推出 360AI 基礎設施組合",
+  "event_date": "2024-06-04",
+  "published_date": "2024-06-04",
+  "event_type": "product_launch",
+  "company_ids": [
+    "vertiv"
+  ],
+  "product_ids": [
+    "vertiv-360ai"
+  ],
+  "summary": "宣布在歐洲、中東及非洲市場推出面向 AI 與 HPC 的高密度電力和冷卻基礎設施組合。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Vertiv 360AI 歐洲中東非洲推出",
+      "url": "https://www.vertiv.com/en-emea/about/news-and-events/news-releases/vertiv-unveils-end-to-end-ai-power-and-cooling-solutions-to-simplify-data-center-infrastructure-selection-and-deployment-in-emea/",
+      "publisher": "Vertiv",
+      "published_date": "2024-06-04",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "AI 系統升級帶來電力、散熱與機房改造需求。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

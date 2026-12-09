@@ -1,0 +1,31 @@
+{
+  "id": "20240618-hpe-nvidia-private-cloud-ai",
+  "title": "HPE 與 NVIDIA 宣布共同開發 Private Cloud AI",
+  "event_date": "2024-06-18",
+  "published_date": "2024-06-18",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "hpe",
+    "nvidia"
+  ],
+  "product_ids": [
+    "hpe-private-cloud-ai"
+  ],
+  "summary": "宣布 NVIDIA AI Computing by HPE 產品組合與聯合市場策略，核心產品 Private Cloud AI 結合雙方運算、網路、儲存及軟體。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "HPE 與 NVIDIA 宣布共同開發 AI 產品組合",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2024/06/hewlett-packard-enterprise-and-nvidia-announce-nvidia-ai-computing-by-hpe-to-accelerate-generative-ai-industrial-revolution.html",
+      "publisher": "HPE",
+      "published_date": "2024-06-18",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "以整合式私有雲方案降低企業 AI 採用的系統整合門檻。",
+  "relationship_ids": [
+    "hpe-strategic-partnership-nvidia"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "mitac-g4527g6",
+  "company_id": "mitac-computing",
+  "name": "G4527G6",
+  "category_ids": [
+    "ai_server"
+  ],
+  "description": "支援 NVIDIA MGX 架構的橫向擴充 AI 伺服器。",
+  "features": [
+    "GPU 加速",
+    "MGX 模組化架構"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "神雲發表 G4527G6",
+      "url": "https://www.mitac.com/zh-TW/news_room/detail/COMPUTEX_2025_NVIDIA",
+      "publisher": "神達",
+      "published_date": "2025-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.mitac.com/zh-TW/news_room/detail/COMPUTEX_2025_NVIDIA",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

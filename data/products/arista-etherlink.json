@@ -1,0 +1,30 @@
+{
+  "id": "arista-etherlink",
+  "company_id": "arista",
+  "name": "Etherlink",
+  "category_ids": [
+    "ai_networking"
+  ],
+  "description": "針對 AI 訓練及推論的乙太網路平台。",
+  "features": [
+    "AI Fabric",
+    "Ethernet",
+    "UEC 標準支援"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "Arista Etherlink AI 網路平台公告",
+      "url": "https://www.arista.com/jp/company/news/press-release/19493-pr-20240605",
+      "publisher": "Arista",
+      "published_date": "2024-06-05",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.arista.com/jp/company/news/press-release/19493-pr-20240605",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

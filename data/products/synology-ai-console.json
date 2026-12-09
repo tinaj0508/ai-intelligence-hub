@@ -1,0 +1,38 @@
+{
+  "id": "synology-ai-console",
+  "company_id": "synology",
+  "name": "Synology AI Console",
+  "category_ids": [
+    "ai_governance",
+    "ai_gateway"
+  ],
+  "description": "群暉私有雲協作環境的集中 AI 管理工具。",
+  "features": [
+    "AI 功能管理",
+    "協作軟體整合",
+    "資料保護與治理"
+  ],
+  "architecture": null,
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "Synology AI Console 技術規格",
+      "url": "https://www.synology.com/zh-tw/dsm/7.4/software_spec/ai_console",
+      "publisher": "群暉",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Synology Office Suite AI 更新",
+      "url": "https://www.synology.com/en-global/company/news/article/office_AI_console/company/company/company/company/company/company/news",
+      "publisher": "群暉",
+      "published_date": "2025-08-19",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.synology.com/zh-tw/dsm/7.4/software_spec/ai_console",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

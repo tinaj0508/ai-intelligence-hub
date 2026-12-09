@@ -1,0 +1,30 @@
+{
+  "id": "20241014-wiwynn-ocp-gb200",
+  "title": "緯穎與緯創預告 OCP 2024 AI 機櫃及液冷展示",
+  "event_date": "2024-10-14",
+  "published_date": "2024-10-14",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "wiwynn",
+    "wistron",
+    "nvidia"
+  ],
+  "product_ids": [
+    "wiwynn-gb200-nvl72"
+  ],
+  "summary": "緯穎公布與緯創合作展示的 AI 資料中心方案，包括 GB200 NVL72 機櫃級系統與液冷技術。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "OCP 2024 AI 系統及散熱方案",
+      "url": "https://www.wiwynn.com/news/wiwynn-launches-state-of-the-art-ai-data-center-and-cooling-solutions-at-ocp-global-summit-2024",
+      "publisher": "緯穎",
+      "published_date": "2024-10-14",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "共同設計與整櫃交付能力是資料中心系統商的重要差異。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

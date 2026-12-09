@@ -1,0 +1,41 @@
+{
+  "id": "lenovo",
+  "name_zh": "聯想",
+  "name_en": "Lenovo Group",
+  "headquarters": {
+    "country_code": "CN",
+    "admin_area": "北京市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "electronics_components"
+  ],
+  "description": "電腦與企業基礎設施供應商，具有北京及美國北卡羅來納州雙總部；現有資料模型僅能標註其中一處。",
+  "website": "https://www.lenovo.com/",
+  "sources": [
+    {
+      "title": "Lenovo 雙總部資訊",
+      "url": "https://www.lenovo.com/hk/en/about/locations/",
+      "publisher": "Lenovo",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "ThinkSystem SR780a V3",
+      "url": "https://pubs.lenovo.com/sr780a-v3/zh-TW/",
+      "publisher": "Lenovo",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "0992",
+  "exchange": "HKEX",
+  "aliases": [
+    "Lenovo"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "qnap",
+  "name_zh": "威聯通科技",
+  "name_en": "QNAP Systems",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "汐止區",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_storage",
+    "ai_server"
+  ],
+  "description": "NAS、網路及資料保護解決方案商，推出整合地端推論、虛擬化及混合儲存的 Edge AI NAS。",
+  "website": "https://www.qnap.com/",
+  "sources": [
+    {
+      "title": "威聯通總部",
+      "url": "https://www.qnap.com/en-in/contact-us/",
+      "publisher": "QNAP",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "QAI-16700 Edge AI NAS 發布",
+      "url": "https://www.qnap.com/en/news/2026/qnap-launches-the-qai-16700-edge-ai-nas-unifying-private-ai-virtualization-and-hybrid-storage-in-one-desktop-system",
+      "publisher": "QNAP",
+      "published_date": "2026-12-07",
+      "source_type": "press_release"
+    },
+    {
+      "title": "AI Service Center Beta 發布",
+      "url": "https://www.qnap.com/en/news/con_show.php?cid=1336",
+      "publisher": "QNAP",
+      "published_date": "2026-10-21",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "威聯通",
+    "QNAP"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cisco",
+  "name_zh": "思科",
+  "name_en": "Cisco Systems",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_networking",
+    "ai_server"
+  ],
+  "description": "網路、資安與資料中心基礎設施供應商，透過 Nexus HyperFabric 結合 AI 網路、運算及儲存。",
+  "website": "https://www.cisco.com/",
+  "sources": [
+    {
+      "title": "Cisco Nexus HyperFabric AI Clusters 公告",
+      "url": "https://investor.cisco.com/news/news-details/2024/Cisco-Reveals-Nexus-HyperFabric-AI-Clusters-A-New-Simplified-Data-Center-Infrastructure-Solution-with-NVIDIA-for-Generative-AI/default.aspx",
+      "publisher": "Cisco",
+      "published_date": "2024-06-04",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Cisco Hyperfabric AI 與 VAST 整合說明",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/data-center-networking/nexus-hyperfabric/nexus-hyperfabric-ai-faq.html",
+      "publisher": "Cisco",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "CSCO",
+  "exchange": "NASDAQ",
+  "aliases": [
+    "Cisco"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hpe-strategic-partnership-nvidia",
+  "source_company_id": "hpe",
+  "target_company_id": "nvidia",
+  "relationship_type": "strategic_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20240618-hpe-nvidia-private-cloud-ai"
+  ],
+  "product_ids": [
+    "hpe-private-cloud-ai"
+  ],
+  "description": "共同開發企業 AI 方案及聯合市場策略。",
+  "sources": [
+    {
+      "title": "HPE 與 NVIDIA 宣布共同開發 AI 產品組合",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2024/06/hewlett-packard-enterprise-and-nvidia-announce-nvidia-ai-computing-by-hpe-to-accelerate-generative-ai-industrial-revolution.html",
+      "publisher": "HPE",
+      "published_date": "2024-06-18",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

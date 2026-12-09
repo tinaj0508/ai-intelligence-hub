@@ -1,0 +1,31 @@
+{
+  "id": "weka-wekapod",
+  "company_id": "weka",
+  "name": "WEKApod",
+  "category_ids": [
+    "ai_storage",
+    "ai_infrastructure"
+  ],
+  "description": "高密度 AI 儲存設備系列。",
+  "features": [
+    "Nitro",
+    "Prime",
+    "Prime Max"
+  ],
+  "architecture": "第三代採特製機箱，提供不同效能與容量配置。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "WEKApod 第三代儲存設備",
+      "url": "https://www.weka.io/news/wekapod-3-densest-ai-storage-memory-system",
+      "publisher": "WEKA",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.weka.io/news/wekapod-3-densest-ai-storage-memory-system",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

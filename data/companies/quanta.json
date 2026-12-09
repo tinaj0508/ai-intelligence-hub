@@ -1,0 +1,47 @@
+{
+  "id": "quanta",
+  "name_zh": "廣達電腦",
+  "name_en": "Quanta Computer",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "桃園市",
+    "city": "龜山區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server"
+  ],
+  "description": "電子製造與 ODM 集團，透過全資子公司雲達科技提供雲端資料中心與 AI 伺服器整合方案。",
+  "website": "https://www.quantatw.com/",
+  "sources": [
+    {
+      "title": "廣達全球營運總部",
+      "url": "https://www.quantatw.com/Quanta/chinese/service/serviceinfo.aspx",
+      "publisher": "廣達",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "廣達介紹雲達科技及全資子公司關係",
+      "url": "https://www.quantatw.com/Quanta/chinese/allnews/allnews_open.aspx?CASENO=NEWS002024",
+      "publisher": "廣達",
+      "published_date": "2017-07-12",
+      "source_type": "official"
+    },
+    {
+      "title": "QCT 於 Japan IT Week 展示 GB200 系統",
+      "url": "https://dempa-digital.com/article/654675",
+      "publisher": "電波新聞",
+      "published_date": "2025-04-24",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "2382",
+  "exchange": "TWSE",
+  "aliases": [
+    "廣達"
+  ]
+}

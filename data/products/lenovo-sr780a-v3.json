@@ -1,0 +1,30 @@
+{
+  "id": "lenovo-sr780a-v3",
+  "company_id": "lenovo",
+  "name": "ThinkSystem SR780a V3",
+  "category_ids": [
+    "ai_server"
+  ],
+  "description": "5U 液冷 GPU 伺服器，面向 AI 與 HPC。",
+  "features": [
+    "雙 Intel Xeon",
+    "八個高效能 GPU",
+    "液冷"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "ThinkSystem SR780a V3",
+      "url": "https://pubs.lenovo.com/sr780a-v3/zh-TW/",
+      "publisher": "Lenovo",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://pubs.lenovo.com/sr780a-v3/zh-TW/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

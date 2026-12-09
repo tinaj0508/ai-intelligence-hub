@@ -1,0 +1,28 @@
+{
+  "id": "20261021-qnap-ai-service-center-beta",
+  "title": "威聯通發布 AI Service Center Beta",
+  "event_date": "2026-10-21",
+  "published_date": "2026-10-21",
+  "event_type": "product_launch",
+  "company_ids": [
+    "qnap"
+  ],
+  "product_ids": [
+    "qnap-ai-service-center"
+  ],
+  "summary": "威聯通公布 NAS 專用的 AI 模型管理平台 Beta，集中管理本地與雲端模型。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "AI Service Center Beta 發布",
+      "url": "https://www.qnap.com/en/news/con_show.php?cid=1336",
+      "publisher": "QNAP",
+      "published_date": "2026-10-21",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "儲存設備由資料管理延伸至 AI 模型管理。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "supermicro",
+  "name_zh": "美超微",
+  "name_en": "Super Micro Computer",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "ai_cooling_infra"
+  ],
+  "description": "伺服器及資料中心整機供應商，提供高密度 GPU 伺服器、整櫃液冷與 AI 叢集交付。",
+  "website": "https://www.supermicro.com/",
+  "sources": [
+    {
+      "title": "Supermicro GB200 NVL72 系統",
+      "url": "https://www.supermicro.com/en/products/rack/srs-gb200-nvl72",
+      "publisher": "Supermicro",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Supermicro AI SuperCluster",
+      "url": "https://www.supermicro.com/en/solutions/ai-supercluster",
+      "publisher": "Supermicro",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "SMCI",
+  "exchange": "NASDAQ",
+  "aliases": [
+    "Supermicro"
+  ]
+}

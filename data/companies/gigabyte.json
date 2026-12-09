@@ -1,0 +1,48 @@
+{
+  "id": "gigabyte",
+  "name_zh": "技嘉科技",
+  "name_en": "GIGABYTE Technology",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "新店區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "electronics_components"
+  ],
+  "description": "電腦硬體及企業運算品牌，透過集團伺服器業務提供 GPU 系統、液冷與 GIGAPOD 整合叢集。",
+  "website": "https://www.gigabyte.com/",
+  "sources": [
+    {
+      "title": "技嘉總公司",
+      "url": "https://www.gigabyte.com/tw/Contact",
+      "publisher": "技嘉",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "GIGAPOD 叢集方案",
+      "url": "https://www.gigabyte.com/tw/Solutions/gigapod",
+      "publisher": "技嘉",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "COMPUTEX 2025 AI 基礎設施預告",
+      "url": "https://www.gigabyte.com/tw/press/news/2283",
+      "publisher": "技嘉",
+      "published_date": "2025-05-14",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "2376",
+  "exchange": "TWSE",
+  "aliases": [
+    "技嘉"
+  ]
+}

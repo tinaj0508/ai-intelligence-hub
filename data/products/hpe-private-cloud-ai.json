@@ -1,0 +1,46 @@
+{
+  "id": "hpe-private-cloud-ai",
+  "company_id": "hpe",
+  "name": "HPE Private Cloud AI",
+  "category_ids": [
+    "ai_infrastructure",
+    "agentic_ai_platform"
+  ],
+  "description": "與 NVIDIA 共同開發的企業 AI 私有雲整合方案。",
+  "features": [
+    "整合運算、網路、儲存",
+    "AI 軟體環境",
+    "應用部署"
+  ],
+  "architecture": "NVIDIA AI 技術堆疊結合 HPE GreenLake、運算與資料基礎設施。",
+  "deployment": [
+    "on_premise",
+    "hybrid"
+  ],
+  "sources": [
+    {
+      "title": "HPE 與 NVIDIA 宣布共同開發 AI 產品組合",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2024/06/hewlett-packard-enterprise-and-nvidia-announce-nvidia-ai-computing-by-hpe-to-accelerate-generative-ai-industrial-revolution.html",
+      "publisher": "HPE",
+      "published_date": "2024-06-18",
+      "source_type": "press_release"
+    },
+    {
+      "title": "HPE Private Cloud AI 開放訂購",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2024/09/hewlett-packard-enterprise-introduces-one-click-deploy-ai-applications-in-hpe-private-cloud-ai.html",
+      "publisher": "HPE",
+      "published_date": "2024-09-05",
+      "source_type": "press_release"
+    },
+    {
+      "title": "HPE Agentic AI 公告",
+      "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/06/hpe-brings-agentic-ai-into-production-with-nvidia-delivering-security-governance-scale-and-sovereignty.html",
+      "publisher": "HPE",
+      "published_date": "2026-06-16",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.hpe.com/us/en/newsroom/press-release/2024/06/hewlett-packard-enterprise-and-nvidia-announce-nvidia-ai-computing-by-hpe-to-accelerate-generative-ai-industrial-revolution.html",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

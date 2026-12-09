@@ -1,0 +1,41 @@
+{
+  "id": "qct",
+  "name_zh": "雲達科技",
+  "name_en": "Quanta Cloud Technology",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "桃園市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "ai_server",
+    "ai_storage",
+    "ai_networking"
+  ],
+  "description": "廣達全資子公司，提供伺服器、儲存、網通與資料中心整合設備，AI 產品涵蓋 GPU 伺服器及整櫃系統。",
+  "website": "https://www.qct.io/",
+  "sources": [
+    {
+      "title": "廣達介紹雲達科技及全資子公司關係",
+      "url": "https://www.quantatw.com/Quanta/chinese/allnews/allnews_open.aspx?CASENO=NEWS002024",
+      "publisher": "廣達",
+      "published_date": "2017-07-12",
+      "source_type": "official"
+    },
+    {
+      "title": "QCT 於 Japan IT Week 展示 GB200 系統",
+      "url": "https://dempa-digital.com/article/654675",
+      "publisher": "電波新聞",
+      "published_date": "2025-04-24",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "aliases": [
+    "QCT",
+    "雲達"
+  ]
+}

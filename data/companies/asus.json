@@ -1,0 +1,48 @@
+{
+  "id": "asus",
+  "name_zh": "華碩",
+  "name_en": "ASUSTeK Computer",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "北投區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "electronics_components"
+  ],
+  "description": "電腦與企業運算設備品牌，提供 AI GPU 伺服器、工作站、整櫃方案與叢集整合。",
+  "website": "https://www.asus.com/",
+  "sources": [
+    {
+      "title": "華碩公司總部",
+      "url": "https://www.asus.com/EVENT/Investor/C/about_profile",
+      "publisher": "華碩",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Computex 2024 ESC AI POD",
+      "url": "https://press.asus.com/news/press-releases/asus-presents-esc-ai-pod-nvidia-gb200-nvl72-computex-2024/",
+      "publisher": "華碩",
+      "published_date": "2024-06-02",
+      "source_type": "press_release"
+    },
+    {
+      "title": "ESC NM2N721-E1",
+      "url": "https://servers.asus.com/tw/products/detail/overview/esc-nm2n721-e1",
+      "publisher": "華碩",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "2357",
+  "exchange": "TWSE",
+  "aliases": [
+    "ASUS"
+  ]
+}

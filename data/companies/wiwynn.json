@@ -1,0 +1,48 @@
+{
+  "id": "wiwynn",
+  "name_zh": "緯穎科技",
+  "name_en": "Wiwynn",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "汐止區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "ai_cooling_infra"
+  ],
+  "description": "面向大型雲端資料中心的 IT 基礎設施設計與交付商，提供機櫃級 AI 運算、液冷與儲存整合。",
+  "website": "https://www.wiwynn.com/",
+  "sources": [
+    {
+      "title": "緯穎總部",
+      "url": "https://www.wiwynn.com/contact-us",
+      "publisher": "緯穎",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "OCP 2024 AI 系統及散熱方案",
+      "url": "https://www.wiwynn.com/news/wiwynn-launches-state-of-the-art-ai-data-center-and-cooling-solutions-at-ocp-global-summit-2024",
+      "publisher": "緯穎",
+      "published_date": "2024-10-14",
+      "source_type": "press_release"
+    },
+    {
+      "title": "COMPUTEX 2026 AI 機櫃與電力整合",
+      "url": "https://www.wiwynn.com/zh/events/computex",
+      "publisher": "緯穎",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "6669",
+  "exchange": "TWSE",
+  "aliases": [
+    "緯穎"
+  ]
+}

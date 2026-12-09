@@ -1,0 +1,25 @@
+{
+  "id": "netapp-technology-partnership-lenovo",
+  "source_company_id": "netapp",
+  "target_company_id": "lenovo",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20240514-netapp-lenovo-aipod"
+  ],
+  "product_ids": [
+    "netapp-aipod"
+  ],
+  "description": "整合 AIPod 與 ThinkSystem NVIDIA OVX 伺服器。",
+  "sources": [
+    {
+      "title": "NetApp AIPod 與 Lenovo 合作",
+      "url": "https://www.netapp.com/newsroom/press-releases/news-rel-20240514-813887/",
+      "publisher": "NetApp",
+      "published_date": "2024-05-14",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}
