@@ -1,0 +1,29 @@
+{
+  "id": "coolit-chx3000",
+  "company_id": "coolit",
+  "name": "CHx 3000",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "3MW 級液對液 CDU，針對高密度下一代 AI 叢集。",
+  "features": [
+    "3MW 冷卻能力",
+    "冷卻液監控"
+  ],
+  "architecture": "適用機列或機房集中式液冷系統。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "CoolIT CHx3000",
+      "url": "https://www.coolitsystems.com/cdu-product/chx3000/",
+      "publisher": "CoolIT Systems",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.coolitsystems.com/cdu-product/chx3000/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

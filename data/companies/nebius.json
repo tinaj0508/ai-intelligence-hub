@@ -1,0 +1,37 @@
+{
+  "id": "nebius",
+  "name_zh": null,
+  "name_en": "Nebius Group",
+  "headquarters": {
+    "country_code": "NL",
+    "admin_area": "North Holland",
+    "city": "Amsterdam",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "總部位於阿姆斯特丹的 AI 基礎設施集團，提供 GPU 雲端、模型推論及 AI 工程服務。",
+  "sources": [
+    {
+      "title": "Nebius 公司介紹",
+      "url": "https://nebius.com/about",
+      "publisher": "Nebius",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "自助式 HGX B200 算力上線",
+      "url": "https://nebius.com/blog/posts/introducing-self-service-nvidia-blackwell-gpus",
+      "publisher": "Nebius",
+      "published_date": "2025-08-12",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "NBIS",
+  "exchange": "NASDAQ",
+  "website": "https://nebius.com/"
+}

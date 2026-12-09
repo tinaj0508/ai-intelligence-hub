@@ -1,0 +1,37 @@
+{
+  "id": "pegatron",
+  "name_zh": "和碩",
+  "name_en": "PEGATRON Corporation",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server"
+  ],
+  "description": "電子設備研發製造商，提供 GPU 伺服器與 PEGA POD 整櫃系統。",
+  "sources": [
+    {
+      "title": "RA4801-72N1 整櫃產品",
+      "url": "https://svr.pegatroncorp.com/products/pega-pod-rack-level/nvidia-blackwell/ra4801-72n1",
+      "publisher": "和碩",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AI GPU Server 產品線",
+      "url": "https://svr.pegatroncorp.com/products/server/ai-gpu-server",
+      "publisher": "和碩",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "4938",
+  "exchange": "TWSE",
+  "website": "https://www.pegatroncorp.com/"
+}

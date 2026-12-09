@@ -1,0 +1,28 @@
+{
+  "id": "submer",
+  "name_zh": null,
+  "name_en": "Submer",
+  "headquarters": {
+    "country_code": "ES",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "資料中心浸沒式冷卻及直接液冷設備供應商，面向高密度運算。",
+  "sources": [
+    {
+      "title": "Submer 浸沒式冷卻",
+      "url": "https://submer.com/immersion-cooling/",
+      "publisher": "Submer",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://submer.com/"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "eaton-800vdc",
+  "company_id": "eaton",
+  "name": "800 VDC Power Architecture",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "面向 AI 資料中心的高壓直流供電架構。",
+  "features": [
+    "800 VDC 配電",
+    "減少電力轉換階段"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "AI 資料中心 800VDC 電力架構",
+      "url": "https://www.eaton.com/us/en-us/markets/data-centers/impact-of-ai-data-center-infrastructure/managing-ai-power-requirements.html",
+      "publisher": "Eaton",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.eaton.com/us/en-us/markets/data-centers/impact-of-ai-data-center-infrastructure/managing-ai-power-requirements.html",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "lambda",
+  "name_zh": null,
+  "name_en": "Lambda",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "telecom_cloud",
+    "ai_server"
+  ],
+  "description": "AI 雲端算力及系統供應商，提供按需 GPU、長期保留叢集及 AI 基礎設施。",
+  "sources": [
+    {
+      "title": "Lambda 公布 Blackwell 部署計畫",
+      "url": "https://lambda.ai/blog/lambda-among-first-nvidia-cloud-partners-to-deploy-nvidia-blackwell-based-gpus",
+      "publisher": "Lambda",
+      "published_date": "2024-03-18",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Lambda AI Cloud",
+      "url": "https://lambda.ai/cloud",
+      "publisher": "Lambda",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://lambda.ai/"
+}

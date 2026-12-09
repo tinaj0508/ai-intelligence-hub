@@ -1,0 +1,38 @@
+{
+  "id": "chenbro",
+  "name_zh": "勤誠興業",
+  "name_en": "Chenbro Micom",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "新莊區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server",
+    "ai_cooling_infra"
+  ],
+  "description": "伺服器機構設計與製造商，延伸至液冷伺服器機殼及整機櫃機構。",
+  "sources": [
+    {
+      "title": "勤誠企業總部",
+      "url": "https://www.chenbro.com/zh-TW/contact-us",
+      "publisher": "勤誠",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "勤誠 OCP 2026 整機櫃與機殼方案",
+      "url": "https://www.chenbro.com/zh-TW/news/release/6addbfd046f71de61a0dff69",
+      "publisher": "勤誠",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "8210",
+  "exchange": "TWSE",
+  "website": "https://www.chenbro.com/"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "coolit",
+  "name_zh": null,
+  "name_en": "CoolIT Systems",
+  "headquarters": {
+    "country_code": "CA",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "AI 與 HPC 直接液冷系統供應商，提供冷卻分配單元及冷卻迴路。",
+  "sources": [
+    {
+      "title": "CoolIT 公司介紹",
+      "url": "https://www.coolitsystems.com/about/coolit-overview/",
+      "publisher": "CoolIT Systems",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "CoolIT AHx180",
+      "url": "https://www.coolitsystems.com/cdu-product/ahx180/",
+      "publisher": "CoolIT Systems",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "CoolIT CHx3000",
+      "url": "https://www.coolitsystems.com/cdu-product/chx3000/",
+      "publisher": "CoolIT Systems",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.coolitsystems.com/"
+}

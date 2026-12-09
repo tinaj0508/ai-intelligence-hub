@@ -1,0 +1,36 @@
+{
+  "id": "coreweave-gb200-cloud",
+  "company_id": "coreweave",
+  "name": "GB200 NVL72 Cloud Instances",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "透過 CoreWeave 雲端服務提供 GB200 NVL72 機櫃級 GPU 算力。",
+  "features": [
+    "GPU 叢集",
+    "模型訓練與部署"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "CoreWeave GB200 執行個體",
+      "url": "https://coreweave.com/news/coreweave-first-cloud-provider-to-announce-general-availability-of-nvidia-gb200-nvl72-instances",
+      "publisher": "CoreWeave",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "CoreWeave GB200 NVL72 客戶上線",
+      "url": "https://www.coreweave.com/news/coreweave-launches-nvidia-gb200-grace-blackwell-systems-at-scale",
+      "publisher": "CoreWeave",
+      "published_date": "2025-04-15",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://coreweave.com/news/coreweave-first-cloud-provider-to-announce-general-availability-of-nvidia-gb200-nvl72-instances",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

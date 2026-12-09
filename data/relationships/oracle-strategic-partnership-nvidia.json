@@ -1,0 +1,25 @@
+{
+  "id": "oracle-strategic-partnership-nvidia",
+  "source_company_id": "oracle",
+  "target_company_id": "nvidia",
+  "relationship_type": "strategic_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20261027-oracle-nvidia-rubin-expansion"
+  ],
+  "product_ids": [
+    "oracle-oci-supercluster"
+  ],
+  "description": "規劃擴展 OCI Vera Rubin 算力叢集。",
+  "sources": [
+    {
+      "title": "OCI 與 NVIDIA 擴展 Vera Rubin 計畫",
+      "url": "https://www.oracle.com/apac/news/announcement/ai-world-nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-2026-10-27/",
+      "publisher": "Oracle",
+      "published_date": "2026-10-27",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

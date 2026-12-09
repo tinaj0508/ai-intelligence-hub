@@ -1,0 +1,29 @@
+{
+  "id": "20250415-coreweave-gb200-customer-launch",
+  "title": "CoreWeave 宣布首批客戶使用 GB200 NVL72 算力",
+  "event_date": "2025-04-15",
+  "published_date": "2025-04-15",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "coreweave",
+    "nvidia"
+  ],
+  "product_ids": [
+    "coreweave-gb200-cloud"
+  ],
+  "summary": "CoreWeave 公布 Cohere、IBM 與 Mistral AI 為首批使用其 GB200 NVL72 機櫃級 GPU 系統與雲端服務的客戶。",
+  "status": "commercially_available",
+  "sources": [
+    {
+      "title": "CoreWeave GB200 NVL72 客戶上線",
+      "url": "https://www.coreweave.com/news/coreweave-launches-nvidia-gb200-grace-blackwell-systems-at-scale",
+      "publisher": "CoreWeave",
+      "published_date": "2025-04-15",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "雲端服務商可將整櫃硬體轉換為可租用的 AI 運算能力。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

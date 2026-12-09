@@ -1,0 +1,30 @@
+{
+  "id": "google-ai-hypercomputer",
+  "company_id": "google",
+  "name": "AI Hypercomputer",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "Google Cloud 整合 GPU 叢集、網路、儲存及調度的 AI 基礎設施。",
+  "features": [
+    "A3/A4/A4X 等 GPU 機型",
+    "GKE 叢集",
+    "大型模型工作負載"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Google AI Hypercomputer 叢集策略",
+      "url": "https://docs.cloud.google.com/ai-hypercomputer/docs/choose-strategy",
+      "publisher": "Google Cloud",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://docs.cloud.google.com/ai-hypercomputer/docs/choose-strategy",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

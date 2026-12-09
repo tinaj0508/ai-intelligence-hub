@@ -1,0 +1,44 @@
+{
+  "id": "schneider-ai-reference-designs",
+  "company_id": "schneider-electric",
+  "name": "AI Factory Reference Designs",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "面向新建及既有機房改造的 AI 資料中心參考設計。",
+  "features": [
+    "供配電規劃",
+    "液冷系統",
+    "機櫃及控制整合"
+  ],
+  "architecture": "依 NVIDIA 等加速運算機櫃提供機房級設計。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "AI Factory Reference Designs",
+      "url": "https://www.se.com/us/en/work/solutions/ai-factory/reference-designs/",
+      "publisher": "Schneider Electric",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Schneider Electric 與 NVIDIA 合作",
+      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-collaborates-with-nvidia-on-designs-for-ai-data-centers-65f79837d71f94a78209bfaa/",
+      "publisher": "Schneider Electric",
+      "published_date": "2024-03-18",
+      "source_type": "press_release"
+    },
+    {
+      "title": "液冷 AI 叢集參考設計及 Galaxy VXL UPS",
+      "url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-announces-new-solutions-to-address-the-energy-and-sustainability-challenges-spurred-by-ai-674f09f25ad2a1e7eb07b6f3/",
+      "publisher": "Schneider Electric",
+      "published_date": "2024-12-04",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.se.com/us/en/work/solutions/ai-factory/reference-designs/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

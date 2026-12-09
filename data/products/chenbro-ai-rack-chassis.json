@@ -1,0 +1,29 @@
+{
+  "id": "chenbro-ai-rack-chassis",
+  "company_id": "chenbro",
+  "name": "AI Rack and Liquid-Cooled Server Chassis",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "為高密度 AI 伺服器提供機櫃及液冷機殼的機構方案。",
+  "features": [
+    "NVIDIA MGX 整機櫃機構",
+    "6U 液冷 PCIe 機殼"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "勤誠 OCP 2026 整機櫃與機殼方案",
+      "url": "https://www.chenbro.com/zh-TW/news/release/6addbfd046f71de61a0dff69",
+      "publisher": "勤誠",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.chenbro.com/zh-TW/news/release/6addbfd046f71de61a0dff69",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

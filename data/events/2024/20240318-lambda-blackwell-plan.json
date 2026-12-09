@@ -1,0 +1,29 @@
+{
+  "id": "20240318-lambda-blackwell-plan",
+  "title": "Lambda 公布 Blackwell GPU 雲端部署規劃",
+  "event_date": "2024-03-18",
+  "published_date": "2024-03-18",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "lambda",
+    "nvidia"
+  ],
+  "product_ids": [
+    "lambda-gpu-cloud"
+  ],
+  "summary": "Lambda 宣布規劃提供 Blackwell GPU 的按需及保留雲端算力，並於 AI 資料中心部署相應系統。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Lambda 公布 Blackwell 部署計畫",
+      "url": "https://lambda.ai/blog/lambda-among-first-nvidia-cloud-partners-to-deploy-nvidia-blackwell-based-gpus",
+      "publisher": "Lambda",
+      "published_date": "2024-03-18",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "按需租賃與保留契約滿足不同規模的模型訓練需求。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "gmi-cloud",
+  "name_zh": null,
+  "name_en": "GMI Cloud",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "California",
+    "city": "Mountain View",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "AI 原生算力服務商，提供專屬 GPU、叢集與推論服務。",
+  "sources": [
+    {
+      "title": "GMI Cloud Mountain View 總部",
+      "url": "https://www.gmicloud.ai/ja/blog/gmi-clouds-new-mountain-view-hq-is-open-for-business-and-pizza-nights",
+      "publisher": "GMI Cloud",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "GMI 專屬 GPU 基礎設施",
+      "url": "https://www.gmicloud.ai/en/gpus",
+      "publisher": "GMI Cloud",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.gmicloud.ai/"
+}

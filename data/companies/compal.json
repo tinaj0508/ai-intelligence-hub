@@ -1,0 +1,37 @@
+{
+  "id": "compal",
+  "name_zh": "仁寶電腦",
+  "name_en": "Compal Electronics",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "內湖區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_server"
+  ],
+  "description": "電腦與電子設備 ODM，提供企業 AI GPU 伺服器與高效能運算系統。",
+  "sources": [
+    {
+      "title": "仁寶總部",
+      "url": "https://www.compal.com/en-us/contact-us/compal/",
+      "publisher": "仁寶",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "SX420-2A 支援 RTX PRO 6000",
+      "url": "https://www.compal.com/esg/zh-hant/news/compal-sx420-2a-server-supports-nvidia-rtx-pr/",
+      "publisher": "仁寶",
+      "published_date": "2025-08-29",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "2324",
+  "exchange": "TWSE",
+  "website": "https://www.compal.com/"
+}

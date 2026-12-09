@@ -1,0 +1,29 @@
+{
+  "id": "20240709-vast-data-nvidia-storage-certification",
+  "title": "VAST Data Platform 取得 NVIDIA Cloud Partner 儲存認證",
+  "event_date": "2024-07-09",
+  "published_date": "2024-07-09",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "vast-data",
+    "nvidia"
+  ],
+  "product_ids": [
+    "vast-data-platform"
+  ],
+  "summary": "VAST 宣布其資料平台取得 NVIDIA Partner Network 雲端合作夥伴高效能儲存方案認證。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "VAST Data Platform NVIDIA Cloud Partner 認證",
+      "url": "https://www.vastdata.com/press-releases/vast-data-platform-certified-for-nvidia-cloud-partners",
+      "publisher": "VAST Data",
+      "published_date": "2024-07-09",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "GPU 雲端合作體系需要經驗證的儲存系統以降低部署風險。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

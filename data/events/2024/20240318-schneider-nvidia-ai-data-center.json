@@ -1,0 +1,31 @@
+{
+  "id": "20240318-schneider-nvidia-ai-data-center",
+  "title": "施耐德電機與 NVIDIA 宣布 AI 資料中心設計合作",
+  "event_date": "2024-03-18",
+  "published_date": "2024-03-18",
+  "event_type": "technology_partnership",
+  "company_ids": [
+    "schneider-electric",
+    "nvidia"
+  ],
+  "product_ids": [
+    "schneider-ai-reference-designs"
+  ],
+  "summary": "雙方宣布共同優化 AI 資料中心基礎設施，首階段聚焦加速運算叢集的機房參考設計。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Schneider Electric 與 NVIDIA 合作",
+      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-collaborates-with-nvidia-on-designs-for-ai-data-centers-65f79837d71f94a78209bfaa/",
+      "publisher": "Schneider Electric",
+      "published_date": "2024-03-18",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "機房供電與冷卻可在 GPU 叢集導入前共同規劃。",
+  "relationship_ids": [
+    "schneider-electric-technology-partnership-nvidia"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

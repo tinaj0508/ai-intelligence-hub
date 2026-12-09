@@ -1,0 +1,29 @@
+{
+  "id": "gmi-cluster-engine",
+  "company_id": "gmi-cloud",
+  "name": "Cluster Engine",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "專屬 NVIDIA GPU 叢集基礎設施，可支援訓練及推論服務。",
+  "features": [
+    "專屬 GPU",
+    "叢集級部署"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "GMI 專屬 GPU 基礎設施",
+      "url": "https://www.gmicloud.ai/en/gpus",
+      "publisher": "GMI Cloud",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.gmicloud.ai/en/gpus",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

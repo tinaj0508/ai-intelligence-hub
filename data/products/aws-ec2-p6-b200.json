@@ -1,0 +1,30 @@
+{
+  "id": "aws-ec2-p6-b200",
+  "company_id": "aws",
+  "name": "Amazon EC2 P6-B200",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "採用 Blackwell GPU 的雲端執行個體。",
+  "features": [
+    "8 GPU",
+    "1440 GB GPU 記憶體",
+    "EFAv4 網路"
+  ],
+  "architecture": "採 AWS Nitro System 與 UltraClusters。",
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "AWS Secret East Region P6-B200 上線",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-ec2-p6-b200-instances-now-available/",
+      "publisher": "AWS",
+      "published_date": "2026-05-28",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://aws.amazon.com/about-aws/whats-new/2026/05/amazon-ec2-p6-b200-instances-now-available/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

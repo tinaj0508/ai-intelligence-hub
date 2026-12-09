@@ -1,0 +1,31 @@
+{
+  "id": "vast-insightengine",
+  "company_id": "vast-data",
+  "name": "VAST InsightEngine",
+  "category_ids": [
+    "rag",
+    "ai_storage"
+  ],
+  "description": "面向企業資料即時擷取、處理與檢索的 AI 資料方案。",
+  "features": [
+    "向量搜尋",
+    "即時資料擷取",
+    "資料處理"
+  ],
+  "architecture": "以 VAST DASE 資料架構及 NVIDIA 生態技術為基礎。",
+  "deployment": [
+    "on_premise"
+  ],
+  "sources": [
+    {
+      "title": "VAST InsightEngine 與 NVIDIA",
+      "url": "https://www.vastdata.com/press-releases/vast-data-unveils-vast-insightengine-with-nvidia",
+      "publisher": "VAST Data",
+      "published_date": "2024-10-01",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.vastdata.com/press-releases/vast-data-unveils-vast-insightengine-with-nvidia",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

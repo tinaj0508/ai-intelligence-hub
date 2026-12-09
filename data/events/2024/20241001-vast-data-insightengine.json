@@ -1,0 +1,29 @@
+{
+  "id": "20241001-vast-data-insightengine",
+  "title": "VAST 與 NVIDIA 公布 InsightEngine",
+  "event_date": "2024-10-01",
+  "published_date": "2024-10-01",
+  "event_type": "product_launch",
+  "company_ids": [
+    "vast-data",
+    "nvidia"
+  ],
+  "product_ids": [
+    "vast-insightengine"
+  ],
+  "summary": "宣布企業資料即時擷取、處理及檢索方案，涵蓋檔案、物件、資料表與串流。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "VAST InsightEngine 與 NVIDIA",
+      "url": "https://www.vastdata.com/press-releases/vast-data-unveils-vast-insightengine-with-nvidia",
+      "publisher": "VAST Data",
+      "published_date": "2024-10-01",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "AI 儲存業者向資料處理與 RAG 應用層延伸。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

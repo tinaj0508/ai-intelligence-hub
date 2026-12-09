@@ -1,0 +1,38 @@
+{
+  "id": "vast-data-platform",
+  "company_id": "vast-data",
+  "name": "VAST Data Platform",
+  "category_ids": [
+    "ai_storage",
+    "ai_infrastructure"
+  ],
+  "description": "整合資料儲存、資料庫及運算的企業 AI 資料平台。",
+  "features": [
+    "結構化與非結構化資料",
+    "高效能 AI 儲存"
+  ],
+  "architecture": null,
+  "deployment": [
+    "on_premise",
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "VAST Data Platform",
+      "url": "https://www.vastdata.com/platform/overview",
+      "publisher": "VAST Data",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "VAST Data Platform NVIDIA Cloud Partner 認證",
+      "url": "https://www.vastdata.com/press-releases/vast-data-platform-certified-for-nvidia-cloud-partners",
+      "publisher": "VAST Data",
+      "published_date": "2024-07-09",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.vastdata.com/platform/overview",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "kaori-in-row-cdu",
+  "company_id": "kaori",
+  "name": "In-Row 800kW CDU",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "高力於 Computex 2024 展出的多機櫃液冷方案。",
+  "features": [
+    "冷卻液分配",
+    "800kW 展示規格",
+    "板式熱交換器"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "高力 Computex 2024 液冷方案",
+      "url": "https://www.kaori.com.tw/tw/modules/news/article.php?storyid=85",
+      "publisher": "高力",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "高力液冷散熱解決方案",
+      "url": "https://www.kaori.com.tw/jp/modules/pages/ted",
+      "publisher": "高力",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.kaori.com.tw/tw/modules/news/article.php?storyid=85",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "pegatron-ra4801-72n1",
+  "company_id": "pegatron",
+  "name": "RA4801-72N1",
+  "category_ids": [
+    "ai_server",
+    "ai_infrastructure"
+  ],
+  "description": "以 GB200 NVL72 為基礎的整機櫃方案。",
+  "features": [
+    "72 Blackwell GPU",
+    "36 Grace CPU",
+    "NVLink 交換托盤"
+  ],
+  "architecture": null,
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "RA4801-72N1 整櫃產品",
+      "url": "https://svr.pegatroncorp.com/products/pega-pod-rack-level/nvidia-blackwell/ra4801-72n1",
+      "publisher": "和碩",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://svr.pegatroncorp.com/products/pega-pod-rack-level/nvidia-blackwell/ra4801-72n1",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

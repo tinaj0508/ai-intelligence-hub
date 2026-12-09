@@ -1,0 +1,33 @@
+{
+  "id": "google",
+  "name_zh": "Google",
+  "name_en": "Google LLC",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "telecom_cloud",
+    "ai_model"
+  ],
+  "description": "Google Cloud 提供運算、儲存、資料與 AI 服務，AI Hypercomputer 整合加速運算與叢集部署。",
+  "sources": [
+    {
+      "title": "Google AI Hypercomputer 叢集策略",
+      "url": "https://docs.cloud.google.com/ai-hypercomputer/docs/choose-strategy",
+      "publisher": "Google Cloud",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://cloud.google.com/",
+  "aliases": [
+    "Google Cloud",
+    "GCP"
+  ]
+}

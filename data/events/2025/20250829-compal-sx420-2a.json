@@ -1,0 +1,29 @@
+{
+  "id": "20250829-compal-sx420-2a",
+  "title": "仁寶 SX420-2A 支援 NVIDIA RTX PRO 6000 Blackwell",
+  "event_date": "2025-08-29",
+  "published_date": "2025-08-29",
+  "event_type": "product_update",
+  "company_ids": [
+    "compal",
+    "nvidia"
+  ],
+  "product_ids": [
+    "compal-sx420-2a"
+  ],
+  "summary": "仁寶公布 SX420-2A 伺服器支援最多八張 NVIDIA RTX PRO 6000 Blackwell Server Edition GPU，採 MGX 模組化設計。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "SX420-2A 支援 RTX PRO 6000",
+      "url": "https://www.compal.com/esg/zh-hant/news/compal-sx420-2a-server-supports-nvidia-rtx-pr/",
+      "publisher": "仁寶",
+      "published_date": "2025-08-29",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "企業可採用較彈性的 GPU 伺服器部署推論及其他 AI 工作負載。",
+  "relationship_ids": [],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

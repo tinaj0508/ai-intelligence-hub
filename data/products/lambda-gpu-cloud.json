@@ -1,0 +1,37 @@
+{
+  "id": "lambda-gpu-cloud",
+  "company_id": "lambda",
+  "name": "Lambda AI Cloud",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "提供按需 GPU 及長期保留算力服務。",
+  "features": [
+    "按需執行個體",
+    "保留 GPU 叢集"
+  ],
+  "architecture": "支援 NVIDIA GPU 及高速叢集網路。",
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Lambda AI Cloud",
+      "url": "https://lambda.ai/cloud",
+      "publisher": "Lambda",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Lambda 公布 Blackwell 部署計畫",
+      "url": "https://lambda.ai/blog/lambda-among-first-nvidia-cloud-partners-to-deploy-nvidia-blackwell-based-gpus",
+      "publisher": "Lambda",
+      "published_date": "2024-03-18",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://lambda.ai/cloud",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "business_model": "按使用量或長期算力契約。"
+}

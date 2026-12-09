@@ -1,0 +1,29 @@
+{
+  "id": "oracle-oci-supercluster",
+  "company_id": "oracle",
+  "name": "OCI Supercluster",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "OCI 提供的高效能 AI 算力叢集服務。",
+  "features": [
+    "大規模 GPU 叢集",
+    "訓練、推論及 Agentic AI"
+  ],
+  "architecture": null,
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "OCI 與 NVIDIA 擴展 Vera Rubin 計畫",
+      "url": "https://www.oracle.com/apac/news/announcement/ai-world-nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-2026-10-27/",
+      "publisher": "Oracle",
+      "published_date": "2026-10-27",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.oracle.com/apac/news/announcement/ai-world-nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-2026-10-27/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kaori",
+  "name_zh": "高力熱處理工業",
+  "name_en": "Kaori Heat Treatment",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "桃園市",
+    "city": "中壢區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "熱傳與熱處理技術供應商，提供資料中心板式熱交換器及液冷解決方案。",
+  "sources": [
+    {
+      "title": "高力總公司",
+      "url": "https://www.kaori.com.tw/tw/modules/liaise/index.php?form_id=1",
+      "publisher": "高力",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "高力 Computex 2024 液冷方案",
+      "url": "https://www.kaori.com.tw/tw/modules/news/article.php?storyid=85",
+      "publisher": "高力",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "高力液冷散熱解決方案",
+      "url": "https://www.kaori.com.tw/jp/modules/pages/ted",
+      "publisher": "高力",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "8996",
+  "exchange": "TWSE",
+  "website": "https://www.kaori.com.tw/"
+}

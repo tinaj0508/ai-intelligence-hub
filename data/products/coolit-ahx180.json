@@ -1,0 +1,30 @@
+{
+  "id": "coolit-ahx180",
+  "company_id": "coolit",
+  "name": "AHx180",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "液對氣冷卻分配單元，面向高密度 AI 與 HPC。",
+  "features": [
+    "180kW 冷卻容量",
+    "雙機櫃占地",
+    "不需機房水接頭"
+  ],
+  "architecture": "整合風扇陣列，將伺服器捕獲的熱量排至機房空氣。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "CoolIT AHx180",
+      "url": "https://www.coolitsystems.com/cdu-product/ahx180/",
+      "publisher": "CoolIT Systems",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.coolitsystems.com/cdu-product/ahx180/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

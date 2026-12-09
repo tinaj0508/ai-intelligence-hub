@@ -1,0 +1,31 @@
+{
+  "id": "oracle",
+  "name_zh": "甲骨文",
+  "name_en": "Oracle Corporation",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud",
+    "enterprise_software"
+  ],
+  "description": "企業資料庫、軟體與雲端基礎設施供應商，透過 OCI Supercluster 提供大規模 AI 算力。",
+  "sources": [
+    {
+      "title": "OCI 與 NVIDIA 擴展 Vera Rubin 計畫",
+      "url": "https://www.oracle.com/apac/news/announcement/ai-world-nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-2026-10-27/",
+      "publisher": "Oracle",
+      "published_date": "2026-10-27",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "ORCL",
+  "exchange": "NYSE",
+  "website": "https://www.oracle.com/"
+}

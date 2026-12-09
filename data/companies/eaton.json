@@ -1,0 +1,30 @@
+{
+  "id": "eaton",
+  "name_zh": "伊頓",
+  "name_en": "Eaton",
+  "headquarters": {
+    "country_code": "IE",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "電力管理企業，提供資料中心配電、備援電力與新一代高壓直流供電架構。",
+  "sources": [
+    {
+      "title": "AI 資料中心 800VDC 電力架構",
+      "url": "https://www.eaton.com/us/en-us/markets/data-centers/impact-of-ai-data-center-infrastructure/managing-ai-power-requirements.html",
+      "publisher": "Eaton",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "ETN",
+  "exchange": "NYSE",
+  "website": "https://www.eaton.com/"
+}

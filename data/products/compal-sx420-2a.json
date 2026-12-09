@@ -1,0 +1,29 @@
+{
+  "id": "compal-sx420-2a",
+  "company_id": "compal",
+  "name": "SX420-2A",
+  "category_ids": [
+    "ai_server"
+  ],
+  "description": "4U GPU 伺服器，支援企業 AI 運算。",
+  "features": [
+    "NVIDIA MGX",
+    "最多八張 RTX PRO 6000 Blackwell Server Edition GPU"
+  ],
+  "architecture": "相容 EIA 19 吋與 ORv3 21 吋機架。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "SX420-2A 支援 RTX PRO 6000",
+      "url": "https://www.compal.com/esg/zh-hant/news/compal-sx420-2a-server-supports-nvidia-rtx-pr/",
+      "publisher": "仁寶",
+      "published_date": "2025-08-29",
+      "source_type": "press_release"
+    }
+  ],
+  "official_url": "https://www.compal.com/esg/zh-hant/news/compal-sx420-2a-server-supports-nvidia-rtx-pr/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

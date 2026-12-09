@@ -1,0 +1,25 @@
+{
+  "id": "schneider-electric-technology-partnership-nvidia",
+  "source_company_id": "schneider-electric",
+  "target_company_id": "nvidia",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20240318-schneider-nvidia-ai-data-center"
+  ],
+  "product_ids": [
+    "schneider-ai-reference-designs"
+  ],
+  "description": "合作開發 AI 資料中心基礎設施參考設計。",
+  "sources": [
+    {
+      "title": "Schneider Electric 與 NVIDIA 合作",
+      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-collaborates-with-nvidia-on-designs-for-ai-data-centers-65f79837d71f94a78209bfaa/",
+      "publisher": "Schneider Electric",
+      "published_date": "2024-03-18",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

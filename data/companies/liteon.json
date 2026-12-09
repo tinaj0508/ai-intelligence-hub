@@ -1,0 +1,45 @@
+{
+  "id": "liteon",
+  "name_zh": "光寶科技",
+  "name_en": "LITEON Technology",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "內湖區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_cooling_infra",
+    "electronics_components"
+  ],
+  "description": "電源及電子零組件供應商，提供 AI 資料中心機架式電源、備援電池及液冷整合。",
+  "sources": [
+    {
+      "title": "光寶總部",
+      "url": "https://www.liteon.com/en/staticpage/about-liteon",
+      "publisher": "光寶",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "光寶與 QCT 共同展示電力與液冷系統",
+      "url": "https://www.liteon.com/zh-tw/news/press-center/content/liteon-qct-computex-2026",
+      "publisher": "光寶",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "光寶伺服器電源",
+      "url": "https://www.liteon.com/zh-tw/product/energy-management/data-center-power-supply-system/server-power",
+      "publisher": "光寶",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "2301",
+  "exchange": "TWSE",
+  "website": "https://www.liteon.com/"
+}

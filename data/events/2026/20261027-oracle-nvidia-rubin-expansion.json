@@ -1,0 +1,31 @@
+{
+  "id": "20261027-oracle-nvidia-rubin-expansion",
+  "title": "Oracle 與 NVIDIA 公布 OCI Vera Rubin 擴展計畫",
+  "event_date": "2026-10-27",
+  "published_date": "2026-10-27",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "oracle",
+    "nvidia"
+  ],
+  "product_ids": [
+    "oracle-oci-supercluster"
+  ],
+  "summary": "雙方公布 OCI Supercluster 擬以 Vera Rubin NVL72 擴展至多 GW 級規模，以服務 AI 訓練、推論及代理工作負載；屬規劃，並非已全部建置。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "OCI 與 NVIDIA 擴展 Vera Rubin 計畫",
+      "url": "https://www.oracle.com/apac/news/announcement/ai-world-nvidia-and-oracle-expand-nvidia-vera-rubin-to-multi-gigawatt-scale-2026-10-27/",
+      "publisher": "Oracle",
+      "published_date": "2026-10-27",
+      "source_type": "press_release"
+    }
+  ],
+  "strategic_analysis": "大型雲端業者擴張算力時，同時受到電力與建置能力約束。",
+  "relationship_ids": [
+    "oracle-strategic-partnership-nvidia"
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

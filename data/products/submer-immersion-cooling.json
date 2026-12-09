@@ -1,0 +1,29 @@
+{
+  "id": "submer-immersion-cooling",
+  "company_id": "submer",
+  "name": "Immersion Cooling",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "以浸沒式液冷處理高密度運算設備的熱管理方案。",
+  "features": [
+    "單相浸沒式冷卻",
+    "高密度伺服器冷卻"
+  ],
+  "architecture": "伺服器與非導電冷卻液直接接觸，將熱量移出元件。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "Submer 浸沒式冷卻",
+      "url": "https://submer.com/immersion-cooling/",
+      "publisher": "Submer",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://submer.com/immersion-cooling/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

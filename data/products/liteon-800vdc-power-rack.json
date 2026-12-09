@@ -1,0 +1,37 @@
+{
+  "id": "liteon-800vdc-power-rack",
+  "company_id": "liteon",
+  "name": "800 VDC Liquid-cooled Power Rack",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "description": "面向高密度 AI 機櫃的高壓直流電力與液冷整合。",
+  "features": [
+    "800 VDC",
+    "110kW Power Shelf",
+    "CRPS PSU"
+  ],
+  "architecture": "以機架式電源及液冷配合高功率 GPU 系統。",
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "光寶與 QCT 共同展示電力與液冷系統",
+      "url": "https://www.liteon.com/zh-tw/news/press-center/content/liteon-qct-computex-2026",
+      "publisher": "光寶",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "光寶伺服器電源",
+      "url": "https://www.liteon.com/zh-tw/product/energy-management/data-center-power-supply-system/server-power",
+      "publisher": "光寶",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.liteon.com/zh-tw/news/press-center/content/liteon-qct-computex-2026",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

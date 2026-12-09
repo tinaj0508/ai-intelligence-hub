@@ -1,0 +1,42 @@
+{
+  "id": "schneider-electric",
+  "name_zh": "施耐德電機",
+  "name_en": "Schneider Electric",
+  "headquarters": {
+    "country_code": "FR",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_cooling_infra"
+  ],
+  "description": "能源管理與自動化供應商，提供 AI 資料中心供電、冷卻、控制與參考設計。",
+  "sources": [
+    {
+      "title": "Schneider Electric 與 NVIDIA 合作",
+      "url": "https://www.se.com/us/en/about-us/newsroom/news/press-releases/schneider-electric-collaborates-with-nvidia-on-designs-for-ai-data-centers-65f79837d71f94a78209bfaa/",
+      "publisher": "Schneider Electric",
+      "published_date": "2024-03-18",
+      "source_type": "press_release"
+    },
+    {
+      "title": "液冷 AI 叢集參考設計及 Galaxy VXL UPS",
+      "url": "https://www.se.com/ww/en/about-us/newsroom/news/press-releases/schneider-electric-announces-new-solutions-to-address-the-energy-and-sustainability-challenges-spurred-by-ai-674f09f25ad2a1e7eb07b6f3/",
+      "publisher": "Schneider Electric",
+      "published_date": "2024-12-04",
+      "source_type": "press_release"
+    },
+    {
+      "title": "AI Factory Reference Designs",
+      "url": "https://www.se.com/us/en/work/solutions/ai-factory/reference-designs/",
+      "publisher": "Schneider Electric",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "website": "https://www.se.com/"
+}
