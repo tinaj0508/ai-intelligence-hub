@@ -1,0 +1,61 @@
+{
+  "id": "bronci",
+  "name_zh": "長問科技",
+  "name_en": "BRONCI",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "中山區",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "vertical_ai",
+    "ai_model"
+  ],
+  "chain_category_ids": [
+    "voice-ai",
+    "model-training"
+  ],
+  "description": "台灣語音 AI 技術供應商，提供在地語言混合辨識、語音合成、客製模型及地端會議記錄方案。",
+  "website": "https://www.bronci.com.tw/",
+  "sources": [
+    {
+      "title": "長問科技產品介紹",
+      "publisher": "長問科技",
+      "url": "https://www.bronci.com.tw/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "語音技術架構",
+      "publisher": "長問科技",
+      "url": "https://www.bronci.com.tw/technology",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "長問科技商工登記",
+      "publisher": "經濟部",
+      "url": "https://findbiz.nat.gov.tw/fts/company/24415970",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "台灣大哥大與長問科技發表 myVoca",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202603120299.aspx",
+      "published_date": "2026-03-12",
+      "source_type": "news"
+    },
+    {
+      "title": "台灣大哥大攜長問科技共研 myVoca",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260318_800235.html",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

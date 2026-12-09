@@ -1,0 +1,47 @@
+{
+  "id": "elevenlabs-conversational-ai",
+  "company_id": "elevenlabs",
+  "name": "Conversational AI / ElevenLabs Agents",
+  "category_ids": [
+    "asr_tts",
+    "ai_agent"
+  ],
+  "chain_category_ids": [
+    "voice-ai",
+    "ai-agent"
+  ],
+  "description": "互動式語音 Agent 開發平台，提供即時對話及多模態互動能力。",
+  "features": [
+    "即時語音互動",
+    "文字與語音 Agent"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Conversational AI 發表",
+      "publisher": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/introducing-conversational-ai-genfm-market-expansion-and-more",
+      "published_date": "2024-11-11",
+      "source_type": "official"
+    },
+    {
+      "title": "Conversational AI 2.0",
+      "publisher": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/conversational-ai-2-0",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "ElevenLabs 產品",
+      "publisher": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://elevenlabs.io/blog/introducing-conversational-ai-genfm-market-expansion-and-more",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "20250729-cyberlink-faceme64",
+  "title": "訊連發布 FaceMe Platform 6.4",
+  "event_date": "2025-07-29",
+  "published_date": "2025-07-29",
+  "event_type": "product_update",
+  "company_ids": [
+    "cyberlink"
+  ],
+  "product_ids": [
+    "cyberlink-faceme-platform"
+  ],
+  "summary": "新增行人屬性辨識及再識別 API，擴展原有人臉辨識平台的影像分析功能。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "FaceMe Platform 6.4",
+      "publisher": "訊連科技",
+      "url": "https://tw.cyberlink.com/twn/press_room/view_5184.html",
+      "published_date": "2025-07-29",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "視覺 API 產品由身分驗證向更廣泛的企業影像分析延伸。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,25 @@
+{
+  "id": "20250602-cyberlink-yuanta-ekyc",
+  "title": "訊連公告 FaceMe eKYC 獲元大銀行採用",
+  "event_date": "2025-06-02",
+  "published_date": "2025-06-02",
+  "event_type": "enterprise_adoption",
+  "company_ids": [
+    "cyberlink"
+  ],
+  "product_ids": [],
+  "summary": "訊連新聞室記載 FaceMe eKYC 數位身分驗證方案獲元大銀行採用，用於線上信貸服務。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "訊連新聞室",
+      "publisher": "訊連科技",
+      "url": "https://tw.cyberlink.com/prog/company/press-news-archive.do",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "金融業的數位身分驗證是視覺 AI 的具體企業導入場景。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

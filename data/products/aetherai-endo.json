@@ -1,0 +1,33 @@
+{
+  "id": "aetherai-endo",
+  "company_id": "aetherai",
+  "name": "aetherAI Endo",
+  "category_ids": [
+    "computer_vision",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai",
+    "vision-ai"
+  ],
+  "description": "內視鏡大腸瘜肉 AI 輔助偵測系統；官方公司介紹載有台灣醫材許可紀錄。",
+  "features": [
+    "內視鏡影像分析",
+    "輔助瘜肉偵測"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "關於雲象",
+      "publisher": "aetherAI",
+      "url": "https://www.aetherai.com/zh/about",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.aetherai.com/zh/about",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

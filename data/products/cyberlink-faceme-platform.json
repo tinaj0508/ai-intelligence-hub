@@ -1,0 +1,39 @@
+{
+  "id": "cyberlink-faceme-platform",
+  "company_id": "cyberlink",
+  "name": "FaceMe Platform",
+  "category_ids": [
+    "computer_vision"
+  ],
+  "chain_category_ids": [
+    "vision-ai"
+  ],
+  "description": "REST API 人臉及影像辨識平台。",
+  "features": [
+    "身分驗證",
+    "人臉搜尋",
+    "行人屬性辨識與再識別"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "FaceMe Platform",
+      "publisher": "訊連科技",
+      "url": "https://tw.cyberlink.com/faceme/platform",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "FaceMe Platform 6.4",
+      "publisher": "訊連科技",
+      "url": "https://tw.cyberlink.com/twn/press_room/view_5184.html",
+      "published_date": "2025-07-29",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://tw.cyberlink.com/faceme/platform",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

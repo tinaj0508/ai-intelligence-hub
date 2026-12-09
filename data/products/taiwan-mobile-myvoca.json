@@ -1,0 +1,39 @@
+{
+  "id": "taiwan-mobile-myvoca",
+  "company_id": "taiwan-mobile",
+  "name": "myVoca",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "台灣大哥大與長問科技共同發表的多語混合 ASR 模型。資料庫以公告主體建立產品，另以事件及關係記錄共同開發方，不代表單方擁有權。",
+  "features": [
+    "中、台、英、客語混合辨識",
+    "客製語料與模型調校"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "台灣大哥大攜長問科技共研 myVoca",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260318_800235.html",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大哥大與長問科技發表 myVoca",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202603120299.aspx",
+      "published_date": "2026-03-12",
+      "source_type": "news"
+    }
+  ],
+  "official_url": "https://corp.taiwanmobile.com/press-release/news/press_20260318_800235.html",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "launch_date": "2026-03-12"
+}

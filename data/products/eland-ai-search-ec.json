@@ -1,0 +1,38 @@
+{
+  "id": "eland-ai-search-ec",
+  "company_id": "eland",
+  "name": "AI Search for EC",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "retail-ai"
+  ],
+  "description": "面向電商的智慧商品貼標及搜尋推薦系統。",
+  "features": [
+    "商品貼標",
+    "搜尋推薦"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "AI Search for EC",
+      "publisher": "意藍資訊",
+      "url": "https://testwbeland.eland.com.tw/aisearchfor_ec/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "意藍資訊產業價值鏈公司資料",
+      "publisher": "櫃買中心",
+      "url": "https://ic.tpex.org.tw/company_data.php?column=vision_story&table=company_vision&userId=6925",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://testwbeland.eland.com.tw/aisearchfor_ec/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

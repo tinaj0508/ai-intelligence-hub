@@ -1,0 +1,55 @@
+{
+  "id": "everfortune-ai",
+  "name_zh": "長佳智能",
+  "name_en": "Ever Fortune AI",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺中市",
+    "city": "北屯區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "healthcare_ai"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai",
+    "vision-ai"
+  ],
+  "description": "醫療大數據與 AI 輔助分析產品供應商，開發影像分析及其他臨床決策支援工具。",
+  "website": "https://www.everfortuneai.com.tw/",
+  "sources": [
+    {
+      "title": "長佳智能公司簡介",
+      "publisher": "長佳智能",
+      "url": "https://www.everfortuneai.com.tw/about/profile",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "長佳智能地址",
+      "publisher": "長佳智能",
+      "url": "https://www.genebox.com.tw/about-us",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "急性主動脈症候群檢測系統",
+      "publisher": "長佳智能",
+      "url": "https://medical.everfortuneai.com.tw/products/efai-aas",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司歷程及醫材許可",
+      "publisher": "長佳智能",
+      "url": "https://www.everfortuneai.com.tw/about/milestone4",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "6841",
+  "exchange": "TPEx"
+}

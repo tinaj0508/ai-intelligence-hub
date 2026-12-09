@@ -1,0 +1,39 @@
+{
+  "id": "utechzone-ai-aoi",
+  "company_id": "utechzone",
+  "name": "AI 深度學習 AOI 方案",
+  "category_ids": [
+    "computer_vision"
+  ],
+  "chain_category_ids": [
+    "vision-ai",
+    "smart-manufacturing"
+  ],
+  "description": "自動光學檢測設備產品線中導入深度學習的方案，未確認獨立產品型號。",
+  "features": [
+    "機器視覺",
+    "電子製造缺陷檢測"
+  ],
+  "deployment": [
+    "appliance"
+  ],
+  "sources": [
+    {
+      "title": "由田 AI 深度學習 AOI 方案",
+      "publisher": "台灣電子製造設備工業同業公會",
+      "url": "https://www.teeia.org.tw/tw/manufacture/%E7%94%B1%E7%94%B0%E6%96%B0%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8?theme=all",
+      "published_date": null,
+      "source_type": "other"
+    },
+    {
+      "title": "由田官網",
+      "publisher": "由田新技",
+      "url": "https://www.utechzone.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.teeia.org.tw/tw/manufacture/%E7%94%B1%E7%94%B0%E6%96%B0%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8?theme=all",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

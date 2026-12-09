@@ -1,0 +1,61 @@
+{
+  "id": "deepgram",
+  "name_zh": null,
+  "name_en": "Deepgram",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "vertical_ai",
+    "ai_model"
+  ],
+  "chain_category_ids": [
+    "voice-ai",
+    "healthcare-ai"
+  ],
+  "description": "語音辨識與語音 AI 基礎技術供應商，提供串流、批次辨識及面向語音代理的模型。",
+  "website": "https://deepgram.com/",
+  "sources": [
+    {
+      "title": "Nova-3 release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/2/12",
+      "published_date": "2025-02-12",
+      "source_type": "official"
+    },
+    {
+      "title": "Nova-3 speech-to-text API",
+      "publisher": "Deepgram",
+      "url": "https://deepgram.com/blog/introducing-nova-3-speech-to-text-api",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Nova-3 Medical release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/3/3",
+      "published_date": "2025-03-03",
+      "source_type": "official"
+    },
+    {
+      "title": "Flux release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/10/2",
+      "published_date": "2025-10-02",
+      "source_type": "official"
+    },
+    {
+      "title": "Deepgram 法人資訊",
+      "publisher": "Bloomberg LEI",
+      "url": "https://lei.bloomberg.com/leis/view/254900OWL40JQQ3OES48",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

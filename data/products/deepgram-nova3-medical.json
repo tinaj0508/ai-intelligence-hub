@@ -1,0 +1,33 @@
+{
+  "id": "deepgram-nova3-medical",
+  "company_id": "deepgram",
+  "name": "Nova-3 Medical",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai",
+    "healthcare-ai"
+  ],
+  "description": "針對醫療對話與專業詞彙的語音轉文字模型，不是醫療診斷模型。",
+  "features": [
+    "臨床語音轉錄",
+    "醫療詞彙"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Nova-3 Medical release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/3/3",
+      "published_date": "2025-03-03",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://developers.deepgram.com/changelog/2025/3/3",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "launch_date": "2025-03-03"
+}

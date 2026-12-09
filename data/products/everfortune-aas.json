@@ -1,0 +1,33 @@
+{
+  "id": "everfortune-aas",
+  "company_id": "everfortune-ai",
+  "name": "EFAI 急性主動脈症候群檢測系統",
+  "category_ids": [
+    "computer_vision",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai",
+    "vision-ai"
+  ],
+  "description": "面向臨床醫療人員的影像輔助分析系統，非取代醫師診斷。",
+  "features": [
+    "影像偵測支援",
+    "臨床流程整合"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "急性主動脈症候群檢測系統",
+      "publisher": "長佳智能",
+      "url": "https://medical.everfortuneai.com.tw/products/efai-aas",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://medical.everfortuneai.com.tw/products/efai-aas",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

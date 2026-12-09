@@ -1,0 +1,39 @@
+{
+  "id": "iq-voai",
+  "company_id": "iq-technology",
+  "name": "VoAI 絕好聲創",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "生成式語音與影音創作服務，提供多語配音及客製聲音模型。",
+  "features": [
+    "多語語音合成",
+    "有聲內容製作",
+    "客製聲音模型"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "網際智慧產品線",
+      "publisher": "網際智慧",
+      "url": "https://www.iqt.ai/products",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "VoAI 與 XComply",
+      "publisher": "網際智慧",
+      "url": "https://d.iq-t.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.iqt.ai/products",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

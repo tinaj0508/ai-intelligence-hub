@@ -1,0 +1,32 @@
+{
+  "id": "taiwan-mobile-technology-partnership-bronci",
+  "source_company_id": "taiwan-mobile",
+  "target_company_id": "bronci",
+  "relationship_type": "technology_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20260312-taiwan-mobile-bronci-myvoca"
+  ],
+  "product_ids": [
+    "taiwan-mobile-myvoca"
+  ],
+  "description": "共同開發並發布台灣多語 ASR 模型 myVoca。",
+  "sources": [
+    {
+      "title": "台灣大哥大與長問科技發表 myVoca",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202603120299.aspx",
+      "published_date": "2026-03-12",
+      "source_type": "news"
+    },
+    {
+      "title": "台灣大哥大攜長問科技共研 myVoca",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260318_800235.html",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

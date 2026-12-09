@@ -1,0 +1,32 @@
+{
+  "id": "deepgram-flux",
+  "company_id": "deepgram",
+  "name": "Flux",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "針對語音 Agent 對話開發的串流辨識模型，包含對話輪次判斷。",
+  "features": [
+    "串流辨識",
+    "語音輪次結束偵測"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Flux release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/10/2",
+      "published_date": "2025-10-02",
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://developers.deepgram.com/changelog/2025/10/2",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "launch_date": "2025-10-02"
+}

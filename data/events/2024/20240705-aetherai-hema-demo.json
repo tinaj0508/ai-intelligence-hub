@@ -1,0 +1,27 @@
+{
+  "id": "20240705-aetherai-hema-demo",
+  "title": "雲象科技公告 Hema 學術年會展示",
+  "event_date": null,
+  "published_date": "2024-07-05",
+  "event_type": "other",
+  "company_ids": [
+    "aetherai"
+  ],
+  "product_ids": [
+    "aetherai-hema"
+  ],
+  "summary": "公司於 7 月 5 日報導前一週末學術年會的骨髓抹片數位分析系統展示。展出確切日期未核實，並非醫材核准公告。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "新聞活動",
+      "publisher": "aetherAI",
+      "url": "https://www.aetherai.com/zh/news",
+      "published_date": "2024-07-05",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "數位病理與血液細胞分析是醫療影像 AI 的專科應用。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

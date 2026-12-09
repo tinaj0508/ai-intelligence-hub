@@ -1,0 +1,48 @@
+{
+  "id": "utechzone",
+  "name_zh": "由田新技",
+  "name_en": "Utechzone",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "中和區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "smart_manufacturing"
+  ],
+  "chain_category_ids": [
+    "vision-ai",
+    "smart-manufacturing"
+  ],
+  "description": "自動光學檢測設備與機器視覺供應商，將深度學習導入電子製造檢測。",
+  "website": "https://www.utechzone.com/",
+  "sources": [
+    {
+      "title": "由田新技商工登記",
+      "publisher": "經濟部",
+      "url": "https://findbiz.nat.gov.tw/fts/company/86710418",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "由田官網",
+      "publisher": "由田新技",
+      "url": "https://www.utechzone.com/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "由田 AI 深度學習 AOI 方案",
+      "publisher": "台灣電子製造設備工業同業公會",
+      "url": "https://www.teeia.org.tw/tw/manufacture/%E7%94%B1%E7%94%B0%E6%96%B0%E6%8A%80%E8%82%A1%E4%BB%BD%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8?theme=all",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "3455",
+  "exchange": "TPEx"
+}

@@ -1,0 +1,63 @@
+{
+  "id": "eland",
+  "name_zh": "意藍資訊",
+  "name_en": "eLAND Information",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "大安區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software",
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "knowledge-management",
+    "retail-ai"
+  ],
+  "description": "AI 語意分析、搜尋引擎及商業數據分析軟體商，提供企業知識搜尋、電商搜尋推薦與輿情資料服務。",
+  "website": "https://www.eland.com.tw/",
+  "sources": [
+    {
+      "title": "意藍資訊商工登記",
+      "publisher": "經濟部",
+      "url": "https://findbiz.nat.gov.tw/fts/company/28477069",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "AI Search for KM",
+      "publisher": "意藍資訊",
+      "url": "https://testwbeland.eland.com.tw/aisearchfor_km/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AI Search for EC",
+      "publisher": "意藍資訊",
+      "url": "https://testwbeland.eland.com.tw/aisearchfor_ec/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "意藍資訊產業價值鏈公司資料",
+      "publisher": "櫃買中心",
+      "url": "https://ic.tpex.org.tw/company_data.php?column=vision_story&table=company_vision&userId=6925",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "意藍資訊產品組合",
+      "publisher": "意藍資訊",
+      "url": "https://testwbeland.eland.com.tw/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "6925",
+  "exchange": "TPEx"
+}

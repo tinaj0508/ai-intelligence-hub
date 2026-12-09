@@ -1,0 +1,49 @@
+{
+  "id": "taiwan-mobile",
+  "name_zh": "台灣大哥大",
+  "name_en": "Taiwan Mobile",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": "信義區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud",
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "telecom",
+    "voice-ai"
+  ],
+  "description": "電信及企業數位服務供應商，與長問科技共同開發在地多語混合辨識模型 myVoca。",
+  "website": "https://corp.taiwanmobile.com/",
+  "sources": [
+    {
+      "title": "台灣大哥大商工登記",
+      "publisher": "經濟部",
+      "url": "https://findbiz.nat.gov.tw/fts/company/97176270",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "台灣大哥大與長問科技發表 myVoca",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202603120299.aspx",
+      "published_date": "2026-03-12",
+      "source_type": "news"
+    },
+    {
+      "title": "台灣大哥大攜長問科技共研 myVoca",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260318_800235.html",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "3045",
+  "exchange": "TWSE"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "iq-xcomply",
+  "company_id": "iq-technology",
+  "name": "XComply 快合規",
+  "category_ids": [
+    "ai_governance",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [],
+  "description": "AI 輔助廣告內容合規檢核平台；此為業務合規應用，而非 AI 模型治理工具。",
+  "features": [
+    "廣告內容檢核",
+    "違規風險篩查"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "VoAI 與 XComply",
+      "publisher": "網際智慧",
+      "url": "https://d.iq-t.com/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "網際智慧公司簡介",
+      "publisher": "網際智慧",
+      "url": "https://www.iqt.ai/intro/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://d.iq-t.com/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

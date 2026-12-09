@@ -1,0 +1,31 @@
+{
+  "id": "elevenlabs-voice",
+  "company_id": "elevenlabs",
+  "name": "ElevenLabs Voice Generation",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "生成式語音服務，提供語音合成及影音內容語音製作。",
+  "features": [
+    "文字轉語音",
+    "語音生成"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "ElevenLabs 產品",
+      "publisher": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://elevenlabs.io/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

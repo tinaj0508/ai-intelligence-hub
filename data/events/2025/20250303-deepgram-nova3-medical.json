@@ -1,0 +1,27 @@
+{
+  "id": "20250303-deepgram-nova3-medical",
+  "title": "Deepgram 發布 Nova-3 Medical",
+  "event_date": "2025-03-03",
+  "published_date": "2025-03-03",
+  "event_type": "product_launch",
+  "company_ids": [
+    "deepgram"
+  ],
+  "product_ids": [
+    "deepgram-nova3-medical"
+  ],
+  "summary": "官方版本紀錄推出專為臨床語音環境設計的轉錄模型。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Nova-3 Medical release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/3/3",
+      "published_date": "2025-03-03",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "通用語音模型商可透過領域特化服務進入醫療工作流程。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

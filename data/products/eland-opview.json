@@ -1,0 +1,36 @@
+{
+  "id": "eland-opview",
+  "company_id": "eland",
+  "name": "OpView",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [],
+  "description": "以社群及公開網路資料提供輿情和品牌洞察的資料分析服務。現有產業鏈細分類尚無專門行銷情報類別。",
+  "features": [
+    "社群口碑資料",
+    "輿情分析"
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "sources": [
+    {
+      "title": "意藍資訊產品組合",
+      "publisher": "意藍資訊",
+      "url": "https://testwbeland.eland.com.tw/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "意藍資訊產業價值鏈公司資料",
+      "publisher": "櫃買中心",
+      "url": "https://ic.tpex.org.tw/company_data.php?column=vision_story&table=company_vision&userId=6925",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://testwbeland.eland.com.tw/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "bronci-speech-ai",
+  "company_id": "bronci",
+  "name": "在地化語音 AI 系統",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "台灣在地多語語音辨識與合成產品線。",
+  "features": [
+    "中、台、客、英語辨識",
+    "語音合成",
+    "客製語音模型"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "長問科技產品介紹",
+      "publisher": "長問科技",
+      "url": "https://www.bronci.com.tw/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "語音技術架構",
+      "publisher": "長問科技",
+      "url": "https://www.bronci.com.tw/technology",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.bronci.com.tw/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

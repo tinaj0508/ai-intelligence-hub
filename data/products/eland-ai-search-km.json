@@ -1,0 +1,32 @@
+{
+  "id": "eland-ai-search-km",
+  "company_id": "eland",
+  "name": "AI Search for KM",
+  "category_ids": [
+    "rag"
+  ],
+  "chain_category_ids": [
+    "knowledge-management",
+    "rag"
+  ],
+  "description": "結合生成式 AI、搜尋引擎及 NLP 的企業知識搜尋與問答平台。",
+  "features": [
+    "自然語言問答",
+    "企業知識搜尋"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "AI Search for KM",
+      "publisher": "意藍資訊",
+      "url": "https://testwbeland.eland.com.tw/aisearchfor_km/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://testwbeland.eland.com.tw/aisearchfor_km/",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

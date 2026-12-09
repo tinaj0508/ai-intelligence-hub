@@ -1,0 +1,57 @@
+{
+  "id": "cyberlink",
+  "name_zh": "訊連科技",
+  "name_en": "CyberLink",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "新店區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software",
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "vision-ai",
+    "edge-ai",
+    "finance-ai"
+  ],
+  "description": "影像軟體與 AI 視覺技術供應商，FaceMe 提供人臉辨識、身分驗證及邊緣裝置整合。",
+  "website": "https://tw.cyberlink.com/",
+  "sources": [
+    {
+      "title": "FaceMe Platform",
+      "publisher": "訊連科技",
+      "url": "https://tw.cyberlink.com/faceme/platform",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "企業總部",
+      "publisher": "訊連科技",
+      "url": "https://tw.cyberlink.com/contact",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "FaceMe SDK",
+      "publisher": "訊連科技",
+      "url": "https://tw.cyberlink.com/stat/technology/enu/tech_face.jsp?tab=overview",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "FaceMe Platform 6.4",
+      "publisher": "訊連科技",
+      "url": "https://tw.cyberlink.com/twn/press_room/view_5184.html",
+      "published_date": "2025-07-29",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "5203",
+  "exchange": "TWSE"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "nexcom-ndis-b364",
+  "company_id": "nexcom",
+  "name": "NDiS B364",
+  "category_ids": [
+    "edge_ai"
+  ],
+  "chain_category_ids": [
+    "edge-ai"
+  ],
+  "description": "面向 AMR 的耐受型邊緣運算電腦。",
+  "features": [
+    "Intel Core 處理器",
+    "最高 41 TOPS（官網規格）"
+  ],
+  "deployment": [
+    "edge"
+  ],
+  "sources": [
+    {
+      "title": "NDiS B364 邊緣運算電腦",
+      "publisher": "新漢",
+      "url": "https://www.nexcom.com.tw/news/List/products?preview=1",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.nexcom.com.tw/news/List/products?preview=1",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

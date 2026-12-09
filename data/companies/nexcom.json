@@ -1,0 +1,56 @@
+{
+  "id": "nexcom",
+  "name_zh": "新漢",
+  "name_en": "NEXCOM International",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "中和區",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "smart_manufacturing",
+    "electronics_components"
+  ],
+  "chain_category_ids": [
+    "edge-ai",
+    "smart-manufacturing"
+  ],
+  "description": "工業電腦與邊緣 AI 系統供應商，提供工廠、移動設備與物流場域的邊緣運算平台。",
+  "website": "https://www.nexcom.com.tw/",
+  "sources": [
+    {
+      "title": "新漢商工登記",
+      "publisher": "經濟部",
+      "url": "https://findbiz.nat.gov.tw/fts/company/86891972",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "新漢公司簡介",
+      "publisher": "新漢",
+      "url": "https://www.nexcom.com.tw/About",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "NDiS B364 邊緣運算電腦",
+      "publisher": "新漢",
+      "url": "https://www.nexcom.com.tw/news/List/products?preview=1",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AI 車載邊緣運算平台",
+      "publisher": "新漢",
+      "url": "https://www.nexcom.com.tw/news/detail/ai-driven-transportation-and-logistics-nexcom-showcases-edge-computing-strength-at-ai-expo-korea-2026",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "stock_code": "8234",
+  "exchange": "TPEx"
+}

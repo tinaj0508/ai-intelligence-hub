@@ -1,0 +1,27 @@
+{
+  "id": "20250212-deepgram-nova3",
+  "title": "Deepgram 發布 Nova-3",
+  "event_date": "2025-02-12",
+  "published_date": "2025-02-12",
+  "event_type": "product_launch",
+  "company_ids": [
+    "deepgram"
+  ],
+  "product_ids": [
+    "deepgram-nova3"
+  ],
+  "summary": "官方版本紀錄公布 Nova-3 語音辨識模型，提升專業詞彙及技術術語辨識能力。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Nova-3 release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/2/12",
+      "published_date": "2025-02-12",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "語音辨識產品針對企業領域詞彙進行最佳化。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

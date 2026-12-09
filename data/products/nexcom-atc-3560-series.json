@@ -1,0 +1,32 @@
+{
+  "id": "nexcom-atc-3560-series",
+  "company_id": "nexcom",
+  "name": "ATC 3560/3561/3562/3563 車載邊緣運算平台",
+  "category_ids": [
+    "edge_ai",
+    "computer_vision"
+  ],
+  "chain_category_ids": [
+    "edge-ai"
+  ],
+  "description": "面向物流與倉儲設備的車載 AI 運算平台系列。",
+  "features": [
+    "車載邊緣部署",
+    "視覺分析工作負載"
+  ],
+  "deployment": [
+    "edge"
+  ],
+  "sources": [
+    {
+      "title": "AI 車載邊緣運算平台",
+      "publisher": "新漢",
+      "url": "https://www.nexcom.com.tw/news/detail/ai-driven-transportation-and-logistics-nexcom-showcases-edge-computing-strength-at-ai-expo-korea-2026",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.nexcom.com.tw/news/detail/ai-driven-transportation-and-logistics-nexcom-showcases-edge-computing-strength-at-ai-expo-korea-2026",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

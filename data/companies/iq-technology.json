@@ -1,0 +1,53 @@
+{
+  "id": "iq-technology",
+  "name_zh": "網際智慧",
+  "name_en": "IQ Technology",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": "汐止區",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "vertical_ai",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "台灣文字與語音 AI 應用軟體商，提供語音創作及廣告合規檢核工具。",
+  "website": "https://www.iqt.ai/",
+  "sources": [
+    {
+      "title": "網際智慧商工登記",
+      "publisher": "經濟部",
+      "url": "https://findbiz.nat.gov.tw/fts/company/89463756",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "網際智慧產品線",
+      "publisher": "網際智慧",
+      "url": "https://www.iqt.ai/products",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "網際智慧公司簡介",
+      "publisher": "網際智慧",
+      "url": "https://www.iqt.ai/intro/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "VoAI 與 XComply",
+      "publisher": "網際智慧",
+      "url": "https://d.iq-t.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "deepgram-nova3",
+  "company_id": "deepgram",
+  "name": "Nova-3",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "面向串流與批次轉錄的語音辨識模型。",
+  "features": [
+    "即時及批次辨識",
+    "專業詞彙辨識"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "sources": [
+    {
+      "title": "Nova-3 release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/2/12",
+      "published_date": "2025-02-12",
+      "source_type": "official"
+    },
+    {
+      "title": "Nova-3 speech-to-text API",
+      "publisher": "Deepgram",
+      "url": "https://deepgram.com/blog/introducing-nova-3-speech-to-text-api",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://developers.deepgram.com/changelog/2025/2/12",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09",
+  "launch_date": "2025-02-12"
+}

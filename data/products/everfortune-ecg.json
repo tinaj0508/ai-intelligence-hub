@@ -1,0 +1,31 @@
+{
+  "id": "everfortune-ecg",
+  "company_id": "everfortune-ai",
+  "name": "長佳智能心電圖分析軟體",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai"
+  ],
+  "description": "心電圖輔助分析軟體，公司歷程載有台灣醫材許可紀錄。",
+  "features": [
+    "心電圖分析",
+    "臨床輔助"
+  ],
+  "deployment": [
+    "undisclosed"
+  ],
+  "sources": [
+    {
+      "title": "公司歷程及醫材許可",
+      "publisher": "長佳智能",
+      "url": "https://www.everfortuneai.com.tw/about/milestone4",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "official_url": "https://www.everfortuneai.com.tw/about/milestone4",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}

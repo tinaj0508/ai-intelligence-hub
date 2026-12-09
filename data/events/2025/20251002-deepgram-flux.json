@@ -1,0 +1,27 @@
+{
+  "id": "20251002-deepgram-flux",
+  "title": "Deepgram 發布 Flux",
+  "event_date": "2025-10-02",
+  "published_date": "2025-10-02",
+  "event_type": "product_launch",
+  "company_ids": [
+    "deepgram"
+  ],
+  "product_ids": [
+    "deepgram-flux"
+  ],
+  "summary": "推出具有對話輪次判斷能力的語音辨識模型，面向即時語音 Agent。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Flux release",
+      "publisher": "Deepgram",
+      "url": "https://developers.deepgram.com/changelog/2025/10/2",
+      "published_date": "2025-10-02",
+      "source_type": "official"
+    }
+  ],
+  "strategic_analysis": "語音 Agent 除文字辨識外，還需要降低對話等待及打斷的摩擦。",
+  "created_at": "2026-12-09",
+  "updated_at": "2026-12-09"
+}
