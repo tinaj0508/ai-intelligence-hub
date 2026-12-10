@@ -1,0 +1,37 @@
+{
+  "id": "tsti-oneai",
+  "company_id": "tsti",
+  "name": "OneAi",
+  "category_ids": [
+    "ai_infrastructure",
+    "rag"
+  ],
+  "chain_category_ids": [
+    "model-deployment",
+    "rag"
+  ],
+  "product_overview": "OneAi 是大世科提供的企業 AI 整合解決方案，涵蓋算力管理、大型語言模型與檢索增強生成應用。其定位是協助企業將資料中心資源與生成式 AI 應用串接，而非提供單一自研基礎模型。企業可依資料治理、資安與既有設備條件規劃部署，具體硬體配置、模型授權及應用範圍須依專案確認。適合需要統籌基礎架構與應用交付的組織。",
+  "feature_details": [
+    {
+      "name": "算力管理",
+      "description": "整合 AI 運算資源與企業基礎架構。 "
+    },
+    {
+      "name": "LLM 與 RAG 整合",
+      "description": "將大型語言模型與企業知識檢索應用串接。"
+    }
+  ],
+  "technical_principle": "原廠公開 OneAi 涵蓋算力管理、LLM 與 RAG。以下為通用架構原理：運算層提供模型推論所需資源，應用層接收使用者問題並檢索企業知識，再將相關內容交給語言模型產生回答。企業部署需同時管理資料存取、資源分配、模型服務與監控。原廠未在該來源公開排程器、向量資料庫、模型版本或完整部署拓撲，因此不推定具體實作。",
+  "technical_principle_basis": "mixed",
+  "sources": [
+    {
+      "title": "公司簡介",
+      "publisher": "大世科",
+      "url": "https://www.etatung.com/Home/ShowProductionInfoIdea?ID=6b23fb46-d8ed-42d2-be9e-209f973a1952",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

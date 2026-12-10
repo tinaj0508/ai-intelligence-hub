@@ -1,0 +1,49 @@
+{
+  "id": "tsti",
+  "name_zh": "大同世界科技",
+  "name_en": "Tatung System Technologies",
+  "stock_code": "8099",
+  "exchange": "TPEx",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "technical-integration",
+    "managed-services",
+    "ai-governance"
+  ],
+  "description": "提供企業 AI 算力與應用整合、資安、資料中心及維運服務。",
+  "sources": [
+    {
+      "title": "同業比較",
+      "publisher": "櫃買中心",
+      "url": "https://www.tpex.org.tw/storage/emerging_register/2026/05/1778671340_CH_7735.pdf",
+      "published_date": null,
+      "source_type": "other"
+    },
+    {
+      "title": "公司簡介",
+      "publisher": "大世科",
+      "url": "https://www.etatung.com/Home/ShowProductionInfoIdea?ID=6b23fb46-d8ed-42d2-be9e-209f973a1952",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "TTG AIDC CUBE 算力落地",
+      "publisher": "大世科",
+      "url": "https://www.tsti.com/Home/ShowProductionInfoIdea?ID=da604df5-2fb3-413b-892c-3507a8bf32b5",
+      "published_date": "2026-09-30",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

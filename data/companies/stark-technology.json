@@ -1,0 +1,42 @@
+{
+  "id": "stark-technology",
+  "name_zh": "敦陽科技",
+  "name_en": "Stark Technology",
+  "stock_code": "2480",
+  "exchange": "TWSE",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "technical-integration",
+    "model-deployment",
+    "managed-services"
+  ],
+  "description": "企業 IT 基礎架構、資安、資料中心及 AI 整合服務，涵蓋 GPU、儲存、網路、容器與模型部署。",
+  "sources": [
+    {
+      "title": "同業比較",
+      "publisher": "櫃買中心",
+      "url": "https://www.tpex.org.tw/storage/emerging_register/2026/05/1778671340_CH_7735.pdf",
+      "published_date": null,
+      "source_type": "other"
+    },
+    {
+      "title": "敦陽科法人說明會摘要",
+      "publisher": "DiveInvest",
+      "url": "https://finmoconf.diveinvest.net/presentation/6a71f513a16a75b813881099",
+      "published_date": "2026-08-05",
+      "source_type": "media"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

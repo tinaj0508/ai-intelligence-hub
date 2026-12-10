@@ -1,0 +1,42 @@
+{
+  "id": "itts",
+  "name_zh": "東捷資訊",
+  "name_en": "International Integrated Systems Technology Services",
+  "stock_code": "6697",
+  "exchange": null,
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "technical-integration",
+    "smart-manufacturing",
+    "edge-ai"
+  ],
+  "description": "以 ERP 與企業資訊服務為核心，與生態系夥伴整合智慧工廠、Edge AI 與智能客服。",
+  "sources": [
+    {
+      "title": "2025 股東會議事錄",
+      "publisher": "東捷資訊",
+      "url": "https://www.itts.com.tw/uploads/investors/shareholders_information/2025_minutes_of_agms_copy.pdf",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "東捷資訊法人說明會摘要",
+      "publisher": "DiveInvest",
+      "url": "https://finmoconf.diveinvest.net/presentation/6a394495a16a75b81339cccb",
+      "published_date": "2026-06-23",
+      "source_type": "media"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
