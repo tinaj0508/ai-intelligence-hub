@@ -1,0 +1,42 @@
+{
+  "id": "taiwan-ai-labs",
+  "name_zh": "台灣人工智慧實驗室",
+  "name_en": "Taiwan AI Labs",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "research_institute",
+  "industry_ids": [
+    "ai_model",
+    "healthcare_ai"
+  ],
+  "chain_category_ids": [
+    "model-training",
+    "healthcare-ai",
+    "sovereign-ai"
+  ],
+  "founded_year": 2017,
+  "description": "台灣 AI 研究機構，研究可信任 AI、聯合學習、人機互動及醫療應用。",
+  "website": "https://www.ailabs.tw/",
+  "sources": [
+    {
+      "title": "About Taiwan AI Labs",
+      "url": "https://ailabs.tw/about/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Taiwan AI Labs",
+      "url": "https://www.ailabs.tw/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

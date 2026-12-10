@@ -1,0 +1,42 @@
+{
+  "id": "yating-intelligence-fedgpt",
+  "company_id": "yating-intelligence",
+  "name": "FedGPT",
+  "category_ids": [
+    "rag"
+  ],
+  "chain_category_ids": [
+    "knowledge-management"
+  ],
+  "product_overview": "FedGPT 是面向企業的生成式 AI 解決方案，著重企業內部知識的使用與資料隱私。組織可建立專屬知識庫及客製模型，讓員工透過自然語言使用內部資訊，而不必將商業機密或客戶資料直接交給外部公開服務。適合需要管理機敏文件及內部知識的企業。具體資料連接器、授權機制、模型版本及部署規格仍需依原廠文件確認。",
+  "feature_details": [
+    {
+      "name": "企業知識庫",
+      "description": "建立組織專屬的知識資源，供生成式 AI 應用使用。"
+    },
+    {
+      "name": "客製模型",
+      "description": "依企業需求建立客製化模型，並重視資料留在組織內部。"
+    }
+  ],
+  "technical_principle": "原廠說明產品使用台灣大型語言模型並提供客製知識庫。以下為同類技術通用原理：企業知識問答通常將文件解析、建立索引，再依使用者問題檢索相關內容，將內容與問題交給語言模型生成回答。此方式可減少模型僅依訓練記憶回答的情況，但仍須驗證引用、權限及答案正確性。FedGPT 的具體檢索演算法、向量資料庫及模型參數尚未核實。",
+  "technical_principle_basis": "mixed",
+  "sources": [
+    {
+      "title": "About Taiwan AI Labs",
+      "url": "https://ailabs.tw/about/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Human Interaction",
+      "url": "https://ailabs.tw/human-interaction/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "yating-intelligence",
+  "name_zh": "雅婷智慧",
+  "name_en": "Yating Intelligence",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "knowledge-management"
+  ],
+  "description": "開發企業生成式 AI 與代理平台，重視機敏資料留在組織內部。",
+  "representative_products": [
+    "FedGPT",
+    "FedGPT AgentTeam"
+  ],
+  "sources": [
+    {
+      "title": "About Taiwan AI Labs",
+      "url": "https://ailabs.tw/about/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Taiwan AI Labs",
+      "url": "https://www.ailabs.tw/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

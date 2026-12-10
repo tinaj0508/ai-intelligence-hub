@@ -1,0 +1,48 @@
+{
+  "id": "ubestream-aispeakin",
+  "company_id": "ubestream",
+  "name": "AIspeakin",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai",
+    "edge-ai"
+  ],
+  "product_overview": "AIspeakin 是環球睿視自研的多語語音處理引擎及解決方案，提供即時與非即時語音轉寫、翻譯、摘要和語音生成。可用於跨國會議、演講、影音字幕及客服等場景。原廠提供公有雲訂閱、私有雲、混合雲及軟硬整合機等選項，讓企業依資料管理及應用環境選擇部署方式。支援語種、延遲及準確率須另行確認。",
+  "feature_details": [
+    {
+      "name": "語音辨識",
+      "description": "將即時或錄製語音轉換為文字。 "
+    },
+    {
+      "name": "多語翻譯與摘要",
+      "description": "將語音內容轉為其他語言或整理重點。"
+    },
+    {
+      "name": "語音生成",
+      "description": "將文字內容轉換為語音輸出。"
+    }
+  ],
+  "technical_principle": "原廠公開說明整合 STT、TTS、NLU 與 NLP。以通用語音處理原理而言，輸入音訊先由辨識模型轉為文字，文字可再交由語言處理模組進行翻譯、語意理解或摘要，必要時由語音合成模組產生音訊。即時模式通常需分段處理並控制延遲，非即時模式則可處理完整錄音。原廠未在此來源公開具體神經網路架構、聲學模型或串流協定。",
+  "technical_principle_basis": "mixed",
+  "model_origin": "in_house",
+  "deployment": [
+    "cloud",
+    "on_premise",
+    "hybrid",
+    "appliance"
+  ],
+  "business_model": "提供公有雲訂閱式 AIaaS 及企業部署方案。",
+  "sources": [
+    {
+      "title": "關於我們",
+      "url": "https://ubestream.com/about-us/",
+      "publisher": "環球睿視",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

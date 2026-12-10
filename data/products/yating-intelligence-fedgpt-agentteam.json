@@ -1,0 +1,31 @@
+{
+  "id": "yating-intelligence-fedgpt-agentteam",
+  "company_id": "yating-intelligence",
+  "name": "FedGPT AgentTeam",
+  "category_ids": [
+    "agentic_ai_platform"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "product_overview": "FedGPT AgentTeam 是雅婷智慧於 2025 年推出的企業代理式 AI 平台，承接 FedGPT 的企業生成式 AI 方向，將應用從單次問答延伸至人與 AI 的工作協作。其目標是協助企業在自身資料治理要求下使用 AI 提升工作效率。具體代理工具、支援系統、任務編排與授權方式仍須依產品文件確認，不能假設支援所有企業系統。",
+  "feature_details": [
+    {
+      "name": "代理式 AI 平台",
+      "description": "提供企業使用代理式 AI 的平台，著重人與 AI 協作。"
+    }
+  ],
+  "technical_principle": "原廠公開資訊確認此產品屬 Agentic AI 平台。以下為同類技術通用原理：代理式系統通常接收任務目標，由語言模型理解需求並決定下一步，視可用工具及授權範圍取得資料或執行操作，再將結果回傳。多步驟任務需要錯誤處理、權限限制與人工核准等治理機制。AgentTeam 是否採用特定多代理架構、工具協定或編排框架尚未核實。",
+  "technical_principle_basis": "mixed",
+  "sources": [
+    {
+      "title": "Taiwan AI Labs",
+      "url": "https://www.ailabs.tw/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

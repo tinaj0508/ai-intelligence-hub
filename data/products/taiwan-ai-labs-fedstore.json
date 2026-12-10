@@ -1,0 +1,37 @@
+{
+  "id": "taiwan-ai-labs-fedstore",
+  "company_id": "taiwan-ai-labs",
+  "name": "FedStore",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai",
+    "sovereign-ai"
+  ],
+  "product_overview": "FedStore 是台灣人工智慧實驗室於 2026 年 11 月正式推出的主權 AI 應用市集，首批展示跨醫院驗證的智慧醫療模型，並規劃將協作學習模式延伸至金融及中小企業。平台的核心價值在於讓 AI 應用及模型能在重視資料主權的環境中推廣，減少機構間直接搬移敏感資料的需求。實際上架規範、授權費用與執行環境尚待確認。",
+  "feature_details": [
+    {
+      "name": "AI 應用市集",
+      "description": "提供 AI 模型與應用的上架及推廣入口。"
+    },
+    {
+      "name": "協作學習成果",
+      "description": "展示跨醫院驗證的醫療 AI 模型。"
+    }
+  ],
+  "technical_principle": "原廠指出其協作學習模式讓機構不必將資料移出自身環境。以下為聯合學習的通用原理：各機構可在本地資料上執行模型訓練或更新，再交換模型參數或其他允許共享的資訊，以形成共同模型。這並不自動保證隱私，仍需搭配安全協定、存取控制及模型驗證。FedStore 本身的模型交付、執行環境及聯合學習協定細節尚未核實。",
+  "technical_principle_basis": "mixed",
+  "launch_date": "2026-11-25",
+  "sources": [
+    {
+      "title": "FedStore application marketplace launch",
+      "url": "https://ailabs.tw/news-room/taiwans-sovereign-ai-software-goes-global-fedstore-application-marketplace-launches-in-kaohsiung-central-and-local-governments-join-forces-to-support-taiwans-ai-industry-ai-models/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": "2026-11-25",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

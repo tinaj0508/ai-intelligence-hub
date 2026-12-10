@@ -1,0 +1,27 @@
+{
+  "id": "20261125-taiwan-ai-labs-fedstore-launch",
+  "title": "台灣人工智慧實驗室正式推出 FedStore 主權 AI 應用市集",
+  "event_date": "2026-11-25",
+  "published_date": "2026-11-25",
+  "event_type": "product_launch",
+  "company_ids": [
+    "taiwan-ai-labs"
+  ],
+  "product_ids": [
+    "taiwan-ai-labs-fedstore"
+  ],
+  "summary": "台灣人工智慧實驗室在高雄宣布推出 FedStore，展示四家醫學中心參與跨院驗證的智慧醫療模型，並規劃拓展金融及中小企業應用。",
+  "status": "product_released",
+  "strategic_analysis": "應用市集可能降低醫療 AI 成果推廣的摩擦，但仍須觀察模型驗證、法規及實際採用。",
+  "sources": [
+    {
+      "title": "FedStore application marketplace launch",
+      "url": "https://ailabs.tw/news-room/taiwans-sovereign-ai-software-goes-global-fedstore-application-marketplace-launches-in-kaohsiung-central-and-local-governments-join-forces-to-support-taiwans-ai-industry-ai-models/",
+      "publisher": "Taiwan AI Labs",
+      "published_date": "2026-11-25",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
