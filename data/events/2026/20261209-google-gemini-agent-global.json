@@ -1,0 +1,43 @@
+{
+  "id": "20261209-google-gemini-agent-global",
+  "title": "Google 擴大全球企業 Gemini agent 服務並推出 minis 預覽",
+  "event_date": "2026-12-09",
+  "published_date": "2026-12-09",
+  "event_type": "product_update",
+  "company_ids": [
+    "google"
+  ],
+  "summary": "Google 宣布將企業 Gemini agent 擴大至全球市場，整合 Workspace 應用程式，並推出個人與團隊專用 minis 預覽。",
+  "company_context": "Google 提供搜尋、企業辦公軟體、雲端基礎設施及 Gemini 模型；Anthropic 提供 Claude 模型，OpenAI 提供 GPT 系列模型。",
+  "product_details": "使用者可委派跨郵件、文件、試算表及第三方系統的多步驟工作，minis 可負責重複性任務。",
+  "technical_details": "以 Gemini 4 Neon 最佳化，透過 Workspace Intelligence 取得工作脈絡，支援 MCP 整合、獨立代理身分、最小權限及敏感操作人工核准。管理員可選用 Claude Opus 5.5 與 Sonnet 5.5；OpenAI 模型預覽預計下週推出。",
+  "business_details": "雲端持續執行；企業管理介面集中管理代理、模型與用量。minis 為預覽，逐步開放。",
+  "strategic_analysis": "跨應用代理可能讓辦公平台成為企業 AI 工作的統一入口，多模型選擇可降低單一模型限制。",
+  "industry_analysis": "企業導入應重視身分權限、稽核、人工核准及工作流程驗收。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Introducing the Gemini agent and minis in Google Workspace",
+      "publisher": "Google Workspace",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace",
+      "published_date": "2026-12-09",
+      "source_type": "official"
+    },
+    {
+      "title": "Scaling the Gemini agent for every business",
+      "publisher": "Google Cloud",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "published_date": "2026-12-09",
+      "source_type": "official"
+    },
+    {
+      "title": "Bringing the Gemini agent to businesses everywhere",
+      "publisher": "Google",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "published_date": "2026-12-09",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
