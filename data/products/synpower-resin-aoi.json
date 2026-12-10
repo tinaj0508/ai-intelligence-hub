@@ -1,0 +1,37 @@
+{
+  "id": "synpower-resin-aoi",
+  "company_id": "synpower",
+  "name": "樹塞AOI",
+  "category_ids": [
+    "computer_vision",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "vision-ai",
+    "smart-manufacturing"
+  ],
+  "product_overview": "針對 PCB 樹脂塞孔製程的專用光學檢查設備，提供在線及離線機型，檢查孔口凹陷、空洞、裂紋、氣泡、孔位變形與缺失等異常。原廠列出低角度光學成像與 AI 複檢，離線機型亦可搭配三維光學量測缺陷深度。適合需控制塞孔品質與降低人工判讀負擔的產線。具體缺陷檢出率及節拍須依實際樣品驗收。",
+  "technical_principle": "原廠確認低角度光學成像、多元檢查邏輯與 AI 複檢。通用原理是利用光照方向增強表面形貌的影像對比，先定位孔位與異常區域，再透過影像判讀模型輔助確認缺陷類型。三維量測可補充深度資訊，但並非所有機型必備。原廠未公開模型訓練方法、相機規格及複檢演算法，因此不推定具體實作。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "缺陷檢查",
+      "description": "辨識孔口與孔內多種異常。"
+    },
+    {
+      "name": "AI 複檢",
+      "description": "輔助疑似缺陷判讀。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "樹塞AOI",
+      "publisher": "聯策科技",
+      "url": "https://www.synpower.com.tw/tw/Products_detail/81/%E6%A8%B9%E5%A1%9EAOI",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

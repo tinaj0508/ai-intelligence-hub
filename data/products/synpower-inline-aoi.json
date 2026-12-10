@@ -1,0 +1,37 @@
+{
+  "id": "synpower-inline-aoi",
+  "company_id": "synpower",
+  "name": "In-Line線路AOI",
+  "category_ids": [
+    "computer_vision",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "vision-ai",
+    "smart-manufacturing"
+  ],
+  "product_overview": "面向印刷電路板蝕刻後的在線光學檢測設備，可同時檢查板材正反面，適用內外層線路及多種板材位置。原廠列出快速切換料號與 AI 複檢能力，目標是降低人工複判負擔並提高產線直通率。適用伺服器板、汽車板及精密 HDI 等製造場景。實際檢測速度、最小缺陷尺寸、誤判率及機台介面需依設備配置與驗收條件確認。",
+  "technical_principle": "原廠確認雙面光學檢查及 AI 複檢。通用 AOI 流程利用光源與相機取得板材影像，依線路特徵或參考圖形找出疑似異常，再以分類模型或其他影像判讀方法複核疑似缺陷，以降低假點。實際使用的影像模型、訓練資料、判定閾值及是否採用深度學習均未公開，故不指定模型架構。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "雙面檢查",
+      "description": "支援內外層線路。"
+    },
+    {
+      "name": "AI 複檢",
+      "description": "對疑似異常進行輔助複判。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "In-Line線路AOI",
+      "publisher": "聯策科技",
+      "url": "https://www.synpower.com.tw/tw/Products_detail/80/In-Line%E7%B7%9A%E8%B7%AFAOI",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
