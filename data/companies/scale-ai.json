@@ -1,0 +1,32 @@
+{
+  "id": "scale-ai",
+  "name_zh": "Scale AI",
+  "name_en": "Scale AI",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software",
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "model-training",
+    "model-evaluation-observability"
+  ],
+  "description": "AI 資料服務及模型開發支援。",
+  "sources": [
+    {
+      "title": "The US-Domiciled AI Ecosystem",
+      "publisher": "MUFG",
+      "url": "https://www.mufgamericas.com/sites/default/files/document/2026-01/Transformative_Change_Final.pdf",
+      "published_date": null,
+      "source_type": "analyst_report"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

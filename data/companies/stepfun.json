@@ -1,0 +1,38 @@
+{
+  "id": "stepfun",
+  "name_zh": "階躍星辰",
+  "name_en": "StepFun",
+  "headquarters": {
+    "country_code": "CN",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_model"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "vision-ai"
+  ],
+  "description": "基礎模型及推理、多模態模型研發。",
+  "sources": [
+    {
+      "title": "China Foundational Model Players",
+      "publisher": "IDC",
+      "url": "https://www.idc.com/wp-content/uploads/2025/11/IDC-Asia-Pacific-FutureScape-2026_China-AI-Excerpt.pdf",
+      "published_date": null,
+      "source_type": "analyst_report"
+    },
+    {
+      "title": "The AI Stack",
+      "publisher": "MERICS",
+      "url": "https://merics.org/sites/default/files/2025-07/MERICS%20Report-AI%20Stack%20final%20%281%29_0.pdf",
+      "published_date": null,
+      "source_type": "analyst_report"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

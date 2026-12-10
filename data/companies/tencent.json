@@ -1,0 +1,39 @@
+{
+  "id": "tencent",
+  "name_zh": "騰訊",
+  "name_en": "Tencent",
+  "headquarters": {
+    "country_code": "CN",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "ai_model",
+    "telecom_cloud"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "model-deployment"
+  ],
+  "description": "多模態基礎模型及雲端服務。",
+  "sources": [
+    {
+      "title": "China Foundational Model Players",
+      "publisher": "IDC",
+      "url": "https://www.idc.com/wp-content/uploads/2025/11/IDC-Asia-Pacific-FutureScape-2026_China-AI-Excerpt.pdf",
+      "published_date": null,
+      "source_type": "analyst_report"
+    },
+    {
+      "title": "The AI Stack",
+      "publisher": "MERICS",
+      "url": "https://merics.org/sites/default/files/2025-07/MERICS%20Report-AI%20Stack%20final%20%281%29_0.pdf",
+      "published_date": null,
+      "source_type": "analyst_report"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

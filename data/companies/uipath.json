@@ -1,0 +1,30 @@
+{
+  "id": "uipath",
+  "name_zh": "UiPath",
+  "name_en": "UiPath",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "企業流程自動化及 AI 應用平台。",
+  "sources": [
+    {
+      "title": "The US-Domiciled AI Ecosystem",
+      "publisher": "MUFG",
+      "url": "https://www.mufgamericas.com/sites/default/files/document/2026-01/Transformative_Change_Final.pdf",
+      "published_date": null,
+      "source_type": "analyst_report"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

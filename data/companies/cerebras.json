@@ -1,0 +1,40 @@
+{
+  "id": "cerebras",
+  "name_zh": "Cerebras Systems",
+  "name_en": "Cerebras Systems",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "other",
+  "industry_ids": [
+    "semiconductor",
+    "ai_server"
+  ],
+  "chain_category_ids": [
+    "ic-design",
+    "ai-server",
+    "inference-engine"
+  ],
+  "description": "晶圓級 AI 運算系統及模型訓練、推論服務。",
+  "sources": [
+    {
+      "title": "Artificial Intelligence Testbeds at DOE",
+      "publisher": "US Department of Energy",
+      "url": "https://www.energy.gov/cet/artificial-intelligence-testbeds-doe",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "The US-Domiciled AI Ecosystem",
+      "publisher": "MUFG",
+      "url": "https://www.mufgamericas.com/sites/default/files/document/2026-01/Transformative_Change_Final.pdf",
+      "published_date": null,
+      "source_type": "analyst_report"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
