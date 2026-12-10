@@ -1,0 +1,37 @@
+{
+  "id": "cycraft-xecart",
+  "company_id": "cycraft",
+  "name": "XecART",
+  "category_ids": [
+    "ai_security",
+    "ai_governance"
+  ],
+  "chain_category_ids": [
+    "model-evaluation-observability",
+    "ai-governance"
+  ],
+  "product_overview": "企業 AI 紅隊安全評測服務，涵蓋模型實測、合規檢核及韌性評估，參考 OWASP、ISO、NIST 與台灣金管會指引。面向準備導入或已部署生成式 AI 的組織，協助辨識安全與治理缺口並形成評測報告。評測範圍、測試覆蓋率及合規結論須依實際服務契約確認，不代表取得任何特定認證。",
+  "technical_principle": "原廠確認以多輪攻防測試產出合規報告。通用紅隊評測流程會先界定測試範圍及政策要求，再以測試案例評估模型行為，記錄結果並依風險分類整理改善建議。不同模型及應用的結果不能直接互相套用。原廠未公開完整測試集、評分方法及自動化框架，故不推定具體演算法。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "模型實測",
+      "description": "評估模型安全行為。"
+    },
+    {
+      "name": "合規檢核",
+      "description": "參考公開安全標準整理報告。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "認識奧義",
+      "publisher": "CyCraft",
+      "url": "https://www.cycraft.com/about-cycraft",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

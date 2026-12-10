@@ -1,0 +1,36 @@
+{
+  "id": "cycraft-xecguard",
+  "company_id": "cycraft",
+  "name": "XecGuard",
+  "category_ids": [
+    "ai_security",
+    "ai_governance"
+  ],
+  "chain_category_ids": [
+    "ai-governance"
+  ],
+  "product_overview": "面向企業大型語言模型與 AI Agent 的安全防護產品，提供對話內容檢測與多層安全防護。企業可將其納入生成式 AI 應用的安全治理流程，降低不當輸入或輸出造成的風險。適用需要管理模型使用的金融、政府及製造組織。實際支援的模型、部署方式、政策設定與檢測準確率應依原廠文件及專案驗收確認。",
+  "technical_principle": "原廠確認產品屬於 AI Guardrail，能檢測對話內容。通用原理是在模型應用的輸入與輸出路徑加入政策檢查，透過規則或分類模型識別可能違反政策的內容，再依設定進行處理。具體檢測器、模型架構、攔截策略及效能數據尚未由所引用來源揭露，不將一般防護能力直接視為本產品已實作功能。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "對話檢測",
+      "description": "分析模型對話內容。"
+    },
+    {
+      "name": "多層防護",
+      "description": "為 LLM 與 Agent 提供安全防護。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "認識奧義",
+      "publisher": "CyCraft",
+      "url": "https://www.cycraft.com/about-cycraft",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

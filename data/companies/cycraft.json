@@ -1,0 +1,31 @@
+{
+  "id": "cycraft",
+  "name_zh": "奧義賽博科技",
+  "name_en": "CyCraft",
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "ai-governance",
+    "model-evaluation-observability"
+  ],
+  "description": "AI 資安、模型安全與威脅曝險管理。",
+  "sources": [
+    {
+      "title": "認識奧義",
+      "publisher": "CyCraft",
+      "url": "https://www.cycraft.com/about-cycraft",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,38 @@
+{
+  "id": "acer-medical",
+  "name_zh": "宏碁智醫",
+  "name_en": "Acer Medical",
+  "company_type": "public_company",
+  "industry_ids": [
+    "healthcare_ai"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai",
+    "vision-ai"
+  ],
+  "description": "視網膜影像及骨質密度輔助篩檢。",
+  "sources": [
+    {
+      "title": "109–114年核准AI/ML醫療器材清單",
+      "publisher": "食藥署",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639240303492896957",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "醫療器材產業鏈",
+      "publisher": "櫃買中心",
+      "url": "https://ic.tpex.org.tw/introduce.php?ic=C200&stk_code=6734",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "v5-medical",
+  "name_zh": "倍智醫電",
+  "name_en": "倍智醫電",
+  "company_type": "other",
+  "industry_ids": [
+    "healthcare_ai"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai",
+    "vision-ai"
+  ],
+  "description": "食藥署清單列為肺部影像輔助判讀軟體許可證所有人。",
+  "sources": [
+    {
+      "title": "109–114年核准AI/ML醫療器材清單",
+      "publisher": "食藥署",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639240303492896957",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

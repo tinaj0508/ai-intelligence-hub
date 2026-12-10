@@ -1,0 +1,33 @@
+{
+  "id": "acer-medical-verisee-dr",
+  "company_id": "acer-medical",
+  "name": "智視康-糖尿病視網膜病變",
+  "category_ids": [
+    "computer_vision",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai",
+    "vision-ai"
+  ],
+  "product_overview": "食藥署歷史清單收錄的糖尿病視網膜病變相關 AI 醫療器材，許可證字號為衛部醫器製字第006966號。產品面向眼底影像輔助分析及相關篩檢工作流程。其醫療用途、適用族群、影像設備相容性與操作限制須依核准仿單確認，不能以產品名稱推定所有診斷功能。歷史核准紀錄不等於目前許可證仍有效。",
+  "technical_principle": "食藥署將其列入 AI/ML 醫療器材。通用眼底影像分析通常將數位影像輸入經訓練的模型，辨識與病變相關的影像特徵，產出供專業人員參考的結果。影像品質、資料分布及臨床使用條件均可能影響表現。來源未揭露實際模型、資料集、敏感度及特異度，不推定其具體架構或臨床效能。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "眼底影像分析",
+      "description": "面向糖尿病視網膜病變相關輔助分析。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "109–114年核准AI/ML醫療器材清單",
+      "publisher": "食藥署",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639240303492896957",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

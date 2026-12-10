@@ -1,0 +1,38 @@
+{
+  "id": "taihao-medical",
+  "name_zh": "太豪生醫",
+  "name_en": "Taihao Medical",
+  "company_type": "private_company",
+  "industry_ids": [
+    "healthcare_ai"
+  ],
+  "chain_category_ids": [
+    "healthcare-ai",
+    "vision-ai"
+  ],
+  "description": "乳房超音波及肺部電腦斷層輔助分析。",
+  "sources": [
+    {
+      "title": "109–114年核准AI/ML醫療器材清單",
+      "publisher": "食藥署",
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639240303492896957",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "醫療採購網",
+      "publisher": "台灣醫療科技展",
+      "url": "https://www.taiwan-healthcare.org/zh/NewSouthboundPolicy-cch",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
