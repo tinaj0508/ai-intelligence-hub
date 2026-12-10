@@ -1,0 +1,46 @@
+{
+  "id": "grandtech-cloud",
+  "name_zh": "昕奇雲端科技",
+  "name_en": "GrandTech Cloud Services",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services",
+    "telecom_cloud"
+  ],
+  "chain_category_ids": [
+    "managed-services",
+    "system-integration"
+  ],
+  "description": "公有雲顧問、雲端管理及安全服務；櫃買中心列入 AI 系統整合及雲端平台。",
+  "sources": [
+    {
+      "title": "人工智慧產業鏈簡介",
+      "publisher": "證券櫃檯買賣中心",
+      "url": "https://ic.tpex.org.tw/introduce.php?ic=5300",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司登記",
+      "publisher": "經濟部",
+      "url": "https://findbiz.nat.gov.tw/fts/company/55639539",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "企業介紹",
+      "publisher": "FINDIT",
+      "url": "https://findit.sme.gov.tw/tw/Startup/TEw3TDhNVHJadlUyTm1mTnI5R3l0QT09/Basic",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

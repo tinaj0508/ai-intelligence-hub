@@ -1,0 +1,31 @@
+{
+  "id": "hwacom",
+  "name_zh": "華電聯網",
+  "name_en": "HwaCom Systems",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "vision-ai"
+  ],
+  "description": "櫃買中心列入 AI 系統整合、領域解決方案及電腦視覺相關企業。",
+  "sources": [
+    {
+      "title": "人工智慧產業鏈簡介",
+      "publisher": "證券櫃檯買賣中心",
+      "url": "https://ic.tpex.org.tw/introduce.php?ic=5300",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

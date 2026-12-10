@@ -1,0 +1,39 @@
+{
+  "id": "synpower",
+  "name_zh": "聯策科技",
+  "name_en": "SynPower",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "smart_manufacturing"
+  ],
+  "chain_category_ids": [
+    "vision-ai",
+    "smart-manufacturing",
+    "system-integration"
+  ],
+  "description": "服務 PCB 與半導體產業，涵蓋機器視覺、AOI 與智慧製程整合。",
+  "sources": [
+    {
+      "title": "人工智慧產業鏈簡介",
+      "publisher": "證券櫃檯買賣中心",
+      "url": "https://ic.tpex.org.tw/introduce.php?ic=5300",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "公司簡介",
+      "publisher": "聯策科技",
+      "url": "https://www.synpower.com.tw/tw/About/1029/%E5%85%AC%E5%8F%B8%E7%B0%A1%E4%BB%8B",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
