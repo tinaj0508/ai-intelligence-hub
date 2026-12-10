@@ -1,0 +1,60 @@
+{
+  "id": "kkcompany-blendvision-aisk",
+  "company_id": "kkcompany",
+  "name": "BlendVision AiSK",
+  "category_ids": [
+    "rag",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "knowledge-management",
+    "vision-ai",
+    "voice-ai"
+  ],
+  "product_overview": "AiSK 是 BlendVision One 內建的多模態影音知識層，讓企業人員以自然語言搜尋影片庫，從聲音、畫面、字幕、標籤及中繼資料取得答案，並定位相關影片時間點。適合企業培訓、媒體典藏、客服及合規知識探索，減少逐段觀看長影片的時間。產品著重既有內容的知識利用，而非單純生成影片。實際辨識準確率、語言支援及費用須依部署版本確認。",
+  "technical_principle": "官方確認產品可跨語音、畫面及中繼資料回答問題並定位時間點，2023 年公告亦提及 Azure OpenAI、Azure CDN 與 Blob 儲存整合。通用多模態檢索原理是將影片內容轉為可索引的表示，保留片段時間資訊，依問題檢索相關片段，再由模型生成有依據的答案。具體 ASR、視覺編碼器、向量資料庫及現行模型版本未公開，不能將歷史雲端架構視為目前唯一架構。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "跨模態搜尋",
+      "description": "從語音、畫面、字幕及中繼資料取得資訊。 "
+    },
+    {
+      "name": "時間點定位",
+      "description": "回答可連回相關影片片段。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "企業內訓（假設情境）",
+      "scenario": "員工需要從多段培訓影片尋找設備操作說明。",
+      "application": "以自然語言提問並定位相關影片時間點。",
+      "expected_outcome": "減少手動搜尋時間，實際成效需測試。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AiSK 對話式影片 AI",
+      "publisher": "BlendVision",
+      "url": "https://blendvision.com/zh-tw/bv-aisk/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "科科科技獲 Microsoft 邀請加入獨角獸策略夥伴計畫",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/zh-tw/kkcompany/",
+      "published_date": "2023-11-06",
+      "source_type": "official"
+    },
+    {
+      "title": "KKCompany joins Microsoft startup initiative",
+      "publisher": "KKCompany",
+      "url": "https://www.kkcompany.com/newsroom-en/kkcompany-technologies-joins-microsoft-startup-initiative-and-advances-ai-powered-cloud-streaming-solutions-in-southeast-asia/",
+      "published_date": "2023-11-06",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "20231106-kkcompany-microsoft-ai-partnership",
+  "title": "科科科技加入微軟獨角獸策略夥伴計畫",
+  "event_date": "2023-11-06",
+  "published_date": "2023-11-06",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "kkcompany",
+    "microsoft"
+  ],
+  "summary": "科科科技宣布加入微軟策略夥伴計畫，並規劃推出整合 Azure OpenAI 的企業多媒體知識產品 AiSK。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "科科科技獲 Microsoft 邀請加入獨角獸策略夥伴計畫",
+      "publisher": "Microsoft",
+      "url": "https://news.microsoft.com/zh-tw/kkcompany/",
+      "published_date": "2023-11-06",
+      "source_type": "official"
+    },
+    {
+      "title": "KKCompany joins Microsoft startup initiative",
+      "publisher": "KKCompany",
+      "url": "https://www.kkcompany.com/newsroom-en/kkcompany-technologies-joins-microsoft-startup-initiative-and-advances-ai-powered-cloud-streaming-solutions-in-southeast-asia/",
+      "published_date": "2023-11-06",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

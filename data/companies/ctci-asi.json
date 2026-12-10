@@ -1,0 +1,33 @@
+{
+  "id": "ctci-asi",
+  "name_zh": "新鼎系統",
+  "name_en": "CTCI Advanced Systems",
+  "stock_code": "5209",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services",
+    "smart_manufacturing"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "smart-manufacturing"
+  ],
+  "description": "中鼎集團關係企業，提供自動化主承包、智慧製造及工控整合服務，並發展智慧維運與製程優化平台。",
+  "sources": [
+    {
+      "title": "AI 產品分類及公司介紹",
+      "publisher": "新鼎系統",
+      "url": "https://products.asi.ctci.com/product-category/ai/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
