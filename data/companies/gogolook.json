@@ -1,0 +1,31 @@
+{
+  "id": "gogolook",
+  "name_zh": "走著瞧",
+  "name_en": "Gogolook",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "fintech",
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "finance-ai"
+  ],
+  "description": "通訊防詐及風險辨識，運用資料庫與 AI 技術。",
+  "sources": [
+    {
+      "title": "台灣 AI 應用平台名單",
+      "publisher": "台灣企業與職場名錄",
+      "url": "https://mwebreliable.com/ai-platforms/",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

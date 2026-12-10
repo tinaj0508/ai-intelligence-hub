@@ -1,0 +1,30 @@
+{
+  "id": "crescendo-lab",
+  "name_zh": "漸強實驗室",
+  "name_en": "Crescendo Lab",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "retail-ai"
+  ],
+  "description": "全通路客戶溝通平台，整合社群通訊及電商資料。",
+  "sources": [
+    {
+      "title": "台灣 AI 應用平台名單",
+      "publisher": "台灣企業與職場名錄",
+      "url": "https://mwebreliable.com/ai-platforms/",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
