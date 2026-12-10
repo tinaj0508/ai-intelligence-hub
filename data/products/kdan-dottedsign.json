@@ -1,0 +1,44 @@
+{
+  "id": "kdan-dottedsign",
+  "company_id": "kdan",
+  "name": "DottedSign",
+  "category_ids": [
+    "ai_developer_tools",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "technical-integration",
+    "ai-agent"
+  ],
+  "product_overview": "點點簽提供電子簽署與合約流程管理，涵蓋文件發送、簽署及進度追蹤，並提供 SaaS、API 與私有化部署選項。2026 年五月公告支援 MCP，讓外部 AI Agent 可將簽署操作整合至自然語言工作流程。產品本身以電子簽署為核心，AI 能力主要來自代理整合，而非由語言模型取代簽署者的法律意思表示。企業仍需確認身分驗證及授權流程。",
+  "technical_principle": "原廠確認支援 MCP 與電子簽章流程追蹤。通用架構中，外部代理理解使用者指令後，透過標準工具介面呼叫簽署服務，後端負責建立或發送簽署任務及管理狀態。簽署者仍須依服務及法律要求完成必要確認。模型不應自行代替簽署者同意合約。原廠未公開 MCP 工具完整清單、模型版本與授權細節。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "電子簽署",
+      "description": "管理合約簽署與追蹤。"
+    },
+    {
+      "name": "代理整合",
+      "description": "透過 MCP 串接外部 AI 工作流程。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "公司年報",
+      "publisher": "KDAN",
+      "url": "https://investor-origin.kdan.com/data/financial_annual/202508/1755591176231645639.pdf",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "KDAN 凱鈿接軌 AI Agent",
+      "publisher": "iThome／廠商新聞稿",
+      "url": "https://www.ithome.com.tw/pr/175904",
+      "published_date": "2026-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

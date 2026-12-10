@@ -1,0 +1,44 @@
+{
+  "id": "kdan-compdf",
+  "company_id": "kdan",
+  "name": "ComPDF",
+  "category_ids": [
+    "ai_developer_tools",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "technical-integration",
+    "ai-agent"
+  ],
+  "product_overview": "ComPDF 面向企業開發者，提供非結構化文件解析與 PDF 處理能力，協助將文件資料整合到既有企業系統。適合大量文件處理、資料抽取及文件工作流程自動化等需求。2026 年五月公告支援 MCP，使外部 AI Agent 能夠呼叫文件處理能力。其定位為文件技術與開發工具，而非獨立的基礎語言模型。實際支援格式、辨識準確率及部署資源應依產品版本驗證。",
+  "technical_principle": "原廠公開文件解析、系統串接與 MCP 支援。通用智慧文件處理架構可將文件解析為文字與結構化欄位，再交給下游應用；MCP 則提供模型應用與外部工具之間的標準介面，使代理可依任務選擇文件操作工具。具體 OCR 模型、版面分析方法、欄位抽取模型及權限實作未在來源揭露，不推定其採用特定架構。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "智慧文件解析",
+      "description": "處理非結構化文件。"
+    },
+    {
+      "name": "MCP 整合",
+      "description": "供外部代理呼叫文件能力。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "公司年報",
+      "publisher": "KDAN",
+      "url": "https://investor-origin.kdan.com/data/financial_annual/202508/1755591176231645639.pdf",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "KDAN 凱鈿接軌 AI Agent",
+      "publisher": "iThome／廠商新聞稿",
+      "url": "https://www.ithome.com.tw/pr/175904",
+      "published_date": "2026-05-19",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

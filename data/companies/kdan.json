@@ -1,0 +1,47 @@
+{
+  "id": "kdan",
+  "name_zh": "凱鈿行動科技",
+  "name_en": "KDAN",
+  "stock_code": "7737",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺南市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "knowledge-management",
+    "technical-integration",
+    "ai-agent"
+  ],
+  "description": "提供智慧文件處理、電子簽署及數據決策服務，並以 MCP 整合外部 AI Agent。",
+  "sources": [
+    {
+      "title": "公司年報",
+      "publisher": "KDAN",
+      "url": "https://investor-origin.kdan.com/data/financial_annual/202508/1755591176231645639.pdf",
+      "published_date": null,
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "KDAN 凱鈿接軌 AI Agent",
+      "publisher": "iThome／廠商新聞稿",
+      "url": "https://www.ithome.com.tw/pr/175904",
+      "published_date": "2026-05-19",
+      "source_type": "press_release"
+    },
+    {
+      "title": "公司介紹",
+      "publisher": "MoneyDJ",
+      "url": "https://www.moneydj.com/KMDJ/wiki/wikiviewer.aspx?keyid=ae5e79d0-2698-45ff-bd04-7bbfe4ac21ef",
+      "published_date": "2026-09-18",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
