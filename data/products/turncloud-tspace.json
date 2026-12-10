@@ -1,0 +1,57 @@
+{
+  "id": "turncloud-tspace",
+  "company_id": "turncloud",
+  "name": "TSpace AI OS",
+  "category_ids": [
+    "vertical_ai_application",
+    "agentic_ai_platform"
+  ],
+  "chain_category_ids": [
+    "retail-ai",
+    "ai-agent",
+    "technical-integration"
+  ],
+  "product_overview": "TSpace AI OS 是騰雲面向實體商業場域的整合平台架構，涵蓋智慧商務、場域管理、數位營運及 AIoT 服務。它將交易、會員、人流、能源及設備資訊串接，協助零售商場、商辦與旅宿業者建立跨系統營運流程。原廠將代理式工作流程列為發展方向，因此不將所有規劃功能視為已正式商用。實際部署範圍、授權方式及設備相容性須依專案確認。",
+  "technical_principle": "原廠公開架構以智慧商務、智慧場域、數位營運與 AIoT 服務四層能力為核心。通用整合原理是透過設備及業務系統介面收集事件與交易資料，統一資料格式後供分析及工作流程使用。代理式應用可依營運需求呼叫已授權的工具，但原廠未公開模型、事件匯流排、代理編排框架或控制安全機制，因此不推定具體實作。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "智慧商務",
+      "description": "整合 POS、客流、商流與金流。 "
+    },
+    {
+      "name": "智慧場域",
+      "description": "整合人流、能源及行為資訊。 "
+    },
+    {
+      "name": "數位營運",
+      "description": "原廠規劃數位員工與代理式工作流程。"
+    }
+  ],
+  "use_case_examples": [
+    {
+      "title": "商場營運（假設情境）",
+      "scenario": "商場管理者需整合交易與設備營運資訊。",
+      "application": "透過平台整合資料並規劃跨系統工作流程。",
+      "expected_outcome": "減少人工彙整，實際效益需驗證。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "2026 法說會簡報",
+      "publisher": "騰雲科技",
+      "url": "https://www.turn2cloud.com/download/earningsCall/20260630_%E5%8F%B0%E6%96%B0%E8%AD%89%E5%88%B8%E7%B7%9A%E4%B8%8A%E5%85%AC%E9%96%8B%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83.pdf",
+      "published_date": "2026-06-30",
+      "source_type": "official"
+    },
+    {
+      "title": "集團解決方案",
+      "publisher": "騰雲集團",
+      "url": "https://www.turncloudgroup.com/solutions",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

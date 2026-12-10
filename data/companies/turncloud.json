@@ -1,0 +1,48 @@
+{
+  "id": "turncloud",
+  "name_zh": "騰雲科技服務",
+  "name_en": "Turn Cloud Technology Service",
+  "stock_code": "6870",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software",
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "retail-ai",
+    "ai-agent",
+    "technical-integration"
+  ],
+  "description": "整合零售交易、會員、支付、場域設備與數據分析，提供智慧商務及 AIoT 服務。",
+  "sources": [
+    {
+      "title": "公司官網",
+      "publisher": "騰雲科技",
+      "url": "https://www.turn2cloud.com/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "2026 法說會簡報",
+      "publisher": "騰雲科技",
+      "url": "https://www.turn2cloud.com/download/earningsCall/20260630_%E5%8F%B0%E6%96%B0%E8%AD%89%E5%88%B8%E7%B7%9A%E4%B8%8A%E5%85%AC%E9%96%8B%E6%B3%95%E4%BA%BA%E8%AA%AA%E6%98%8E%E6%9C%83.pdf",
+      "published_date": "2026-06-30",
+      "source_type": "official"
+    },
+    {
+      "title": "集團解決方案",
+      "publisher": "騰雲集團",
+      "url": "https://www.turncloudgroup.com/solutions",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
