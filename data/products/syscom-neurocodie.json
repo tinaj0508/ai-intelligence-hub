@@ -1,0 +1,49 @@
+{
+  "id": "syscom-neurocodie",
+  "company_id": "syscom",
+  "name": "NeuroCodie",
+  "category_ids": [
+    "ai_developer_tools"
+  ],
+  "chain_category_ids": [
+    "technical-integration"
+  ],
+  "product_overview": "NeuroCodie 是凌群提供的低程式碼 AI 開發平台，主要面向重複性較高且以資料庫應用為主的程式開發工作。平台依據作業需求產生適合的提示詞，再利用 OpenAI 生成對應程式碼，協助開發人員減少重複撰寫的工作。其定位不是完全取代軟體工程師，產出的程式仍需經過人工審查、測試及安全檢查，尤其涉及資料庫權限、交易及正式環境時。",
+  "feature_details": [
+    {
+      "name": "提示詞生成",
+      "description": "依作業需求產生最佳化提問詞。 "
+    },
+    {
+      "name": "程式碼生成",
+      "description": "利用 OpenAI 產生對應程式碼，面向資料庫應用主流程。"
+    }
+  ],
+  "technical_principle": "原廠公開流程為依作業需求生成提示詞，再由 OpenAI 產生程式碼。通用技術原理是語言模型依提示中的任務描述與上下文預測程式碼 token，逐步形成輸出；若需求缺少資料結構、介面或錯誤處理條件，生成結果可能不符合實際環境。因此實務上應以程式碼審查、單元測試及整合測試驗證輸出。原廠未在此頁揭露模型版本、提示詞最佳化演算法及自動測試機制。",
+  "technical_principle_basis": "mixed",
+  "workflow_steps": [
+    {
+      "title": "輸入作業需求",
+      "description": "提供程式開發需求。 "
+    },
+    {
+      "title": "產生提示詞",
+      "description": "平台依需求產出最佳化提問詞。 "
+    },
+    {
+      "title": "生成程式碼",
+      "description": "由 OpenAI 產生對應程式碼。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI 智能解決方案",
+      "url": "https://ai.syscom.com.tw/",
+      "publisher": "凌群電腦",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

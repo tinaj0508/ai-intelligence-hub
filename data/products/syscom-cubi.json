@@ -1,0 +1,36 @@
+{
+  "id": "syscom-cubi",
+  "company_id": "syscom",
+  "name": "SYSCOM Cubi",
+  "category_ids": [
+    "rag"
+  ],
+  "chain_category_ids": [
+    "rag",
+    "knowledge-management"
+  ],
+  "product_overview": "SYSCOM Cubi 是凌群自主研發的企業生成式 AI 解決方案，以 NeuroChain 檢索增強生成架構為核心，讓企業依照實際需求選擇雲端或地端大型語言模型。適合需要整合內部知識與生成式 AI 的組織，並可依資料敏感度與既有資訊環境評估模型選擇。原廠首頁未揭露完整文件連接器、權限繼承、授權費用及最低硬體規格，因此這些項目仍須在導入前確認。",
+  "feature_details": [
+    {
+      "name": "RAG 架構",
+      "description": "以自研 NeuroChain 作為核心。 "
+    },
+    {
+      "name": "模型選擇",
+      "description": "依使用需求選擇雲端或地端大型語言模型。"
+    }
+  ],
+  "technical_principle": "原廠確認 Cubi 採用 NeuroChain RAG 架構並支援選擇雲端或地端模型。以下為同類 RAG 技術通用原理：系統接收自然語言問題，從已建立的知識索引檢索相關內容，再將問題與檢索結果交給語言模型產生回答。這可使回答依據企業資料而非僅依模型訓練記憶，但仍須測試檢索品質、答案正確性及權限隔離。原廠未在此頁揭露向量資料庫、重排序或引用實作。",
+  "technical_principle_basis": "mixed",
+  "sources": [
+    {
+      "title": "AI 智能解決方案",
+      "url": "https://ai.syscom.com.tw/",
+      "publisher": "凌群電腦",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

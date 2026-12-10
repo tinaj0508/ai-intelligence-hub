@@ -1,0 +1,65 @@
+{
+  "id": "syscom",
+  "name_zh": "凌群電腦",
+  "name_en": "The SYSCOM Group",
+  "stock_code": "2453",
+  "exchange": "TWSE",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null,
+    "address": "萬華區峨眉街115號6樓"
+  },
+  "founded_year": 1975,
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "technical-integration",
+    "rag",
+    "ai-consulting"
+  ],
+  "description": "以系統整合、軟體開發、雲端與資安為核心，兼具自主 AI 應用研發及第三方雲端 AI 整合能力。",
+  "representative_products": [
+    "SYSCOM Cubi",
+    "NeuroChain",
+    "NeuroCodie"
+  ],
+  "website": "https://www.syscom.com.tw/",
+  "sources": [
+    {
+      "title": "公司介紹",
+      "url": "https://www.syscom.com.tw/SYS_Intro.aspx",
+      "publisher": "凌群電腦",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "AI 智能解決方案",
+      "url": "https://ai.syscom.com.tw/",
+      "publisher": "凌群電腦",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "總公司地址",
+      "url": "https://www.syscom.com.tw/index.aspx",
+      "publisher": "凌群電腦",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "人工智慧產業鏈簡介",
+      "url": "https://ic.tpex.org.tw/introduce.php?ic=5300&stk_code=5236",
+      "publisher": "櫃買中心",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
