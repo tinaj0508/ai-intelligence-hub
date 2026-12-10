@@ -1,0 +1,42 @@
+{
+  "id": "gutc",
+  "name_zh": "竹陞科技",
+  "name_en": "Grade Upon Technology",
+  "stock_code": "6739",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "新竹縣",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "smart_manufacturing",
+    "robotics"
+  ],
+  "chain_category_ids": [
+    "smart-manufacturing",
+    "vision-ai",
+    "robotics",
+    "edge-ai"
+  ],
+  "description": "整合工廠設備聯網、機器感官、異常偵測與遠程操控。",
+  "sources": [
+    {
+      "title": "公司介紹",
+      "publisher": "竹陞科技",
+      "url": "https://www.gutc.com.tw/zh/about-gutc/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "產品服務",
+      "publisher": "竹陞科技",
+      "url": "https://www.gutc.com.tw/zh/products-services/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

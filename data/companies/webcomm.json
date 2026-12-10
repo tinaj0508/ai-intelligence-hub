@@ -1,0 +1,35 @@
+{
+  "id": "webcomm",
+  "name_zh": "偉康科技",
+  "name_en": "WebComm Technology",
+  "stock_code": "6865",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-gateway",
+    "ai-governance",
+    "genbi",
+    "system-integration"
+  ],
+  "description": "提供企業智慧資安、數據治理及 AI 決策應用。",
+  "sources": [
+    {
+      "title": "產品與公司介紹",
+      "publisher": "偉康科技",
+      "url": "https://www.webcomm.com.tw/web/tw/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "gutc-smart-robot-operation",
+  "company_id": "gutc",
+  "name": "智慧機器人代操系統",
+  "category_ids": [
+    "robotics",
+    "physical_ai"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "smart-manufacturing"
+  ],
+  "product_overview": "智慧機器人代操系統屬於竹陞科技的智慧工廠產品線，面向半導體、封裝測試等需要設備操作與監控的製造環境。其方向是透過遠程操作及智慧控制降低人員必須在設備現場執行例行作業的需求，並與設備聯網及感測能力整合。實際支援的機台、機器人型號、可自主執行的任務及安全驗收條件仍需依專案確認。",
+  "technical_principle": "原廠將機器人代操列為智慧工廠產品，並說明其產品生態系整合代理式 AI 與實體 AI。通用原理是將感測資訊、任務指令與控制系統連接，透過控制介面執行設備操作並回收狀態。實際是否使用視覺定位、運動規劃、強化學習或特定機器人控制器並未在來源揭露，因此不將這些技術視為本產品已確認功能。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "機器人代操",
+      "description": "提供智慧工廠設備操作方案。"
+    },
+    {
+      "name": "遠程操作整合",
+      "description": "與工廠遠程控制產品線互補。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "公司介紹",
+      "publisher": "竹陞科技",
+      "url": "https://www.gutc.com.tw/zh/about-gutc/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "產品服務",
+      "publisher": "竹陞科技",
+      "url": "https://www.gutc.com.tw/zh/products-services/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "webcomm-nous-ai-gateway",
+  "company_id": "webcomm",
+  "name": "Nous AI 閘道平台",
+  "category_ids": [
+    "ai_gateway",
+    "ai_governance"
+  ],
+  "chain_category_ids": [
+    "ai-gateway",
+    "ai-governance"
+  ],
+  "product_overview": "Nous AI 閘道平台面向使用生成式 AI 的企業，提供集中式對話進出管理，讓企業在使用模型時能夠建立統一的安全治理入口。適合需要管理多部門 AI 使用情境、降低敏感資訊外流風險的組織。原廠首頁確認輸入與輸出把關的定位，但尚未揭露完整政策引擎、模型供應商清單、部署方式及授權費用，因此導入時應逐項確認。",
+  "technical_principle": "原廠確認平台集中管理生成式 AI 對話的輸入與輸出。通用 AI Gateway 架構通常位於應用與模型服務之間，接收請求後依企業政策檢查，再轉送模型並檢查回應。此架構可集中實施存取控制與資料治理，但具體是否提供敏感資料遮罩、提示注入偵測、模型路由及稽核紀錄，仍須依產品文件確認，不將通用功能直接視為已實作。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "集中入口",
+      "description": "提供生成式 AI 對話的統一進出管理。"
+    },
+    {
+      "name": "輸入輸出把關",
+      "description": "在模型使用過程中加入安全治理。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "產品與公司介紹",
+      "publisher": "偉康科技",
+      "url": "https://www.webcomm.com.tw/web/tw/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "webcomm-nous-ai-assistant",
+  "company_id": "webcomm",
+  "name": "Nous AI 營運助理平台",
+  "category_ids": [
+    "ai_agent",
+    "genbi_text_to_sql"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "genbi"
+  ],
+  "product_overview": "Nous AI 營運助理平台以聊天介面協助企業人員理解資料表及元數據，並提供自動生成 View 與 AP 的能力。其定位偏向企業資料應用與營運分析輔助，可減少人員查找資料結構及建立資料應用的負擔。適合已有資料平台但使用門檻較高的企業；實際支援的資料庫、生成物格式、查詢權限與部署條件仍須依原廠文件確認。",
+  "technical_principle": "原廠確認聊天介面可回答資料表或元數據問題並生成 View 與 AP。通用資料助理架構會利用資料結構與欄位描述作為上下文，將自然語言需求轉換為資料查詢或應用定義，再由資料系統執行或保存。是否使用特定 LLM、語意層、SQL 驗證或 RAG 尚未公開，不能推定其與其他 GenBI 產品採用相同架構。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "資料問答",
+      "description": "透過聊天介面理解資料表與元數據。"
+    },
+    {
+      "name": "生成資料應用",
+      "description": "原廠列出自動生成 View 與 AP。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "產品與公司介紹",
+      "publisher": "偉康科技",
+      "url": "https://www.webcomm.com.tw/web/tw/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
