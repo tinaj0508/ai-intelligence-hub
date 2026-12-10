@@ -42,10 +42,31 @@
       "publisher": "Nextlink",
       "published_date": null,
       "source_type": "official"
+    },
+    {
+      "title": "博弘雲端正式成為 Anthropic 經銷合作夥伴",
+      "publisher": "Nextlink",
+      "url": "https://www.nextlink.cloud/news/nextlink-becomes-anthropic-official-reseller-in-asia-for-claude/",
+      "published_date": "2026-01-23",
+      "source_type": "official"
+    },
+    {
+      "title": "博弘雲端榮獲 AWS AI Services 能力認證",
+      "publisher": "Nextlink",
+      "url": "https://www.nextlink.cloud/news/nextlink-receives-aws-ai-services-competency/",
+      "published_date": "2026-03-09",
+      "source_type": "official"
+    },
+    {
+      "title": "博弘雲端正式成為 OpenAI Select Partner",
+      "publisher": "遠東集團",
+      "url": "https://www.feg.com.tw/tw/news/news_detail.aspx?id=13333",
+      "published_date": "2026-07-20",
+      "source_type": "official"
     }
   ],
   "created_at": "2026-12-09",
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "stock_code": "6997",
   "exchange": "TPEx",
   "website": "https://www.nextlink.cloud/",
@@ -61,6 +82,7 @@
     "system-integration",
     "ai-consulting",
     "technical-integration",
-    "managed-services"
+    "managed-services",
+    "distribution"
   ]
 }

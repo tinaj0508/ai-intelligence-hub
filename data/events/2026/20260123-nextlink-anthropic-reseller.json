@@ -1,0 +1,26 @@
+{
+  "id": "20260123-nextlink-anthropic-reseller",
+  "title": "博弘雲端宣布成為 Anthropic 經銷合作夥伴",
+  "event_date": "2026-01-23",
+  "published_date": "2026-01-23",
+  "event_type": "distribution",
+  "company_ids": [
+    "nextlink",
+    "anthropic",
+    "aws"
+  ],
+  "summary": "博弘宣布取得 Anthropic 經銷合作資格，企業可經 AWS Bedrock 選用 Claude 模型建構生成式 AI 應用。",
+  "status": "announced",
+  "strategic_analysis": "經銷與雲端整合可降低企業採購及導入摩擦，但不代表博弘擁有 Claude 模型。",
+  "sources": [
+    {
+      "title": "博弘雲端正式成為 Anthropic 經銷合作夥伴",
+      "publisher": "Nextlink",
+      "url": "https://www.nextlink.cloud/news/nextlink-becomes-anthropic-official-reseller-in-asia-for-claude/",
+      "published_date": "2026-01-23",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

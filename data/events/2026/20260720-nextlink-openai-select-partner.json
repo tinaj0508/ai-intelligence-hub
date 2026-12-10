@@ -1,0 +1,25 @@
+{
+  "id": "20260720-nextlink-openai-select-partner",
+  "title": "博弘宣布加入 OpenAI Partner Network",
+  "event_date": "2026-07-20",
+  "published_date": "2026-07-20",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "nextlink",
+    "openai"
+  ],
+  "summary": "博弘成為 OpenAI Select Partner，合作方向為企業 AI 建置、部署與擴展。",
+  "status": "announced",
+  "strategic_analysis": "多模型合作有助於提供不同客戶需求的整合方案；未公開交易金額及排他條款。",
+  "sources": [
+    {
+      "title": "博弘雲端正式成為 OpenAI Select Partner",
+      "publisher": "遠東集團",
+      "url": "https://www.feg.com.tw/tw/news/news_detail.aspx?id=13333",
+      "published_date": "2026-07-20",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
