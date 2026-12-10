@@ -1,0 +1,30 @@
+{
+  "id": "palantir",
+  "name_zh": "帕蘭泰爾",
+  "name_en": "Palantir Technologies",
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "櫃買中心列為自然語言處理相關國際企業，企業資料整合與 AI 平台為研究方向。",
+  "sources": [
+    {
+      "title": "人工智慧產業鏈",
+      "publisher": "櫃買中心",
+      "url": "https://ic.tpex.org.tw/introduce.php?ic=5300&stk_code=5236",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

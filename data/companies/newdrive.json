@@ -1,0 +1,30 @@
+{
+  "id": "newdrive",
+  "name_zh": "新驅動",
+  "name_en": "新驅動",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "vertical_ai"
+  ],
+  "chain_category_ids": [
+    "vision-ai"
+  ],
+  "description": "FINDIT 列為交通、影像辨識及智慧系統新創。",
+  "sources": [
+    {
+      "title": "自駕車新創名錄",
+      "publisher": "FINDIT",
+      "url": "https://findit.sme.gov.tw/tw/Startup?SubCatIDs=67",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

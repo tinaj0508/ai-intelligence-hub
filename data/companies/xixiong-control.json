@@ -1,0 +1,30 @@
+{
+  "id": "xixiong-control",
+  "name_zh": "喜熊智控",
+  "name_en": "喜熊智控",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺中市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "robotics"
+  ],
+  "chain_category_ids": [
+    "edge-ai"
+  ],
+  "description": "FINDIT 列為無人機管理、工業自動化及智慧系統相關新創。",
+  "sources": [
+    {
+      "title": "自駕車新創名錄",
+      "publisher": "FINDIT",
+      "url": "https://findit.sme.gov.tw/tw/Startup?SubCatIDs=67",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

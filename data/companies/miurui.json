@@ -1,0 +1,30 @@
+{
+  "id": "miurui",
+  "name_zh": "繆睿",
+  "name_en": "繆睿",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "FINDIT 列為企業應用、聊天機器人、自然語言處理及語音辨識相關新創。",
+  "sources": [
+    {
+      "title": "AI Agent 新創名錄",
+      "publisher": "FINDIT",
+      "url": "https://findit.sme.gov.tw/Startup?SubCatIDs=27",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

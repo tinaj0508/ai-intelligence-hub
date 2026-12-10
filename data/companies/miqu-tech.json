@@ -1,0 +1,30 @@
+{
+  "id": "miqu-tech",
+  "name_zh": "覓取科技",
+  "name_en": "覓取科技",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "smart-manufacturing"
+  ],
+  "description": "FINDIT 列為資料整合、企業軟體、機器學習及製造相關新創。",
+  "sources": [
+    {
+      "title": "智慧系統新創名錄",
+      "publisher": "FINDIT",
+      "url": "https://findit.sme.gov.tw/tw/Startup?SubCatIDs=432",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
