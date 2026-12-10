@@ -1,0 +1,36 @@
+{
+  "id": "ares-hcp-ai",
+  "company_id": "ares",
+  "name": "HCP 人資 AI 助理",
+  "category_ids": [
+    "ai_agent",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "product_overview": "HCP 人資 AI 助理將自然語言操作加入既有人力資產管理系統，協助員工查詢人事資訊及辦理請假、加班等日常作業，降低人資人員處理例行問題的負擔。原廠提供外部大型語言模型及結合企業自建模型的整合方向，企業可依敏感資料的管理要求選擇方案。實際可操作的功能、身分驗證及審批權限需在導入時確認。",
+  "technical_principle": "原廠列出外部 LLM 與 MCP 結合自建 LLM 兩種架構方向。通用原理是模型理解員工自然語言意圖，將需求映射至可用的人資查詢或操作工具，再由既有系統處理業務規則並回傳結果。MCP 可作為工具與模型間的標準介面，但不自動保證資料安全；薪資及考勤仍須依使用者身分與權限控管。原廠未公開模型版本、工具清單及完整授權實作。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "自然語言操作",
+      "description": "支援日常人資查詢及申請。"
+    },
+    {
+      "name": "模型整合",
+      "description": "提供外部模型或企業自建模型整合方向。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "企業 AI 應用解決方案",
+      "url": "https://www.ares.com.tw/services/ai-solutions/",
+      "publisher": "資通電腦",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "ares-aml-ai",
+  "company_id": "ares",
+  "name": "ARES AML AI 解決方案",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "finance-ai"
+  ],
+  "product_overview": "ARES AML AI 解決方案將人工智慧加入金融機構既有洗錢防制作業，著重名單比對警報的二次篩選與文件審查輔助。其目標是降低大量誤報造成的人工負擔，協助合規人員集中處理較需關注的案件，而非以 AI 取代法定審查責任。適用於需要處理制裁名單、交易或文件比對的金融組織，實際成效應依資料分布及合規要求驗證。",
+  "technical_principle": "原廠說明 AI 可對配對核心產生的警報再次篩選，並透過文件辨識與 NLP 輔助分析。通用原理是先由既有規則或比對系統產生候選警報，再利用模型分析候選資料的相似度與上下文，提供審查排序或判斷輔助。文件處理可抽取相關文字並與合規條件比對。具體分類模型、閾值及訓練資料未公開；應特別驗證漏報風險及保留人工審查紀錄。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "警報二次篩選",
+      "description": "輔助辨別名單配對誤報。"
+    },
+    {
+      "name": "文件分析",
+      "description": "以辨識及 NLP 輔助合規審查。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "企業 AI 應用解決方案",
+      "url": "https://www.ares.com.tw/services/ai-solutions/",
+      "publisher": "資通電腦",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

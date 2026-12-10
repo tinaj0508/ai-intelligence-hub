@@ -1,0 +1,54 @@
+{
+  "id": "ares",
+  "name_zh": "資通電腦",
+  "name_en": "ARES International Corp.",
+  "stock_code": "2471",
+  "exchange": "TWSE",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "founded_year": 1980,
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services",
+    "enterprise_software",
+    "smart_manufacturing",
+    "fintech"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "smart-manufacturing",
+    "finance-ai",
+    "technical-integration"
+  ],
+  "description": "提供金融、製造、人資及資安軟體與系統整合服務，將 AI 功能整合至既有企業流程。",
+  "website": "https://www.ares.com.tw/",
+  "sources": [
+    {
+      "title": "公司簡介",
+      "url": "https://www.ares.com.tw/profile/",
+      "publisher": "資通電腦",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "企業 AI 應用解決方案",
+      "url": "https://www.ares.com.tw/services/ai-solutions/",
+      "publisher": "資通電腦",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "HCP 公司簡介",
+      "url": "https://hcp.ares.com.tw/profile/",
+      "publisher": "資通電腦",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ares-cimes-ai",
+  "company_id": "ares",
+  "name": "CiMES AI MES",
+  "category_ids": [
+    "computer_vision",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "vision-ai",
+    "smart-manufacturing"
+  ],
+  "product_overview": "CiMES AI MES 是資通電腦製造執行系統的智慧製造整合方案，將產線品質檢測、設備監控及自動化作業與工單、生產履歷及管理流程連接。適用於電子組裝、精密加工及其他需要品質追溯的製造業。企業可依現場需求選配視覺檢測、機聯網及機器手臂等功能，而非必須一次導入全部模組。實際模型、設備介面及驗收指標須依專案確認。",
+  "technical_principle": "原廠說明方案整合視覺檢測、IoT 與 MES。通用原理是由相機取得產品影像，辨識模型輸出瑕疵判定；設備感測資料則可用於異常分析及保養預警。MES 將檢測結果與工單、批次或設備紀錄關聯，支援追溯及管理決策。能源管理模組支援 Modbus 與 MQTT，但不能據此推定所有模組使用相同協定。原廠未公開視覺模型種類、訓練資料及推論硬體。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "視覺檢測",
+      "description": "辨識外觀瑕疵及製程異常。"
+    },
+    {
+      "name": "機聯網",
+      "description": "整合設備資料並支援保養預警。"
+    },
+    {
+      "name": "生產追溯",
+      "description": "將現場資訊與製造執行流程整合。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI MES 智慧解決方案",
+      "url": "https://cimes.ares.com.tw/products/module/ai-solutions.php",
+      "publisher": "資通電腦",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
