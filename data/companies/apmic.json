@@ -1,0 +1,33 @@
+{
+  "id": "apmic",
+  "name_zh": null,
+  "name_en": "APMIC",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_model",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "model-training",
+    "model-deployment"
+  ],
+  "description": "提供企業模型建構、蒸餾及系統整合工具，著重專用模型與推論效率。",
+  "sources": [
+    {
+      "title": "PrivModel",
+      "publisher": "APMIC",
+      "url": "https://www.apmic.ai/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.apmic.ai/",
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

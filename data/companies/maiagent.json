@@ -1,0 +1,41 @@
+{
+  "id": "maiagent",
+  "name_zh": "思邁智能",
+  "name_en": "MaiAgent",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "rag",
+    "knowledge-management",
+    "ai-governance"
+  ],
+  "description": "提供企業生成式 AI 平台，涵蓋員工工作助理、客服、代理開發與治理。",
+  "sources": [
+    {
+      "title": "關於思邁智能",
+      "publisher": "MaiAgent",
+      "url": "https://maiagent.ai/about",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "思邁智能企業資料",
+      "publisher": "FINDIT",
+      "url": "https://findit.sme.gov.tw/tw/Startup/S0xrbmNZaGxZK3VmWE8vTkpsd0ZzQT09/Basic",
+      "published_date": null,
+      "source_type": "government"
+    }
+  ],
+  "website": "https://maiagent.ai/",
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "profet-ai-domain-twin",
+  "company_id": "profet-ai",
+  "name": "Domain Twin",
+  "category_ids": [
+    "agentic_ai_platform",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "smart-manufacturing",
+    "mlops",
+    "ai-agent"
+  ],
+  "product_overview": "Domain Twin 是面向製造業的企業 AI 平台，將工程師的領域知識、工廠資料、預測模型及作業流程整合到可治理的環境。其目標是讓製程經驗能夠保留與重複使用，並協助工程人員在不必從零開發模型的情況下建立預測及代理應用。平台涵蓋自動機器學習、AI 生命週期管理與 AI Studio，適合需要跨部門推廣 AI 的製造企業。",
+  "technical_principle": "依公開產品資料，AutoML 負責結構化製造資料的機器學習及預測，AILM 管理 AI 專案、模型與 KPI，AI Studio 則將知識與流程組合為可執行任務的代理應用。三個模組分別處理預測、管理及生成式 AI 協作，並在治理框架下整合。這與僅模擬設備物理狀態的數位分身不同，重點在領域經驗與工作流程。實際模型演算法及部署拓撲未核實。",
+  "technical_principle_basis": "official",
+  "feature_details": [
+    {
+      "name": "AutoML",
+      "description": "支援無程式碼預測模型開發。"
+    },
+    {
+      "name": "AILM",
+      "description": "管理模型及 AI 專案 KPI。"
+    },
+    {
+      "name": "AI Studio",
+      "description": "建構受控的代理及知識應用。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Domain Twin 正式發表",
+      "publisher": "Profet AI",
+      "url": "https://profetai.com/newsroom/domain-twin-release/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "杰倫智能",
+      "publisher": "智慧產業",
+      "url": "https://www.icaa.org.tw/data-64154",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "apmic-privmodel",
+  "company_id": "apmic",
+  "name": "PrivModel",
+  "category_ids": [
+    "ai_developer_tools",
+    "ai_infrastructure"
+  ],
+  "chain_category_ids": [
+    "model-training"
+  ],
+  "product_overview": "PrivModel 是企業專用模型建構工具套件，讓團隊將基礎語言模型轉化為適合特定業務任務的模型。它以模型訓練與蒸餾為重點，而非單純提供聊天介面，適合有領域資料、GPU 資源及模型維護需求的企業。透過專用模型降低推論資源需求是其產品方向，但實際成本與準確率仍取決於資料品質、模型大小、任務及部署環境。",
+  "technical_principle": "原廠說明套件建構於 NVIDIA NeMo，支援持續預訓練、指令微調、蒸餾及 AI 回饋強化學習。持續預訓練用於領域知識適配，指令微調調整任務行為，蒸餾則以大型模型能力訓練較小模型；各流程可依需求選擇，不代表必須固定依序執行。原廠列出 H100、H200、B200 等相容 GPU。具體資料配方、損失函數及模型壓縮比例未公開。",
+  "technical_principle_basis": "mixed",
+  "feature_details": [
+    {
+      "name": "模型微調",
+      "description": "支援持續預訓練及指令微調。"
+    },
+    {
+      "name": "模型蒸餾",
+      "description": "支援由大型基礎模型建立輕量版本。"
+    },
+    {
+      "name": "GPU 相容",
+      "description": "原廠列出 H100、H200、B200。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "PrivModel",
+      "publisher": "APMIC",
+      "url": "https://www.apmic.ai/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "hardware_requirements": "原廠列出 NVIDIA H100、H200、B200 相容環境；最低配置未公開。",
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

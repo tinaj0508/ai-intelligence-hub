@@ -1,0 +1,48 @@
+{
+  "id": "profet-ai",
+  "name_zh": "杰倫智能",
+  "name_en": "Profet AI",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": "臺北市",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "smart_manufacturing",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "smart-manufacturing",
+    "mlops",
+    "ai-agent"
+  ],
+  "description": "提供製造業預測型 AI、模型生命週期管理及代理式 AI 平台。",
+  "sources": [
+    {
+      "title": "Domain Twin 正式發表",
+      "publisher": "Profet AI",
+      "url": "https://profetai.com/newsroom/domain-twin-release/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "杰倫智能公司介紹",
+      "publisher": "TPCA",
+      "url": "https://www.tpca.org.tw/web/company_infor.php?no=1394",
+      "published_date": null,
+      "source_type": "other"
+    },
+    {
+      "title": "杰倫智能",
+      "publisher": "智慧產業",
+      "url": "https://www.icaa.org.tw/data-64154",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "website": "https://profetai.com/",
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}

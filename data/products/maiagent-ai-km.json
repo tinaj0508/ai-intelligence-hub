@@ -1,0 +1,54 @@
+{
+  "id": "maiagent-ai-km",
+  "company_id": "maiagent",
+  "name": "AI KM",
+  "category_ids": [
+    "rag"
+  ],
+  "chain_category_ids": [
+    "rag",
+    "knowledge-management"
+  ],
+  "product_overview": "AI KM 是企業知識管理系統，將分散的文件、網頁及資料庫內容轉為可供自然語言查詢的知識資源。員工可透過問答尋找內部規章、產品規格或技術文件，並查看原始資料出處。平台支援多種檔案格式與企業權限繼承，適合需要兼顧知識共享及資料隔離的組織。其實際回答品質仍應以企業自身資料與測試題庫驗證，而非直接採用行銷準確率。",
+  "technical_principle": "依原廠說明，文件匯入後經解析、切片及向量化，形成可檢索的知識索引。查詢階段結合向量相似度與關鍵字搜尋，再以重排序模型挑選相關內容。Agentic RAG 進一步將複雜問題拆為子任務，安排多輪檢索並檢查結果，最後生成附來源的回答。權限控制限制可取得的知識範圍。具體向量資料庫、模型版本與驗證演算法未公開。",
+  "technical_principle_basis": "official",
+  "feature_details": [
+    {
+      "name": "混合檢索",
+      "description": "結合語意與關鍵字檢索並重排序。"
+    },
+    {
+      "name": "來源引用",
+      "description": "提供原始文件頁碼或段落。"
+    },
+    {
+      "name": "資料匯入",
+      "description": "支援文件、網頁及資料庫。"
+    }
+  ],
+  "sources": [
+    {
+      "title": "AI KM",
+      "publisher": "MaiAgent",
+      "url": "https://maiagent.ai/ai-km",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "workflow_steps": [
+    {
+      "title": "匯入文件",
+      "description": "解析、切片與向量化。"
+    },
+    {
+      "title": "多輪檢索",
+      "description": "依問題規劃檢索並驗證結果。"
+    },
+    {
+      "title": "生成回答",
+      "description": "回傳答案與來源引用。"
+    }
+  ],
+  "created_at": "2026-12-10",
+  "updated_at": "2026-12-10"
+}
