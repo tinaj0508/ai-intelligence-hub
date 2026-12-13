@@ -1,0 +1,38 @@
+{
+  "id": "lucidean",
+  "name_en": "Lucidean",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "ai_networking"
+  ],
+  "chain_category_ids": [
+    "ai-networking"
+  ],
+  "description": "發展資料中心光通訊技術，聚焦 AI 叢集內資料傳輸瓶頸。",
+  "sources": [
+    {
+      "title": "Lucidean raises $44 million",
+      "publisher": "Business Wire / StreetInsider",
+      "url": "https://www.streetinsider.com/Business%2BWire/Lucidean%2BRaises%2B%2444%2BMillion%2Bto%2BBreak%2Bthe%2BData%2BBottleneck%2BInside%2BAI%2BData%2BCenters/27458894.html",
+      "published_date": "2026-12-10",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Lucidean",
+      "publisher": "Lucidean",
+      "url": "https://www.lucidean-inc.com/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.lucidean-inc.com/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

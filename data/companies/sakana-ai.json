@@ -1,0 +1,32 @@
+{
+  "id": "sakana-ai",
+  "name_en": "Sakana AI",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "JP",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "ai_model",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "日本 AI 研究與開發公司，研究模型及企業應用，與日立合作探索資安與主權 AI。",
+  "sources": [
+    {
+      "title": "Hitachi and Sakana AI partnership",
+      "publisher": "Sakana AI",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://sakana.ai/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

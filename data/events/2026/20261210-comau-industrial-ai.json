@@ -1,0 +1,36 @@
+{
+  "id": "20261210-comau-industrial-ai",
+  "title": "Comau 推進電池製造與廠內物流工業 AI",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "research_milestone",
+  "company_ids": [
+    "comau"
+  ],
+  "summary": "Comau 於 12 月 10 日公告參與 euroFMX 與 GRAIL 研究，12 月 12 日媒體再報導；屬週末補錄而非新公告。",
+  "company_context": "Comau 為工業自動化及機器人企業。",
+  "product_details": "電池製造與廠內物流研究。",
+  "technical_details": "工業機器人、自動化及 AI 研究，未公開完整產品架構。",
+  "business_details": "歐洲研究專案，並非產品商用發布；金額未核實。",
+  "strategic_analysis": "工業 AI 研究著重實體生產流程而非單純聊天介面。",
+  "industry_analysis": "工廠導入仍須考量設備相容性、可靠度及安全。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Industrial AI for battery manufacturing and intralogistics",
+      "publisher": "Comau",
+      "url": "https://www.comau.com/en/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics/",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    },
+    {
+      "title": "Comau advances industrial AI",
+      "publisher": "Robotics and Automation News",
+      "url": "https://roboticsandautomationnews.com/2026/12/12/comau-advances-industrial-ai-in-battery-manufacturing-and-intralogistics/108623/",
+      "published_date": "2026-12-12",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

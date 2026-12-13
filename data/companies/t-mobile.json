@@ -1,0 +1,31 @@
+{
+  "id": "t-mobile",
+  "name_en": "T-Mobile US",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "chain_category_ids": [
+    "telecom"
+  ],
+  "description": "美國行動網路營運商，提供機器人連線合作。",
+  "sources": [
+    {
+      "title": "Serve Robotics and T-Mobile announce strategic partnership",
+      "publisher": "Serve Robotics",
+      "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-and-t-mobile-announce-strategic-partnership",
+      "published_date": "2026-12-11",
+      "source_type": "press_release"
+    }
+  ],
+  "website": "https://www.t-mobile.com/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "20261211-serve-robotics-t-mobile",
+  "title": "Serve Robotics 與 T-Mobile 宣布配送機器人合作",
+  "event_date": "2026-12-11",
+  "published_date": "2026-12-11",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "serve-robotics",
+    "t-mobile"
+  ],
+  "summary": "雙方宣布多年策略合作，利用 5G Advanced 支援配送機器人；初期規劃涉及約 1,700 台機器人。",
+  "company_context": "Serve 開發配送機器人；T-Mobile 提供行動網路。",
+  "product_details": "自主配送與機器人連線。",
+  "technical_details": "5G Advanced 與運算協作；端側和遠端任務分工未完整公開。",
+  "business_details": "合作規劃；金額與持股未公開。",
+  "strategic_analysis": "通訊網路可成為機器人規模化部署的一環。",
+  "industry_analysis": "仍需驗證連線可靠性、離線安全及單位配送經濟性。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Serve Robotics and T-Mobile announce strategic partnership",
+      "publisher": "Serve Robotics",
+      "url": "https://ir.serverobotics.com/news-releases/news-release-details/serve-robotics-and-t-mobile-announce-strategic-partnership",
+      "published_date": "2026-12-11",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

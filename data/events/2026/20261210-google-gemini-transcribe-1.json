@@ -1,0 +1,32 @@
+{
+  "id": "20261210-google-gemini-transcribe-1",
+  "title": "Google 公布 Gemini Transcribe 1",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "product_launch",
+  "company_ids": [
+    "google"
+  ],
+  "summary": "Google 公布語音轉文字模型 Gemini Transcribe 1，提供串流及非串流轉錄能力。",
+  "company_context": "Google 提供 AI 模型與雲端服務。",
+  "product_details": "語音轉錄、即時文字及批次音訊應用。",
+  "technical_details": "串流與非串流辨識；未公開的架構及訓練資料不推定。",
+  "business_details": "雲端模型服務；本報未核實定價。",
+  "strategic_analysis": "專用模型有助於將通用 AI 服務延伸至語音管線。",
+  "industry_analysis": "企業語音應用仍須依語言、延遲、正確率與費用進行實測。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Gemini Transcribe 1",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "product_ids": [
+    "google-gemini-transcribe-1"
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "cloudflare-clef-2",
+  "company_id": "cloudflare",
+  "name": "Clef 2",
+  "category_ids": [
+    "ai_developer_tools"
+  ],
+  "chain_category_ids": [
+    "model-deployment"
+  ],
+  "description": "Workers AI 上的決策模型，可輸入文字及影像等資料，回傳決策機率，適用於分類及路由。",
+  "product_overview": "Workers AI 上的決策模型，可輸入文字及影像等資料，回傳決策機率，適用於分類及路由。",
+  "feature_details": [
+    {
+      "name": "多模態決策",
+      "description": "支援文字與多張圖片的輸入。"
+    },
+    {
+      "name": "機率輸出",
+      "description": "以結構化結果提供決策機率。"
+    }
+  ],
+  "technical_principle": "官方文件描述混合專家模型及結構化決策輸出；應用可依機率門檻選擇後續處理路徑。",
+  "technical_principle_basis": "official",
+  "deployment": [
+    "cloud"
+  ],
+  "lifecycle": "ga",
+  "sources": [
+    {
+      "title": "Clef 2 on Workers AI",
+      "publisher": "Cloudflare",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    },
+    {
+      "title": "Clef 2 model documentation",
+      "publisher": "Cloudflare",
+      "url": "https://developers.cloudflare.com/workers-ai/models/clef-2/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

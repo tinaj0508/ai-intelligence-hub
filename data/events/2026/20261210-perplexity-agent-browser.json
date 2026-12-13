@@ -1,0 +1,32 @@
+{
+  "id": "20261210-perplexity-agent-browser",
+  "title": "Perplexity Agent API 新增瀏覽器工具",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "product_launch",
+  "company_ids": [
+    "perplexity"
+  ],
+  "summary": "Perplexity 介紹 Agent API 的瀏覽器能力，以 Chromium 存取網頁並擷取文字。",
+  "company_context": "Perplexity 提供 AI 搜尋與代理工具。",
+  "product_details": "開發者可讓代理取得網頁內容。",
+  "technical_details": "Chromium 瀏覽與文字擷取；完整沙箱機制未核實。",
+  "business_details": "雲端 API；收費依官方 API 規格。",
+  "strategic_analysis": "搜尋能力可延伸到網頁內容取得。",
+  "industry_analysis": "企業導入仍須處理網頁授權、提示注入與資料來源品質。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Introducing the Browser in the Agent API",
+      "publisher": "Perplexity",
+      "url": "https://www.perplexity.ai/zh-TW/hub/blog/introducing-the-browser-in-the-agent-api",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "product_ids": [
+    "perplexity-agent-api-browser"
+  ]
+}

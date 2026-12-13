@@ -1,0 +1,40 @@
+{
+  "id": "google-gemini-transcribe-1",
+  "company_id": "google",
+  "name": "Gemini Transcribe 1",
+  "category_ids": [
+    "asr_tts"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "語音轉文字模型，支援串流與非串流音訊處理，適用於轉錄及語音應用。",
+  "product_overview": "語音轉文字模型，支援串流與非串流音訊處理，適用於轉錄及語音應用。",
+  "feature_details": [
+    {
+      "name": "串流轉錄",
+      "description": "音訊持續輸入時產生轉錄結果。"
+    },
+    {
+      "name": "非串流轉錄",
+      "description": "完整音訊提交後取得文字。"
+    }
+  ],
+  "technical_principle": "通用原理：語音辨識系統將音訊訊號編碼為可處理的特徵，並解碼為文字。串流模式需增量處理；原廠未公開的模型內部架構不推定。",
+  "technical_principle_basis": "mixed",
+  "deployment": [
+    "cloud"
+  ],
+  "lifecycle": "ga",
+  "sources": [
+    {
+      "title": "Gemini Transcribe 1",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

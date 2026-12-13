@@ -1,0 +1,40 @@
+{
+  "id": "20261211-formosa-chemicals-aidc",
+  "title": "台化、南亞與富邦體系規劃 AI 資料中心",
+  "event_date": "2026-12-11",
+  "published_date": "2026-12-11",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "formosa-chemicals",
+    "nan-ya-plastics",
+    "fubon-financial"
+  ],
+  "summary": "台化、南亞與富邦體系宣布合作規劃 AI 資料中心，報導規模 80 MW、投資約新台幣 300 億元。",
+  "company_context": "台化及南亞為台塑企業成員；富邦金控旗下事業參與合作。",
+  "product_details": "AI 資料中心建設。",
+  "technical_details": "GPU、機櫃密度、冷卻及網路配置未公開；80 MW 不等於 GPU 實際功耗。",
+  "business_details": "合作意向與規劃，並非已完工或已交割。",
+  "strategic_analysis": "傳產資產與金融資源進入算力基礎設施。",
+  "industry_analysis": "須追蹤電力、許可、建設進度及客戶承諾。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "AI 資料中心合作公告",
+      "publisher": "台塑企業",
+      "url": "https://www.fpg.com.tw/tw/issue-news/2026/673",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    },
+    {
+      "title": "台化南亞富邦合作資料中心",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612110178.aspx",
+      "published_date": "2026-12-11",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "amount": 30000000000,
+  "currency": "TWD"
+}

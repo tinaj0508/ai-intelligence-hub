@@ -1,0 +1,30 @@
+{
+  "id": "20261210-ai2-next-olmo",
+  "title": "Ai2 與 Google Cloud 公布下一代 Olmo 研究進展",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "research_milestone",
+  "company_ids": [
+    "ai2",
+    "google"
+  ],
+  "summary": "Ai2 公布下一代 Olmo 研究，提及總參數 72.6B、啟用參數 4.1B，利用 Google Cloud TPU 及 MaxText。",
+  "company_context": "Ai2 為非營利研究機構；Google Cloud 提供運算基礎設施。",
+  "product_details": "下一代開放模型研究，非正式商用發布。",
+  "technical_details": "稀疏模型研究、TPU 與 MaxText。",
+  "business_details": "研究階段；尚未將研究公告視為產品正式供應。",
+  "strategic_analysis": "開放模型研究與雲端訓練工具互相促進。",
+  "industry_analysis": "總參數與啟用參數不同，不代表實際成本或效能已證實。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Ai2 and Google Cloud at NeurIPS",
+      "publisher": "Ai2",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

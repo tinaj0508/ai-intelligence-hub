@@ -1,0 +1,40 @@
+{
+  "id": "comau",
+  "name_en": "Comau",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "IT",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "robotics",
+    "smart_manufacturing"
+  ],
+  "chain_category_ids": [
+    "robotics",
+    "smart-manufacturing"
+  ],
+  "description": "工業自動化及機器人公司，參與電池製造與廠內物流 AI 研究。",
+  "sources": [
+    {
+      "title": "Industrial AI for battery manufacturing and intralogistics",
+      "publisher": "Comau",
+      "url": "https://www.comau.com/en/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics/",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    },
+    {
+      "title": "Comau hosts GRAIL partners and euRobotics board",
+      "publisher": "Comau",
+      "url": "https://www.comau.com/en/2026/12/02/comau-hosts-grail-partners-and-eurobotics-board-to-discuss-advanced-robotics-and-ai/",
+      "published_date": "2026-12-02",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.comau.com/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

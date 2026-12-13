@@ -1,0 +1,36 @@
+{
+  "id": "20261210-hyprlabs-delivery-robot",
+  "title": "Hyprlabs 發表配送機器人概念",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "product_launch",
+  "company_ids": [
+    "hyprlabs"
+  ],
+  "summary": "Hyprlabs 發表可適應不同配送環境的機器人；TechCrunch 於美國 12 月 11 日報導，台灣時間 12 月 12 日。",
+  "company_context": "Hyprlabs 為配送機器人開發公司。",
+  "product_details": "面向最後一哩配送的機器人。",
+  "technical_details": "機構設計與自主移動；完整感測與模型配置未公開。",
+  "business_details": "公布產品概念，試點預計 2027 年，非正式量產。",
+  "strategic_analysis": "配送場景需要兼顧路面與機構適應性。",
+  "industry_analysis": "須追蹤試點安全、法規與營運成本。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Hyprlabs announcement",
+      "publisher": "Business Wire / Fidelity",
+      "url": "https://www.fidelity.com/news/article/default/202612102100BIZWIRE_USPR_____20261210_BW566666",
+      "published_date": "2026-12-10",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Zoox co-founder’s delivery robot",
+      "publisher": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "published_date": "2026-12-11",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

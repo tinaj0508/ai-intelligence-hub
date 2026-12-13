@@ -1,0 +1,36 @@
+{
+  "id": "fubon-financial",
+  "name_en": "Fubon Financial Holding",
+  "name_zh": "富邦金控",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "fintech"
+  ],
+  "chain_category_ids": [],
+  "description": "金融控股公司，旗下事業參與台塑企業 AI 資料中心合作規劃。",
+  "sources": [
+    {
+      "title": "AI 資料中心合作公告",
+      "publisher": "台塑企業",
+      "url": "https://www.fpg.com.tw/tw/issue-news/2026/673",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    },
+    {
+      "title": "台化南亞富邦合作資料中心",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612110178.aspx",
+      "published_date": "2026-12-11",
+      "source_type": "news"
+    }
+  ],
+  "website": "https://www.fubon.com/financialholdings/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

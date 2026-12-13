@@ -1,0 +1,29 @@
+{
+  "id": "sea",
+  "name_en": "Sea Limited",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "SG",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [],
+  "description": "新加坡數位娛樂、電子商務及數位金融集團；公告資料中心投資計畫，尚非已完成產能。",
+  "sources": [
+    {
+      "title": "Data centre investment announcement",
+      "publisher": "Sea",
+      "url": "https://www.sea.com/news/431",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.sea.com/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

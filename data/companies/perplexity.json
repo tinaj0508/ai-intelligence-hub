@@ -1,0 +1,32 @@
+{
+  "id": "perplexity",
+  "name_en": "Perplexity AI",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "ai_model",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "AI 搜尋與代理工具供應商，提供搜尋、瀏覽及代理 API。",
+  "sources": [
+    {
+      "title": "Introducing the Browser in the Agent API",
+      "publisher": "Perplexity",
+      "url": "https://www.perplexity.ai/zh-TW/hub/blog/introducing-the-browser-in-the-agent-api",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.perplexity.ai/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

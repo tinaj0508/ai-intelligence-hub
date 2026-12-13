@@ -1,0 +1,33 @@
+{
+  "id": "hitachi",
+  "name_en": "Hitachi, Ltd.",
+  "name_zh": "日立製作所",
+  "headquarters": {
+    "country_code": "JP",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "it_services",
+    "smart_manufacturing"
+  ],
+  "chain_category_ids": [
+    "system-integration",
+    "smart-manufacturing"
+  ],
+  "description": "提供工業、資訊與營運技術系統的日本企業，與 Sakana AI 探索資安等應用。",
+  "sources": [
+    {
+      "title": "Hitachi and Sakana AI partnership",
+      "publisher": "Sakana AI",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.hitachi.com/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

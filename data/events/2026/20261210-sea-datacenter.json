@@ -1,0 +1,31 @@
+{
+  "id": "20261210-sea-datacenter",
+  "title": "Sea 公布新加坡資料中心投資規劃",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "sea"
+  ],
+  "summary": "Sea 公告資料中心規劃，涉及 40 MW 與十年約 12 億新加坡元投資。",
+  "company_context": "Sea 為新加坡數位服務集團。",
+  "product_details": "資料中心建設與數位基礎設施。",
+  "technical_details": "GPU 型號、實際上線算力及設備配置未公開。",
+  "business_details": "為投資規劃，非已完工；實際支出依未來進度。",
+  "strategic_analysis": "資料中心可支援長期數位服務需求。",
+  "industry_analysis": "區域算力投資同時受電力、土地及核准條件限制。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Data centre investment announcement",
+      "publisher": "Sea",
+      "url": "https://www.sea.com/news/431",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "amount": 1200000000,
+  "currency": "SGD"
+}

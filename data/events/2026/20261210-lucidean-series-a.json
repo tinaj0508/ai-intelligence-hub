@@ -1,0 +1,31 @@
+{
+  "id": "20261210-lucidean-series-a",
+  "title": "Lucidean 宣布 4,400 萬美元 A 輪募資",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "funding",
+  "company_ids": [
+    "lucidean"
+  ],
+  "summary": "Lucidean 公布 4,400 萬美元 A 輪融資，由 Socratic Partners 領投，發展 AI 資料中心光通訊技術。",
+  "company_context": "Lucidean 發展光通訊；Socratic Partners 為本輪領投方。",
+  "product_details": "AI 資料中心內資料傳輸。",
+  "technical_details": "光通訊技術；完整產品規格與商用時程尚未核實。",
+  "business_details": "募資公告；未公開持股比例。",
+  "strategic_analysis": "資本投入運算節點間資料傳輸瓶頸。",
+  "industry_analysis": "AI 叢集效能並非只取決於加速器，也受互連成本及功耗影響。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Lucidean raises $44 million",
+      "publisher": "Business Wire / StreetInsider",
+      "url": "https://www.streetinsider.com/Business%2BWire/Lucidean%2BRaises%2B%2444%2BMillion%2Bto%2BBreak%2Bthe%2BData%2BBottleneck%2BInside%2BAI%2BData%2BCenters/27458894.html",
+      "published_date": "2026-12-10",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "amount": 44000000,
+  "currency": "USD"
+}

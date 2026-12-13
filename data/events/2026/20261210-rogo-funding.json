@@ -1,0 +1,31 @@
+{
+  "id": "20261210-rogo-funding",
+  "title": "Rogo 募資 4 億美元，估值 37.5 億美元",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "funding",
+  "company_ids": [
+    "rogo"
+  ],
+  "summary": "Reuters 報導金融 AI 公司 Rogo 募資 4 億美元，估值 37.5 億美元。",
+  "company_context": "Rogo 為金融專業工作流程 AI 公司。",
+  "product_details": "服務投資銀行等金融專業使用者。",
+  "technical_details": "模型供應商及完整架構未核實。",
+  "business_details": "募資金額與估值為不同指標，持股比例未公開。",
+  "strategic_analysis": "金融垂直 AI 能以專業流程形成差異化。",
+  "industry_analysis": "金融導入須關注來源可追溯性、資料權限與稽核。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Rogo hits $3.75 billion valuation",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/legal/transactional/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/",
+      "published_date": "2026-12-10",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "amount": 400000000,
+  "currency": "USD"
+}

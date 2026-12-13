@@ -1,0 +1,37 @@
+{
+  "id": "perplexity-agent-api-browser",
+  "company_id": "perplexity",
+  "name": "Agent API Browser",
+  "category_ids": [
+    "ai_developer_tools",
+    "ai_agent"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "供代理 API 使用的瀏覽工具，以 Chromium 瀏覽網頁並擷取文字，供模型取得網頁內容。",
+  "product_overview": "供代理 API 使用的瀏覽工具，以 Chromium 瀏覽網頁並擷取文字，供模型取得網頁內容。",
+  "feature_details": [
+    {
+      "name": "瀏覽網頁",
+      "description": "透過瀏覽器工具存取頁面並擷取文字。"
+    }
+  ],
+  "technical_principle": "官方描述以 Chromium 為瀏覽基礎；通用代理流程由模型決定是否呼叫工具，再使用擷取的內容完成任務。未公開的隔離與執行細節不推定。",
+  "technical_principle_basis": "mixed",
+  "deployment": [
+    "cloud"
+  ],
+  "lifecycle": "ga",
+  "sources": [
+    {
+      "title": "Introducing the Browser in the Agent API",
+      "publisher": "Perplexity",
+      "url": "https://www.perplexity.ai/zh-TW/hub/blog/introducing-the-browser-in-the-agent-api",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

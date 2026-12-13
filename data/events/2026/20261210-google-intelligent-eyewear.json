@@ -1,0 +1,29 @@
+{
+  "id": "20261210-google-intelligent-eyewear",
+  "title": "Google 推進智慧眼鏡產品",
+  "event_date": "2026-12-10",
+  "published_date": "2026-12-10",
+  "event_type": "product_update",
+  "company_ids": [
+    "google"
+  ],
+  "summary": "Google 公布智慧眼鏡相關產品資訊，聚焦免手持 AI 互動、影像及翻譯情境。",
+  "company_context": "Google 提供 Android、Gemini 與 XR 生態。",
+  "product_details": "語音互動、相機資訊及翻譯。",
+  "technical_details": "涉及相機、語音與 AI 助理；具體運算分工未核實。",
+  "business_details": "各款產品上市與定價依個別公告，不推定。",
+  "strategic_analysis": "AI 入口從手機延伸至可穿戴裝置。",
+  "industry_analysis": "穿戴式 AI 的價值受續航、隱私及使用情境共同影響。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Google intelligent eyewear",
+      "publisher": "Google",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

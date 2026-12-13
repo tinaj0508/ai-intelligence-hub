@@ -1,0 +1,39 @@
+{
+  "id": "cloudflare",
+  "name_en": "Cloudflare",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud",
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "model-deployment"
+  ],
+  "description": "提供網路、資安及開發者平台，Workers AI 提供模型推論服務。",
+  "sources": [
+    {
+      "title": "Clef 2 on Workers AI",
+      "publisher": "Cloudflare",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    },
+    {
+      "title": "Clef 2 model documentation",
+      "publisher": "Cloudflare",
+      "url": "https://developers.cloudflare.com/workers-ai/models/clef-2/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "website": "https://www.cloudflare.com/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

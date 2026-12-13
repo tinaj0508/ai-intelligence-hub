@@ -1,0 +1,32 @@
+{
+  "id": "ai2",
+  "name_en": "Allen Institute for AI",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "nonprofit",
+  "industry_ids": [
+    "ai_model"
+  ],
+  "chain_category_ids": [
+    "llm",
+    "model-training"
+  ],
+  "description": "非營利 AI 研究機構，開發開放模型 Olmo 並研究模型訓練。",
+  "sources": [
+    {
+      "title": "Ai2 and Google Cloud at NeurIPS",
+      "publisher": "Ai2",
+      "url": "https://allenai.org/blog/google-cloud-neurips",
+      "published_date": "2026-12-10",
+      "source_type": "official"
+    }
+  ],
+  "website": "https://allenai.org/",
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}

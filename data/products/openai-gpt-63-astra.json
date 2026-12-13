@@ -1,0 +1,44 @@
+{
+  "id": "openai-gpt-63-astra",
+  "company_id": "openai",
+  "name": "GPT-6.3 Astra",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "OpenAI 高階模型，面向複雜分析、程式設計及研究等任務。",
+  "product_overview": "OpenAI 高階模型，面向複雜分析、程式設計及研究等任務。",
+  "feature_details": [
+    {
+      "name": "複雜任務",
+      "description": "支援需要較深推理的研究與分析工作。"
+    }
+  ],
+  "technical_principle": "官方提供模型發布與部署安全資訊；具體模型參數、訓練資料及內部架構未公開。",
+  "technical_principle_basis": "official",
+  "deployment": [
+    "cloud"
+  ],
+  "lifecycle": "ga",
+  "sources": [
+    {
+      "title": "Model release notes",
+      "publisher": "OpenAI",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "publisher": "OpenAI",
+      "url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13",
+  "model_origin": "in_house"
+}

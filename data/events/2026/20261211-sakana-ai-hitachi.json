@@ -1,0 +1,30 @@
+{
+  "id": "20261211-sakana-ai-hitachi",
+  "title": "Sakana AI 與日立宣布合作",
+  "event_date": "2026-12-11",
+  "published_date": "2026-12-11",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "sakana-ai",
+    "hitachi"
+  ],
+  "summary": "Sakana AI 與日立合作，聚焦資安及主權 AI 等領域，結合 AI 研究與日立工業、營運技術。",
+  "company_context": "Sakana AI 為日本 AI 公司；日立提供工業與資訊系統。",
+  "product_details": "探索 Fugu Cyber 等相關資安應用及企業 AI。",
+  "technical_details": "AI 與營運技術結合，完整部署架構未公開。",
+  "business_details": "合作公告；金額、股權與商用時程未公開。",
+  "strategic_analysis": "模型公司可藉大型工業夥伴接觸真實企業需求。",
+  "industry_analysis": "OT 資安與主權 AI 的導入重視資料控制及安全測試。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Hitachi and Sakana AI partnership",
+      "publisher": "Sakana AI",
+      "url": "https://sakana.ai/hitachi-sakanaai/",
+      "published_date": "2026-12-11",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-13",
+  "updated_at": "2026-12-13"
+}
