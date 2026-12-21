@@ -1,0 +1,39 @@
+{
+  "id": "20261214-openai-human-understanding",
+  "title": "OpenAI 公布維持人類理解與控制的研究方向",
+  "event_date": "2026-12-14",
+  "published_date": "2026-12-14",
+  "event_type": "other",
+  "company_ids": [
+    "openai"
+  ],
+  "company_roles": [
+    {
+      "company_id": "openai",
+      "role": "primary"
+    }
+  ],
+  "summary": "OpenAI 公布超級智慧研究治理方向，主張模型能力提升時仍應維持人類理解及問責，並使遞迴式自我改進研究受人類指導。這是研究方向聲明，並非新模型發布。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "published_date": "2026-12-14",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "OpenAI 開發通用 AI 模型與應用。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": null,
+  "strategic_analysis": "高自主性研究 Agent 的部署，除了成果指標，也需要可理解性及責任歸屬。",
+  "industry_analysis": "模型研究治理逐漸與模型能力並列成為發展目標。",
+  "tags": [
+    "AI 治理",
+    "研究治理"
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}

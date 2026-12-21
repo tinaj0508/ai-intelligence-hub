@@ -1,0 +1,47 @@
+{
+  "id": "20261215-apmic-sovereign-ai-report",
+  "title": "APMIC 發布台灣自主 AI 發展年度趨勢報告",
+  "event_date": "2026-12-15",
+  "published_date": "2026-12-15",
+  "event_type": "research_milestone",
+  "company_ids": [
+    "apmic"
+  ],
+  "company_roles": [
+    {
+      "company_id": "apmic",
+      "role": "primary"
+    }
+  ],
+  "summary": "APMIC 首度發布自主 AI 趨勢報告。其 2026 年已簽約專案中，64% 採地端、36% 採混合雲，82% 提出資料主權與資安合規需求；2026 年 1 至 9 月提出需求的不重複企業數較 2025 全年增加 147%。這些數據來自 APMIC 專案，不代表台灣全市場。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "2026 台灣自主 AI 發展年度趨勢報告",
+      "publisher": "APMIC",
+      "url": "https://www.apmic.ai/2026-taiwan-sovereign-ai-development-trends-report",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "APMIC 發布自主 AI 趨勢報告",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/amp/story/5612/9941855",
+      "published_date": "2026-12-15",
+      "source_type": "news"
+    }
+  ],
+  "company_context": "亞太智能機器（APMIC）提供企業自主 AI 平台及導入服務。",
+  "product_details": null,
+  "technical_details": "報告關注企業資料治理、模型客製化與非結構化文件解析。",
+  "business_details": "地端與混合雲是該公司已簽約自主 AI 專案的部署模式。",
+  "strategic_analysis": "企業可能優先確立資料、模型及部署環境的控制權，再評估 AI 應用規模。",
+  "industry_analysis": "具備地端部署及混合雲整合能力的供應商有機會受惠，但單一家供應商樣本不可直接推論市場占有率。",
+  "tags": [
+    "主權 AI",
+    "地端部署",
+    "混合雲"
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}

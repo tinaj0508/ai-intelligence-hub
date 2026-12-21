@@ -1,0 +1,43 @@
+{
+  "id": "20261217-cohere-north-code",
+  "title": "Cohere 推出具備集中治理的企業 AI 程式開發平台 North Code",
+  "event_date": "2026-12-17",
+  "published_date": "2026-12-17",
+  "event_type": "product_launch",
+  "company_ids": [
+    "cohere"
+  ],
+  "company_roles": [
+    {
+      "company_id": "cohere",
+      "role": "primary"
+    }
+  ],
+  "summary": "Cohere 發布 North Code，提供程式開發、程式碼審查與維護 Agent，支援企業集中設定模型、命令、工具、MCP 及人工審核政策，並記錄模型使用與費用。",
+  "status": "commercially_available",
+  "sources": [
+    {
+      "title": "Introducing North Code",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "published_date": "2026-12-17",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "Cohere 提供企業 AI 模型及工作平台。",
+  "product_details": "涵蓋程式實作、測試、PR 審查及背景自動化；可選用安全審查功能。",
+  "technical_details": "模型可由企業核准的多家供應商提供，集中治理層控制模型呼叫與權限；可選用 Cohere 自研資安能力模型。",
+  "business_details": "目前提供 Cohere 專屬基礎設施部署；企業自有雲與地端部署預計 2027 年提供，尚非現有功能。",
+  "strategic_analysis": "企業程式開發 Agent 的差異化不只在程式能力，也包括可控制的模型與部署環境。",
+  "industry_analysis": "AI 工程工具逐步從個人輔助轉向集中治理與風險管理。",
+  "product_ids": [
+    "cohere-north-code"
+  ],
+  "tags": [
+    "AI Coding",
+    "MCP",
+    "AI 治理"
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}

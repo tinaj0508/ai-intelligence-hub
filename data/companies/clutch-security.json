@@ -1,0 +1,49 @@
+{
+  "id": "clutch-security",
+  "name_zh": null,
+  "name_en": "Clutch Security",
+  "aliases": [
+    "Clutch"
+  ],
+  "headquarters": {
+    "country_code": "IL",
+    "admin_area": null,
+    "city": "Tel Aviv",
+    "coordinates": null
+  },
+  "founded_year": 2023,
+  "company_type": "startup",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "chain_category_ids": [
+    "ai-governance"
+  ],
+  "description": "非人類身分資安業者，協助企業發現、管理及保護機器身分與 AI Agent 身分。",
+  "website": "https://www.clutch.security/",
+  "sources": [
+    {
+      "title": "About Clutch Security",
+      "publisher": "Clutch Security",
+      "url": "https://www.clutch.security/about-us",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Clutch Security company profile",
+      "publisher": "Fortune",
+      "url": "https://www.fortune.com/company/clutch-security/",
+      "published_date": null,
+      "source_type": "news"
+    },
+    {
+      "title": "Intent to acquire Clutch Security",
+      "publisher": "Palo Alto Networks",
+      "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
+      "published_date": "2026-12-17",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}

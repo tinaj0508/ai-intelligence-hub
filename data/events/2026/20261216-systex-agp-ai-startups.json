@@ -1,0 +1,52 @@
+{
+  "id": "20261216-systex-agp-ai-startups",
+  "title": "精誠第九屆 AGP 選出七家 AI 新創並布局日本",
+  "event_date": "2026-12-16",
+  "published_date": "2026-12-16",
+  "event_type": "other",
+  "company_ids": [
+    "systex",
+    "apmic"
+  ],
+  "company_roles": [
+    {
+      "company_id": "systex",
+      "role": "primary"
+    },
+    {
+      "company_id": "apmic",
+      "role": "other"
+    }
+  ],
+  "summary": "精誠新創團隊計畫第九屆選出七家團隊，領域涵蓋語言模型、智慧文件、工業感測、資料平台、AI 研發及保險科技，將日本列入國際市場發展重點。入選名單包括 APMIC、Logtek、PGYLAB、SmartTag、StreamActivate、Tricuss 及 RobinStech。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "精誠資訊新創團隊計畫選出7家團隊",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/amp/story/5612/9944301",
+      "published_date": "2026-12-16",
+      "source_type": "news"
+    },
+    {
+      "title": "精誠AGP計畫 將日本列入國際市場發展重點",
+      "publisher": "鉅亨網",
+      "url": "https://news.cnyes.com/news/id/6696324",
+      "published_date": "2026-12-17",
+      "source_type": "news"
+    }
+  ],
+  "company_context": "精誠資訊為資訊服務和系統整合業者；APMIC 為入選團隊之一，提供自主 AI 技術。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": "計畫協助新創對接企業需求與市場驗證，並探索海外市場，未宣稱對所有團隊完成投資或簽署商業合約。",
+  "strategic_analysis": "SI 可扮演企業客戶與 AI 新創之間的需求轉譯及導入協調角色。",
+  "industry_analysis": "跨產業 AI 產品從技術驗證進入市場驗證，通路與在地企業需求同樣重要。",
+  "tags": [
+    "AI 新創",
+    "SI",
+    "日本市場"
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}

@@ -1,0 +1,51 @@
+{
+  "id": "20261217-palo-alto-networks-clutch-security",
+  "title": "Palo Alto Networks 宣布擬收購 Clutch Security",
+  "event_date": "2026-12-17",
+  "published_date": "2026-12-17",
+  "event_type": "acquisition",
+  "company_ids": [
+    "palo-alto-networks",
+    "clutch-security"
+  ],
+  "company_roles": [
+    {
+      "company_id": "palo-alto-networks",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "clutch-security",
+      "role": "acquired"
+    }
+  ],
+  "summary": "Palo Alto Networks 宣布擬收購非人類身分資安業者 Clutch Security。交易須符合交割條件，預期在 Palo Alto Networks 2027 會計年度第三季完成，尚未交割。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Intent to acquire Clutch Security",
+      "publisher": "Palo Alto Networks",
+      "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-clutch-security-to-discover-and-secure-all-ai-agent-identities-across-the-enterprise",
+      "published_date": "2026-12-17",
+      "source_type": "press_release"
+    }
+  ],
+  "company_context": "Palo Alto Networks 提供企業資安平台；Clutch Security 提供非人類身分及 AI Agent 身分治理。",
+  "product_details": "預計交易完成後將 Clutch 整合至 Prisma AIRS，以持續發現 Agent、評估身分風險及改善安全設定。",
+  "technical_details": "Clutch 的 Identity Lineage Graph 將非人類身分、Agent、API 金鑰和憑證與來源、使用人員及可存取資源連結。",
+  "business_details": "交易金額未公開；原廠預定繼續服務 Clutch 客戶，並於完成收購後提供整合。",
+  "strategic_analysis": "Agent 身分治理與模型安全可能成為企業 AI 資安平台的互補能力。",
+  "industry_analysis": "企業 AI 安全治理需要掌握機器憑證及 Agent 授權，而非僅檢查模型輸入輸出。",
+  "relationship_ids": [
+    "palo-alto-networks-acquisition-clutch-security"
+  ],
+  "product_ids": [
+    "palo-alto-prisma-airs"
+  ],
+  "tags": [
+    "AI 安全",
+    "NHI",
+    "身分治理"
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "20261218-asus-tiraa-launch",
+  "title": "台灣智慧機器人應用聯盟成立，華碩共同執行長擔任會長",
+  "event_date": "2026-12-18",
+  "published_date": "2026-12-18",
+  "event_type": "other",
+  "company_ids": [
+    "asus"
+  ],
+  "company_roles": [
+    {
+      "company_id": "asus",
+      "role": "primary"
+    }
+  ],
+  "summary": "台灣智慧機器人應用聯盟（TIRAA）12 月 18 日宣告成立，由華碩共同執行長胡書賓擔任會長，會員逾 300 家，聚焦國產供應鏈、國際合作及商業應用落地。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "台灣機器人聯盟啟動",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612180302.aspx",
+      "published_date": "2026-12-18",
+      "source_type": "news"
+    },
+    {
+      "title": "台灣智慧機器人應用聯盟成立",
+      "publisher": "Taiwan News",
+      "url": "https://www.taiwannews.com.tw/zh/news/6490724",
+      "published_date": "2026-12-19",
+      "source_type": "news"
+    }
+  ],
+  "company_context": "華碩為電腦與 AI 運算硬體、系統供應商；TIRAA 為產業聯盟，而非華碩單一企業產品。",
+  "product_details": null,
+  "technical_details": "聯盟規畫推進感測、控制、運算及系統整合等機器人模組與安全驗證。",
+  "business_details": "聚焦醫療、餐飲、物流及巡檢場域的商用驗證，未宣稱已完成個別商業合作。",
+  "strategic_analysis": "跨產業合作可降低各企業重複開發模組與場域驗證的成本。",
+  "industry_analysis": "Physical AI 的商業化同時需要零組件供應、自主技術和場域整合。",
+  "tags": [
+    "Physical AI",
+    "機器人",
+    "供應鏈"
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}

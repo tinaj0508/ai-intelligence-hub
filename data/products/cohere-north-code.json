@@ -1,0 +1,49 @@
+{
+  "id": "cohere-north-code",
+  "company_id": "cohere",
+  "name": "North Code",
+  "category_ids": [
+    "agentic_ai_platform",
+    "ai_governance"
+  ],
+  "chain_category_ids": [
+    "ai-agent",
+    "ai-governance"
+  ],
+  "description": "企業程式開發 Agent 平台，集中管理安全政策、模型、權限及費用。",
+  "product_overview": "面向企業軟體開發與資安團隊，North Code 將程式實作、審查、測試及背景維護自動化納入集中治理層。管理者可核准模型供應商及 MCP 連線，設定人工審核、預算和使用政策，並透過稽核紀錄掌握模型呼叫。平台目前支援專屬 Cohere 基礎設施，企業自有雲與地端部署為後續規畫。",
+  "feature_details": [
+    {
+      "name": "程式開發 Agent",
+      "description": "依任務修改程式碼、執行測試並交由工程師審查。"
+    },
+    {
+      "name": "安全審查",
+      "description": "可選擇針對 PR 使用 Cohere 自研具資安能力的模型偵測問題。"
+    },
+    {
+      "name": "集中治理",
+      "description": "管理者設定模型、工具與命令許可、預算及審核政策。"
+    }
+  ],
+  "technical_principle": "Agent 根據工程任務與核准的程式庫和工具執行開發或審查。模型呼叫經集中治理層依企業政策管制，管理者可記錄呼叫並設定預算。MCP 提供與核准的程式碼託管、工單及持續整合工具連線的機制。實作與審查成果由工程師核准後交付；完整模型內部架構未公開。",
+  "technical_principle_basis": "official",
+  "deployment": [
+    "cloud"
+  ],
+  "model_origin": "hybrid",
+  "launch_date": "2026-12-17",
+  "lifecycle": "ga",
+  "official_url": "https://cohere.com/blog/introducing-north-code",
+  "sources": [
+    {
+      "title": "Introducing North Code",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "published_date": "2026-12-17",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}

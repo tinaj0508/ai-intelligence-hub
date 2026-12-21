@@ -1,0 +1,47 @@
+{
+  "id": "20261215-cloudflare-ai-compute-agreement",
+  "title": "Cloudflare 簽署超過 86 億美元的 AI 運算與雲端服務協議",
+  "event_date": "2026-12-15",
+  "published_date": "2026-12-15",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "cloudflare"
+  ],
+  "company_roles": [
+    {
+      "company_id": "cloudflare",
+      "role": "primary"
+    }
+  ],
+  "summary": "Cloudflare 美國時間 12 月 14 日宣布與未具名美國 AI 公司簽署七年期協議，總值超過 86 億美元，包括 79 億美元 CPU 運算基礎設施合約及逾 7.5 億美元雲端服務承諾。",
+  "status": "agreement_signed",
+  "sources": [
+    {
+      "title": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+      "publisher": "Cloudflare",
+      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/",
+      "published_date": "2026-12-15",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Cloudflare signs $8.6 billion AI deal, raises revenue forecasts",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/",
+      "published_date": "2026-12-15",
+      "source_type": "news"
+    }
+  ],
+  "company_context": "Cloudflare 提供全球連通雲、網路資安及分散式運算服務。",
+  "product_details": null,
+  "technical_details": "CPU 運算服務支援 AI Agent 的一般運算工作，具體硬體配置與客戶未公布。",
+  "business_details": "七年期；客戶名稱未公開，不建立推測性企業關係。",
+  "strategic_analysis": "Agent 工作流程除了模型推論，還需要大量通用運算以執行工具與業務邏輯。",
+  "industry_analysis": "AI 基礎設施需求不只限於 GPU，CPU 與雲端執行環境也可能受益。",
+  "tags": [
+    "AI Agent",
+    "CPU",
+    "雲端運算"
+  ],
+  "created_at": "2026-12-21",
+  "updated_at": "2026-12-21"
+}
