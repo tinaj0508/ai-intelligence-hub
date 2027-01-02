@@ -23,7 +23,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 - <<'PY'
-          import json,os,re,base64,datetime,urllib.request as http,urllib.error
+          import time,json,os,re,base64,datetime,urllib.request as http,urllib.error
           root='https://api.github.com/repos/tinaj0508/ai-intelligence-hub/'
           def api(path,body=None):
               req=http.Request((root+path).rstrip('/'),headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'},data=json.dumps(body).encode() if body else None,method='PUT' if body else 'GET')
@@ -44,6 +44,10 @@ jobs:
                   if not m:continue
                   pp='pulls/'+m[1]
                   pr=api(pp)
+                  for delay in (3,6):
+                      if pr['merged'] or pr['mergeable'] is not None:break
+                      time.sleep(delay)
+                      pr=api(pp)
                   if pr['user']['login']!='tinaj0508' or pr['head']['repo']['full_name']!='tinaj0508/ai-intelligence-hub':break
                   row=rows[pp]=dict(keep(pr,'state draft mergeable mergeable_state merged body changed_files'),user={'login':'tinaj0508'})
                   for side in ['base','head']:row[side]=dict(keep(pr[side],'ref sha'),repo=keep(pr[side]['repo'],'full_name'))
