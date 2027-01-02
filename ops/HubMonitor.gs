@@ -19,7 +19,18 @@ function compareHub(date, source, db) {
 }
 const owner='tinaj0508';
 const repoUrl='https://github.com/'+hub;
-function gh(path) {return readPublic('https://api.github.com/repos/'+hub+'/'+path,'GH');}
+let snapshot;
+function gh(path) {
+  if(!snapshot){
+    snapshot={};
+    const data=readPublic('https://raw.githubusercontent.com/'+hub+'/hub-qa-evidence/ops/evidence.json','GH');
+    const age=Date.now()-Date.parse(data.at);
+    if(!(age>=0&&age<3*3600000))throw Error('STALE');
+    snapshot=data;
+  }
+  if(!snapshot.rows||!Object.prototype.hasOwnProperty.call(snapshot.rows,path))throw Error('UNAVAILABLE');
+  return snapshot.rows[path];
+}
 function ask(prompt) {
   const p=PropertiesService.getScriptProperties(),key=p.getProperty('GEMINI_API_KEY');
   const model=p.getProperty('GEMINI_MODEL')||'gemini-3.1-flash-lite';
@@ -65,7 +76,7 @@ function reviewOne(issue,runs){
   return {...row,state:result.decision==='MERGE'?'MERGE':'HOLD',reason:result.reason};
 }
 function safe(fn){
-  try{return fn();}catch(e){return {state:'未驗證 '+(/^(GH|PAGES|RAW|Gemini) HTTP \d+$/.test(e.message)?e.message:'請查資料或模型回應')};}
+  try{return fn();}catch(e){return {state:'未驗證 '+(/^(GH|PAGES|RAW|Gemini) HTTP \d+$/.test(e.message)?e.message:e.message==='STALE'?'快照逾三小時':'請查資料或模型回應')};}
 }
 function auditHub(send){
   const p=PropertiesService.getScriptProperties(),now=new Date(),date=Utilities.formatDate(now,'Asia/Taipei','yyyy-MM-dd');
@@ -76,6 +87,7 @@ function auditHub(send){
   const commits=safe(()=>gh('commits?path=data&per_page=5').map(c=>[c.sha.slice(0,8),c.commit.committer.date,c.commit.message.split('\n')[0].slice(0,90)]));
   report.queue=Array.isArray(list)?{issues:tasks.length,openPRs:list.filter(x=>x.pull_request).length,partial:list.length===50}:list;
   report.deployment=Array.isArray(runs)?runs.find(x=>x.name==='Deploy to GitHub Pages'&&x.head_branch==='main')?.conclusion||'未驗證':runs.state;
+  report.evidenceAt=snapshot?.at||null;
   report.dataChanges=commits;
   const daily=safe(()=>{
     const src=readPublic('https://raw.githubusercontent.com/'+hub+'/main/data/daily/'+date+'.json','RAW'),db=readPublic(live,'PAGES');
