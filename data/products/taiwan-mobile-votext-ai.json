@@ -1,0 +1,63 @@
+{
+  "id": "taiwan-mobile-votext-ai",
+  "company_id": "taiwan-mobile",
+  "name": "AI 聽寫大哥（Votext AI）",
+  "aliases": [
+    "AI聽寫大哥",
+    "Votext AI"
+  ],
+  "category_ids": [
+    "asr_tts",
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "voice-ai"
+  ],
+  "description": "台灣大哥大的 AI 語音紀錄應用，將語音轉成逐字稿並產生會議摘要。本產品是應用服務；其導入的語音辨識模型 myVoca 為另一筆產品，由台灣大哥大與長問科技共同開發。",
+  "features": [
+    "語音轉逐字稿",
+    "自動產生會議摘要",
+    "中、台、英、客語混合辨識"
+  ],
+  "models": [
+    {
+      "name": "myVoca",
+      "provider_company_id": "taiwan-mobile",
+      "provider_name": "台灣大哥大（與長問科技共同開發）",
+      "origin": "in_house"
+    }
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "use_cases": [
+    "會議紀錄"
+  ],
+  "launch_date": null,
+  "official_url": "https://www.twmsolution.com/ebgp/ai_votexai",
+  "sources": [
+    {
+      "title": "AI聽寫大哥｜台灣大哥大企業服務",
+      "publisher": "台灣大哥大",
+      "url": "https://www.twmsolution.com/ebgp/ai_votexai",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "領先電信業 台灣大AI聽寫大哥自研應用獲AI大賞、創新商務獎雙獎肯定",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260707_407443.html",
+      "published_date": "2026-06-24",
+      "source_type": "official"
+    },
+    {
+      "title": "升級導入myVoca辨識模型 台灣大AI聽寫大哥用戶數翻增2倍",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260626701112-430201",
+      "published_date": "2026-06-26",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

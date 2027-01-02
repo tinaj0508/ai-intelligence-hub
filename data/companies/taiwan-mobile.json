@@ -15,9 +15,11 @@
   ],
   "chain_category_ids": [
     "telecom",
-    "voice-ai"
+    "voice-ai",
+    "gpu-cloud",
+    "idc"
   ],
-  "description": "電信及企業數位服務供應商，與長問科技共同開發在地多語混合辨識模型 myVoca。",
+  "description": "電信及企業數位服務供應商。與長問科技共同開發在地多語混合辨識模型 myVoca，並推出 AI 語音紀錄應用「AI 聽寫大哥（Votext AI）」；2026 年 4 月與 GMI Cloud 合作推出 AI 算力服務，整合 GPU 租賃、企業專線及資安。",
   "website": "https://corp.taiwanmobile.com/",
   "sources": [
     {
@@ -40,10 +42,44 @@
       "url": "https://corp.taiwanmobile.com/press-release/news/press_20260318_800235.html",
       "published_date": null,
       "source_type": "official"
+    },
+    {
+      "title": "台灣大AI算力服務上線 整合電信級「算力＋專線」助企業加速AI升級",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260504_883486.html",
+      "published_date": "2026-04-27",
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大AI算力布局進入收成期 攜GMI Cloud於COMPUTEX 展示AI Data Center",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260603_469985.html",
+      "published_date": "2026-06-02",
+      "source_type": "official"
+    },
+    {
+      "title": "領先電信業 台灣大AI聽寫大哥自研應用獲AI大賞、創新商務獎雙獎肯定",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260707_407443.html",
+      "published_date": "2026-06-24",
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大榮獲首屆商周AI創新百強 資通訊產業鑽石獎 AI實力領先電信業界",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260116_546320.html",
+      "published_date": "2026-01-14",
+      "source_type": "official"
     }
   ],
   "created_at": "2026-12-09",
-  "updated_at": "2026-12-09",
+  "updated_at": "2027-01-02",
   "stock_code": "3045",
-  "exchange": "TWSE"
+  "exchange": "TWSE",
+  "representative_products": [
+    "AI 算力服務（GPUaaS）",
+    "AI 聽寫大哥（Votext AI）",
+    "myVoca"
+  ],
+  "ai_positioning": "以電信網路、機房與資安能力提供企業 AI 算力服務，並發展語音 AI 模型與應用。公司於 2026 年 1 月 14 日公告中表示，已投入 AI 防詐跨平台偵測，且逾七成同仁在日常工作中使用 AI 與 RPA 工具；此比例為公司自述。"
 }

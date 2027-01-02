@@ -1,0 +1,46 @@
+{
+  "id": "20260604-taiwan-mobile-gmi-mou",
+  "title": "台灣大哥大與 GMI Cloud 簽署 MOU，拓展海外 AIDC",
+  "event_date": "2026-06-04",
+  "published_date": "2026-06-04",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "taiwan-mobile",
+    "gmi-cloud"
+  ],
+  "company_roles": [
+    {
+      "company_id": "taiwan-mobile",
+      "role": "primary"
+    },
+    {
+      "company_id": "gmi-cloud",
+      "role": "partner"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "taiwan-mobile-strategic-partnership-gmi-cloud"
+  ],
+  "summary": "雙方於 COMPUTEX 期間簽署合作備忘錄，規劃共同布局東南亞、東北亞、美洲、歐洲等市場的 AIDC 服務。台灣大哥大負責機房建置與維運，GMI Cloud 負責 GPU 算力平台與跨國算力調度。",
+  "business_details": "目前為合作備忘錄階段，後續正式協議與落地地點未核實；公告未涉及股權投資。",
+  "status": "mou_signed",
+  "sources": [
+    {
+      "title": "台灣大AI算力布局走向海外 攜GMI Cloud共拓國際AIDC市場",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260615_491555.html",
+      "published_date": "2026-06-04",
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大AI算力布局走向海外 攜GMI Cloud共拓國際AIDC市場",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260604701134-430502",
+      "published_date": "2026-06-04",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

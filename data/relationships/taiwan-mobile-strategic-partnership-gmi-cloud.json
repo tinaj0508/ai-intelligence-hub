@@ -1,0 +1,41 @@
+{
+  "id": "taiwan-mobile-strategic-partnership-gmi-cloud",
+  "source_company_id": "taiwan-mobile",
+  "target_company_id": "gmi-cloud",
+  "relationship_type": "strategic_partnership",
+  "status": "mou_signed",
+  "event_ids": [
+    "20260427-taiwan-mobile-gpuaas",
+    "20260602-taiwan-mobile-computex-aidc",
+    "20260604-taiwan-mobile-gmi-mou"
+  ],
+  "product_ids": [
+    "taiwan-mobile-gpuaas"
+  ],
+  "description": "雙方合作推出台灣 AI 算力服務並共同展示 AIDC，其後簽署拓展海外 AIDC 的合作備忘錄。狀態 mou_signed 指海外合作；本關係為業務合作，不是投資關係。",
+  "sources": [
+    {
+      "title": "台灣大AI算力服務上線 整合電信級「算力＋專線」助企業加速AI升級",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260504_883486.html",
+      "published_date": "2026-04-27",
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大AI算力布局進入收成期 攜GMI Cloud於COMPUTEX 展示AI Data Center",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260603_469985.html",
+      "published_date": "2026-06-02",
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大AI算力布局走向海外 攜GMI Cloud共拓國際AIDC市場",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260615_491555.html",
+      "published_date": "2026-06-04",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}
