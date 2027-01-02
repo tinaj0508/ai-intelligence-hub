@@ -1,0 +1,56 @@
+{
+  "id": "taiwan-mobile-gpuaas",
+  "company_id": "taiwan-mobile",
+  "name": "AI 算力服務",
+  "aliases": [
+    "GPUaaS",
+    "台灣大 AI 算力服務"
+  ],
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "chain_category_ids": [
+    "gpu-cloud"
+  ],
+  "description": "台灣大哥大與 GMI Cloud 合作的企業 GPU 算力服務，把 GPU 租賃、企業專線及資安整合提供，企業無需自建機房即可進行 AI 模型訓練與推論。",
+  "features": [
+    "GPU 算力租賃（含裸機）",
+    "企業專線連接算力機房",
+    "電信級資安防護"
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "target_customers": [
+    "政府",
+    "金融",
+    "製造",
+    "醫療"
+  ],
+  "use_cases": [
+    "AI 模型訓練",
+    "AI 模型推論"
+  ],
+  "hardware_requirements": null,
+  "business_model": "「算力與專線打包」的租賃服務；價格未核實。",
+  "launch_date": "2026-04-27",
+  "official_url": "https://corp.taiwanmobile.com/press-release/news/press_20260504_883486.html",
+  "sources": [
+    {
+      "title": "台灣大AI算力服務上線 整合電信級「算力＋專線」助企業加速AI升級",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260504_883486.html",
+      "published_date": "2026-04-27",
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大AI算力服務上線 引進NVIDIA最高規格算力設施",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260427701528-430502",
+      "published_date": "2026-04-27",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

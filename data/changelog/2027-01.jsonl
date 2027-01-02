@@ -1,0 +1,8 @@
+{"at":"2027-01-02T06:54:01.313Z","batch":"hubops-12-taiwan-mobile","action":"update","entity":"company:taiwan-mobile","file":"data/companies/taiwan-mobile.json"}
+{"at":"2027-01-02T06:54:01.313Z","batch":"hubops-12-taiwan-mobile","action":"create","entity":"product:taiwan-mobile-gpuaas","file":"data/products/taiwan-mobile-gpuaas.json"}
+{"at":"2027-01-02T06:54:01.313Z","batch":"hubops-12-taiwan-mobile","action":"create","entity":"product:taiwan-mobile-votext-ai","file":"data/products/taiwan-mobile-votext-ai.json"}
+{"at":"2027-01-02T06:54:01.313Z","batch":"hubops-12-taiwan-mobile","action":"create","entity":"relationship:taiwan-mobile-strategic-partnership-gmi-cloud","file":"data/relationships/taiwan-mobile-strategic-partnership-gmi-cloud.json"}
+{"at":"2027-01-02T06:54:01.313Z","batch":"hubops-12-taiwan-mobile","action":"create","entity":"event:20260427-taiwan-mobile-gpuaas","file":"data/events/2026/20260427-taiwan-mobile-gpuaas.json"}
+{"at":"2027-01-02T06:54:01.313Z","batch":"hubops-12-taiwan-mobile","action":"create","entity":"event:20260602-taiwan-mobile-computex-aidc","file":"data/events/2026/20260602-taiwan-mobile-computex-aidc.json"}
+{"at":"2027-01-02T06:54:01.313Z","batch":"hubops-12-taiwan-mobile","action":"create","entity":"event:20260604-taiwan-mobile-gmi-mou","file":"data/events/2026/20260604-taiwan-mobile-gmi-mou.json"}
+{"at":"2027-01-02T06:54:01.313Z","batch":"hubops-12-taiwan-mobile","action":"create","entity":"event:20260624-taiwan-mobile-votext-ai","file":"data/events/2026/20260624-taiwan-mobile-votext-ai.json"}

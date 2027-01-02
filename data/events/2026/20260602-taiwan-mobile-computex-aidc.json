@@ -1,0 +1,46 @@
+{
+  "id": "20260602-taiwan-mobile-computex-aidc",
+  "title": "COMPUTEX 2026：台灣大哥大展示 AI Data Center",
+  "event_date": "2026-06-02",
+  "published_date": "2026-06-02",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "taiwan-mobile",
+    "gmi-cloud"
+  ],
+  "company_roles": [
+    {
+      "company_id": "taiwan-mobile",
+      "role": "primary"
+    },
+    {
+      "company_id": "gmi-cloud",
+      "role": "partner"
+    }
+  ],
+  "product_ids": [],
+  "relationship_ids": [
+    "taiwan-mobile-strategic-partnership-gmi-cloud"
+  ],
+  "summary": "台灣大哥大與 GMI Cloud 於 COMPUTEX 展示位於桃園龜山的 AIDC，以及 NVIDIA GB300 NVL72 平台與 Vera Rubin 超級晶片。此為展示活動，與 4 月 27 日的 AI 算力服務發布為不同事件；展示不代表相關硬體已供貨。",
+  "business_details": "公司表示該機房總供電量 25MW，預售階段已完售；此為公司說法。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "台灣大AI算力布局進入收成期 攜GMI Cloud於COMPUTEX 展示AI Data Center",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260603_469985.html",
+      "published_date": "2026-06-02",
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大：AI算力布局進入收成期 營收年增87%",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202606020351.aspx",
+      "published_date": "2026-06-02",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

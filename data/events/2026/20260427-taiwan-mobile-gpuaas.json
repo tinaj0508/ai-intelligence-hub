@@ -1,0 +1,50 @@
+{
+  "id": "20260427-taiwan-mobile-gpuaas",
+  "title": "台灣大哥大推出 AI 算力服務，與 GMI Cloud 合作",
+  "event_date": "2026-04-27",
+  "published_date": "2026-04-27",
+  "event_type": "product_launch",
+  "company_ids": [
+    "taiwan-mobile",
+    "gmi-cloud"
+  ],
+  "company_roles": [
+    {
+      "company_id": "taiwan-mobile",
+      "role": "primary"
+    },
+    {
+      "company_id": "gmi-cloud",
+      "role": "partner"
+    }
+  ],
+  "product_ids": [
+    "taiwan-mobile-gpuaas"
+  ],
+  "relationship_ids": [
+    "taiwan-mobile-strategic-partnership-gmi-cloud"
+  ],
+  "summary": "台灣大哥大宣布推出 AI 算力服務，與 GMI Cloud 合作，整合 GPU 租賃、企業專線及資安，鎖定政府、金融、製造、醫療四大領域。",
+  "technical_details": "公告列出 H100、H200、GB200 機種；GB300 NVL72 當時為預計年中上線的規劃，是否已上線未核實。",
+  "business_details": "採「算力與專線打包」模式，提供裸機租賃。公告內容為服務合作，未涉及股權投資。",
+  "strategic_analysis": "電信商把既有專線、機房與資安能力和 GPU 算力合併銷售，切入需要資料在地化的企業市場。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "台灣大AI算力服務上線 整合電信級「算力＋專線」助企業加速AI升級",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260504_883486.html",
+      "published_date": "2026-04-27",
+      "source_type": "official"
+    },
+    {
+      "title": "台灣大AI算力服務上線 引進NVIDIA最高規格算力設施",
+      "publisher": "工商時報",
+      "url": "https://www.ctee.com.tw/news/20260427701528-430502",
+      "published_date": "2026-04-27",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}
