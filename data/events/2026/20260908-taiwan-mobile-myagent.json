@@ -1,0 +1,47 @@
+{
+  "id": "20260908-taiwan-mobile-myagent",
+  "title": "台灣大哥大發表企業級 AI Agent 平台 MyAgent",
+  "event_date": "2026-09-08",
+  "published_date": "2026-09-08",
+  "event_type": "product_launch",
+  "company_ids": [
+    "taiwan-mobile"
+  ],
+  "company_roles": [
+    {
+      "company_id": "taiwan-mobile",
+      "role": "primary"
+    }
+  ],
+  "product_ids": [
+    "taiwan-mobile-myagent"
+  ],
+  "summary": "台灣大哥大於 D.E.E.P. Tech Day 發表 MyAgent，支援地端及私有雲部署、多模型切換與治理。現場展示會議摘要完成後，跨系統指派任務、追蹤進度並回報風險。",
+  "technical_details": "GenAIus 負責知識及模型整合；平台可切換多種模型。",
+  "business_details": "台灣大哥大提出端到端工作流程效率提升 30%，屬公司預估值，並非客戶導入實績。",
+  "strategic_analysis": "產品重心由單點 AI 工具延伸至跨系統流程執行與治理。",
+  "status": "product_released",
+  "tags": [
+    "AI Agent",
+    "地端部署",
+    "私有雲"
+  ],
+  "sources": [
+    {
+      "title": "台灣大發表企業級 AI Agent 平台 MyAgent",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260909_954253.html",
+      "published_date": "2026-09-08",
+      "source_type": "press_release"
+    },
+    {
+      "title": "台灣大硬科技日發表「MyAgent」 推動企業 AI 規模化部署",
+      "publisher": "經濟日報",
+      "url": "https://money.udn.com/money/story/11799/9742943",
+      "published_date": null,
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}
