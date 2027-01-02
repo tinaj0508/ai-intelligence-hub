@@ -26,7 +26,7 @@ jobs:
           import json,os,re,base64,datetime,urllib.request as http,urllib.error
           root='https://api.github.com/repos/tinaj0508/ai-intelligence-hub/'
           def api(path,body=None):
-              req=http.Request(root+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'},data=json.dumps(body).encode() if body else None,method='PUT' if body else 'GET')
+              req=http.Request((root+path).rstrip('/'),headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'},data=json.dumps(body).encode() if body else None,method='PUT' if body else 'GET')
               with http.urlopen(req,timeout=20) as resp:return json.load(resp)
           keep=lambda x,keys:{k:x.get(k) for k in keys.split()}
           assert api('')['visibility']=='public'
