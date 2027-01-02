@@ -1,0 +1,55 @@
+{
+  "id": "20260603-taiwan-mobile-phison-ai2-aidaptiv",
+  "title": "台灣大哥大與群聯展出 AI² × aiDAPTIV 地端 AI 方案",
+  "event_date": "2026-06-03",
+  "published_date": "2026-06-03",
+  "event_type": "hardware_software_integration",
+  "company_ids": [
+    "taiwan-mobile",
+    "phison"
+  ],
+  "company_roles": [
+    {
+      "company_id": "taiwan-mobile",
+      "role": "primary"
+    },
+    {
+      "company_id": "phison",
+      "role": "partner"
+    }
+  ],
+  "product_ids": [
+    "taiwan-mobile-ai2-aidaptiv",
+    "phison-aidaptiv"
+  ],
+  "relationship_ids": [
+    "taiwan-mobile-integration-partner-phison"
+  ],
+  "summary": "台灣大哥大與群聯於 COMPUTEX 共同展出 AI² × aiDAPTIV 地端 AI 方案，結合台灣大哥大 AI 軟體與群聯 NAND、aiDAPTIV 及 Pro Suite。此為展示，來源未說明該聯名方案的供貨時程。",
+  "company_context": "台灣大哥大：電信及企業數位服務供應商。\n群聯電子：NAND 控制晶片與儲存解決方案供應商。",
+  "business_details": "台灣大哥大稱一年成交客戶數成長 4 倍，未披露計算基數。新聞稿所提安泰銀行地端導入，對象為台灣大哥大的 AI 聽寫大哥（Votext AI），並非該行採用本聯名方案的證明。",
+  "strategic_analysis": "以軟體結合儲存與記憶體延伸技術，訴求資料不離開企業環境的地端部署需求。",
+  "status": "announced",
+  "tags": [
+    "地端部署",
+    "aiDAPTIV"
+  ],
+  "sources": [
+    {
+      "title": "台灣大攜群聯於COMPUTEX展出AI²×aiDAPTIV™ 地端AI客戶年增4倍",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260603_469761.html",
+      "published_date": "2026-06-03",
+      "source_type": "press_release"
+    },
+    {
+      "title": "COMPUTEX／台灣大攜群聯打造地端AI解方 地端AI客戶年增4倍",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7240/9543832",
+      "published_date": null,
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

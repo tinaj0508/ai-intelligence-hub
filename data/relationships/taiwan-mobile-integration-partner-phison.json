@@ -1,0 +1,33 @@
+{
+  "id": "taiwan-mobile-integration-partner-phison",
+  "source_company_id": "taiwan-mobile",
+  "target_company_id": "phison",
+  "relationship_type": "integration_partner",
+  "status": "announced",
+  "event_ids": [
+    "20260603-taiwan-mobile-phison-ai2-aidaptiv"
+  ],
+  "product_ids": [
+    "taiwan-mobile-ai2-aidaptiv",
+    "phison-aidaptiv"
+  ],
+  "description": "共同展出 AI² × aiDAPTIV，整合台灣大哥大 AI 軟體與群聯 NAND、aiDAPTIV 及 Pro Suite。",
+  "sources": [
+    {
+      "title": "台灣大攜群聯於COMPUTEX展出AI²×aiDAPTIV™ 地端AI客戶年增4倍",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20260603_469761.html",
+      "published_date": "2026-06-03",
+      "source_type": "press_release"
+    },
+    {
+      "title": "COMPUTEX／台灣大攜群聯打造地端AI解方 地端AI客戶年增4倍",
+      "publisher": "聯合新聞網",
+      "url": "https://udn.com/news/story/7240/9543832",
+      "published_date": null,
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "20261112-taiwan-mobile-systex-tender-offer",
+  "title": "台灣大哥大法說確認完成精誠資訊公開收購",
+  "event_date": "2026-11-12",
+  "published_date": "2026-11-12",
+  "event_type": "acquisition",
+  "company_ids": [
+    "taiwan-mobile",
+    "systex"
+  ],
+  "company_roles": [
+    {
+      "company_id": "taiwan-mobile",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "systex",
+      "role": "acquired"
+    }
+  ],
+  "relationship_ids": [
+    "taiwan-mobile-acquisition-systex"
+  ],
+  "summary": "台灣大哥大於第三季法人說明會確認，對精誠資訊的公開收購已完成，總持股達 61.02%，屬取得過半股權，並非全資併購。公司並提出跨售與 AI 整合方向。事件日期為法說確認日，並非股份交割日。",
+  "company_context": "台灣大哥大：電信及企業數位服務供應商。\n精誠資訊：資訊服務、系統整合及金融科技業者。",
+  "business_details": "公開收購由台灣大哥大子公司台信電訊執行。同場法說揭露 AIDC 等資料中心業務第三季年增 140%，此為資料中心業務成長率，不等於 AI 純營收。",
+  "strategic_analysis": "電信與算力資源結合系統整合能力，有助擴大企業 AI 導入的交付範圍；實際綜效仍待後續揭露。",
+  "status": "deal_completed",
+  "tags": [
+    "公開收購",
+    "系統整合"
+  ],
+  "sources": [
+    {
+      "title": "台灣大 2026 年第三季法人說明會新聞稿",
+      "publisher": "台灣大哥大",
+      "url": "https://corp.taiwanmobile.com/press-release/news/press_20261112_472791.html",
+      "published_date": "2026-11-12",
+      "source_type": "press_release"
+    },
+    {
+      "title": "台灣大完成精誠收購 林之晨：科技轉型里程碑",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202611120286.aspx",
+      "published_date": "2026-11-12",
+      "source_type": "news"
+    },
+    {
+      "title": "台灣大前三季EPS 4.26元，電信三雄之冠，完成收購精誠總持股達61.02%",
+      "publisher": "Yahoo奇摩股市",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%81%A3%E5%A4%A7%E5%89%8D%E4%B8%89%E5%AD%A3eps-4-26%E5%85%83-%E9%9B%BB%E4%BF%A1%E4%B8%89%E9%9B%84%E4%B9%8B%E5%86%A0-%E5%AE%8C%E6%88%90%E6%94%B6%E8%B3%BC%E7%B2%BE%E8%AA%A0%E7%B8%BD%E6%8C%81%E8%82%A1%E9%81%9461-090542200.html",
+      "published_date": null,
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}
