@@ -1,0 +1,65 @@
+name: HubOps public QA evidence
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7 2,11 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/hub-evidence.yml']
+permissions:
+  contents: write
+  actions: read
+  issues: read
+  pull-requests: read
+concurrency: hub-evidence
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    if: github.ref == 'refs/heads/main' && github.repository == 'tinaj0508/ai-intelligence-hub'
+    steps:
+      - name: Publish public evidence only, never execute PR code
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json,os,re,base64,datetime,urllib.request as http,urllib.error
+          root='https://api.github.com/repos/tinaj0508/ai-intelligence-hub/'
+          def api(path,body=None):
+              req=http.Request(root+path,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Accept':'application/vnd.github+json'},data=json.dumps(body).encode() if body else None,method='PUT' if body else 'GET')
+              with http.urlopen(req,timeout=20) as resp:return json.load(resp)
+          keep=lambda x,keys:{k:x.get(k) for k in keys.split()}
+          assert api('')['visibility']=='public'
+          rows={}
+          i='issues?state=open&per_page=50'
+          rows[i]=[]
+          for x in api(i):
+              if x.get('pull_request'):rows[i].append({'pull_request':True});continue
+              if x['user']['login']!='tinaj0508' or not x['title'].startswith('[HubOps]') or not (x['body'] or '').startswith('HUBOPS_V1'):continue
+              rows[i].append(dict(keep(x,'number title body created_at'),user={'login':'tinaj0508'}))
+              path='issues/%d/comments'%x['number']
+              comments=rows[path]=[dict(keep(c,'body created_at'),user={'login':'tinaj0508'}) for c in api(path) if c['user']['login']=='tinaj0508' and c['body'].startswith('HUB_')]
+              for c in reversed(comments):
+                  m=re.search(r'github\.com/tinaj0508/ai-intelligence-hub/pull/(\d+)',c['body'])
+                  if not m:continue
+                  pp='pulls/'+m[1]
+                  pr=api(pp)
+                  if pr['user']['login']!='tinaj0508' or pr['head']['repo']['full_name']!='tinaj0508/ai-intelligence-hub':break
+                  row=rows[pp]=dict(keep(pr,'state draft mergeable mergeable_state merged body changed_files'),user={'login':'tinaj0508'})
+                  for side in ['base','head']:row[side]=dict(keep(pr[side],'ref sha'),repo=keep(pr[side]['repo'],'full_name'))
+                  if not pr['merged']:
+                      files=api(pp+'/files')
+                      rows[pp+'/files']=[keep(f,'filename status changes patch') for f in files if f['filename'].startswith('data/') and len(f.get('patch',''))<16000]
+                  break
+          a='actions/runs?per_page=50'
+          rows[a]={'workflow_runs':[keep(r,'name head_branch head_sha event conclusion') for r in api(a)['workflow_runs']]}
+          d='commits?path=data&per_page=5'
+          rows[d]=[{'sha':r['sha'],'commit':{'message':r['commit']['message'][:100],'committer':{'date':r['commit']['committer']['date']}}} for r in api(d)]
+          obj={'at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'rows':rows}
+          path='contents/ops/evidence.json'
+          put={'branch':'hub-qa-evidence','message':'ops: refresh public QA evidence','content':base64.b64encode(json.dumps(obj,ensure_ascii=False).encode()).decode()}
+          try:put['sha']=api(path+'?ref=hub-qa-evidence')['sha']
+          except urllib.error.HTTPError as e:
+              if e.code!=404:raise
+          api(path,put)
+          PY
