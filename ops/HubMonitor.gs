@@ -30,7 +30,7 @@ function diagnose(status, key, model) {
     model=m.name.slice(7);
   }
   if (!/^gemini-[a-z0-9.-]+$/.test(model)) throw Error('model');
-  const prompt='公開 AI Hub 每日驗收。RAW 是 main 日報，PAGES 是部署資料。只依狀態以繁中回覆。OK 只回「日報與事件引用一致」，不追加建議。其他狀態只用一句話說明影響和一個最小檢查步驟，未驗證不得斷言故障或推測根因。P1 限已證實的全站或部署失敗，P2 為局部缺漏或引用異常，證據不足標待確認。不得要求敏感資訊或擴大檢查。狀態 '+status;
+  const prompt='公開 AI Hub 每日驗收。RAW 是 main 日報，PAGES 是部署資料。BROKEN_REFERENCE 只代表正式站日報引用的事件 ID 在 events 中缺失，請核對缺少的事件 ID，與網址無關。IDS_DIFFER 表示兩份事件 ID 清單不同。只依狀態以繁中回覆。OK 只回「日報與事件引用一致」，不追加建議。其他狀態只用一句話說明影響和一個最小檢查步驟，未驗證不得斷言故障或推測根因。P1 限已證實的全站或部署失敗，P2 為局部缺漏或引用異常，證據不足標待確認。不得要求敏感資訊或擴大檢查。狀態 '+status;
   const r=UrlFetchApp.fetch(base+'/'+model+':generateContent',{
     method:'post',headers,contentType:'application/json',muteHttpExceptions:true,
     payload:JSON.stringify({contents:[{parts:[{text:prompt}]}]})});
