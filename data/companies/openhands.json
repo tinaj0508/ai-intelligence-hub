@@ -1,0 +1,46 @@
+{
+  "id": "openhands",
+  "name_en": "OpenHands",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "Massachusetts",
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "開源程式開發 Agent 框架與企業服務開發商。",
+  "website": "https://openhands.dev/",
+  "sources": [
+    {
+      "title": "micro1 acquires OpenHands",
+      "publisher": "micro1",
+      "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    },
+    {
+      "title": "OpenHands joins micro1",
+      "publisher": "OpenHands",
+      "url": "https://hub.openhands.dev/blog/openhands-joins-micro1",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    },
+    {
+      "title": "All Hands 2024 seed funding announcement",
+      "publisher": "OpenHands",
+      "url": "https://www.openhands.dev/blog/press-release-all-hands-announces-5m-to-scale-ai-agent-for-software-development",
+      "published_date": "2024-09-05",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02",
+  "aliases": [
+    "All Hands AI",
+    "All Hands AI, Inc."
+  ]
+}

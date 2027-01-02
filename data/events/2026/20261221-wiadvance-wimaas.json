@@ -1,0 +1,50 @@
+{
+  "id": "20261221-wiadvance-wimaas",
+  "title": "緯謙 WiMaaS 主權 AI 算力平台正式上線",
+  "event_date": "2026-12-21",
+  "published_date": "2026-12-21",
+  "event_type": "product_launch",
+  "company_ids": [
+    "wiadvance",
+    "wistron"
+  ],
+  "company_roles": [
+    {
+      "company_id": "wiadvance",
+      "role": "primary"
+    },
+    {
+      "company_id": "wistron",
+      "role": "other"
+    }
+  ],
+  "summary": "緯謙正式上線 WiMaaS，利用國網中心台南機房 GPU 叢集提供境內模型服務，原廠列出 H200、TAIDE、Gemma、GPT-OSS、99.5% SLA。",
+  "status": "commercially_available",
+  "sources": [
+    {
+      "title": "WiMaaS國家主權AI算力平台正式上線",
+      "publisher": "緯謙科技",
+      "url": "https://www.wiadvance.com/news-article/20261212-wimaas/",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    },
+    {
+      "title": "緯謙主權AI平台上線",
+      "publisher": "中央社",
+      "url": "https://www.cna.com.tw/news/afe/202612210088.aspx",
+      "published_date": "2026-12-21",
+      "source_type": "news"
+    }
+  ],
+  "company_context": "緯謙為緯創集團旗下雲端與資料治理服務商。",
+  "product_details": "政府、金融、醫療及開發商可藉統一入口使用模型。",
+  "technical_details": "統一 API、存取控制、版本管理及稽核。",
+  "business_details": "Token 預儲計費，非客戶自有地端部署。",
+  "strategic_analysis": "評估資料隔離、尖峰延遲、SLA 及 Token 成本。",
+  "industry_analysis": null,
+  "product_ids": [
+    "wiadvance-wimaas"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

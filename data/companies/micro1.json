@@ -1,0 +1,35 @@
+{
+  "id": "micro1",
+  "name_en": "micro1",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "提供模型訓練與 Agent 評估資料。",
+  "website": "https://www.micro1.ai/",
+  "sources": [
+    {
+      "title": "micro1 acquires OpenHands",
+      "publisher": "micro1",
+      "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    },
+    {
+      "title": "micro1 company profile",
+      "publisher": "LinkedIn",
+      "url": "https://www.linkedin.com/company/micro1/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

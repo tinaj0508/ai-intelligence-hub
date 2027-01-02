@@ -1,0 +1,35 @@
+{
+  "id": "pigment",
+  "name_en": "Pigment",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "FR",
+    "admin_area": null,
+    "city": "Paris",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "企業規劃平台，支援財務、供應鏈及銷售情境模型。",
+  "website": "https://www.pigment.com/",
+  "sources": [
+    {
+      "title": "SAP to Acquire Pigment — exclusive negotiations",
+      "publisher": "SAP",
+      "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+      "published_date": "2026-12-22",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Pigment announcement",
+      "publisher": "Pigment",
+      "url": "https://www.pigment.com/newsroom/sap-to-acquire-pigment-to-deliver-autonomous-enterprise-planning",
+      "published_date": "2026-12-22",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

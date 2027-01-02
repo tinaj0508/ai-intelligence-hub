@@ -1,0 +1,37 @@
+{
+  "id": "deepseek-search-api",
+  "company_id": "deepseek",
+  "name": "DeepSeek Search API",
+  "category_ids": [
+    "ai_developer_tools"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "開發者搜尋 API，支援文字和圖片搜尋。",
+  "product_overview": "開發者搜尋 API，支援文字和圖片搜尋。",
+  "technical_principle": "自研搜尋引擎支援文字搜圖、圖片搜圖，可指定文字描述或圖像區域，回傳結構化圖文資料。",
+  "technical_principle_basis": "official",
+  "sources": [
+    {
+      "title": "DeepSeek API Change Log — image search",
+      "publisher": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "published_date": "2026-12-25",
+      "source_type": "official"
+    },
+    {
+      "title": "Search guide",
+      "publisher": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/guides/search/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "official_url": "https://api-docs.deepseek.com/guides/search/",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

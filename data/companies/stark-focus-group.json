@@ -1,0 +1,39 @@
+{
+  "id": "stark-focus-group",
+  "name_en": "Stark Focus Group, Inc.",
+  "name_zh": null,
+  "aliases": [
+    "Stark Focus Group",
+    "Barry AI (planned name)"
+  ],
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": "New York",
+    "city": "New York",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "規劃在澳洲 Albury 開發資料中心、電力及場地基礎設施，擬更名 Barry AI Holdings；主要行政辦公室依 2026/09 SEC 申報。",
+  "website": null,
+  "sources": [
+    {
+      "title": "Stark Focus Group Announces Execution of Definitive Agreements",
+      "publisher": "Stark Focus Group/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058708/ex99-1.htm",
+      "published_date": "2026-12-30",
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "Stark Focus Group principal executive offices",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794942/000164033426001598/stark_8k.htm",
+      "published_date": "2026-09-21",
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

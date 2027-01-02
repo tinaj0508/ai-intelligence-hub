@@ -1,0 +1,38 @@
+{
+  "id": "20261228-zettabyte-self-service-gpu-cloud",
+  "title": "Zettabyte 開放自助式 GPU 雲端服務",
+  "event_date": "2026-12-28",
+  "published_date": "2026-12-28",
+  "event_type": "product_update",
+  "company_ids": [
+    "zettabyte"
+  ],
+  "company_roles": [
+    {
+      "company_id": "zettabyte",
+      "role": "primary"
+    }
+  ],
+  "summary": "公司開放原合約制 zSUITE GPUaaS 自助註冊，按需租用 H100，預留方案提供 H100、H200、B300；最低預留租期一個月。",
+  "status": "commercially_available",
+  "sources": [
+    {
+      "title": "Zettabyte launches self-service AI cloud",
+      "publisher": "Zettabyte",
+      "url": "https://www.prnewswire.com/apac/news-releases/zettabyte-launches-self-service-ai-cloud-for-llm-training-and-inference-302975169.html",
+      "published_date": "2026-12-28",
+      "source_type": "press_release"
+    }
+  ],
+  "company_context": "Zettabyte 提供 GPU 基礎設施與調度軟體。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": "依 GPU 使用時間計費；既有部署可用率不能視為新服務 SLA。",
+  "strategic_analysis": "自助模式可縮短 PoC 採購週期，仍需核對資料駐留、租用條件和隔離。",
+  "industry_analysis": null,
+  "product_ids": [
+    "zettabyte-zsuite-gpuaas"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

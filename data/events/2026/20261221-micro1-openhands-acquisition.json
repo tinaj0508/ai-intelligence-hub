@@ -1,0 +1,50 @@
+{
+  "id": "20261221-micro1-openhands-acquisition",
+  "title": "micro1 簽署收購 OpenHands 協議",
+  "event_date": "2026-12-21",
+  "published_date": "2026-12-21",
+  "event_type": "acquisition",
+  "company_ids": [
+    "micro1",
+    "openhands"
+  ],
+  "company_roles": [
+    {
+      "company_id": "micro1",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "openhands",
+      "role": "acquired"
+    }
+  ],
+  "summary": "micro1 宣布收購 OpenHands 的協議，價值逾 1 億美元（包含留任方案），交割時間未核實。",
+  "status": "agreement_signed",
+  "sources": [
+    {
+      "title": "micro1 acquires OpenHands",
+      "publisher": "micro1",
+      "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    },
+    {
+      "title": "OpenHands joins micro1",
+      "publisher": "OpenHands",
+      "url": "https://hub.openhands.dev/blog/openhands-joins-micro1",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "micro1 提供模型訓練資料與 Agent 評估；OpenHands 為開源程式開發 Agent 平台。",
+  "product_details": null,
+  "technical_details": "規劃結合 OpenHands 企業版及 Cortex 評估服務。",
+  "business_details": "開源使用者仍可自行選擇模型，不等同預設同意分享資料。",
+  "strategic_analysis": "企業應隔離評估集並確認程式碼、執行軌跡資料授權。",
+  "industry_analysis": null,
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02",
+  "relationship_ids": [
+    "micro1-acquisition-openhands"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "id": "wiadvance",
+  "name_en": "WiAdvance",
+  "name_zh": "緯謙科技",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "subsidiary",
+  "industry_ids": [
+    "it_services"
+  ],
+  "description": "緯創集團旗下雲端、AI 與資料治理服務商。",
+  "website": "https://www.wiadvance.com/",
+  "sources": [
+    {
+      "title": "WiMaaS國家主權AI算力平台正式上線",
+      "publisher": "緯謙科技",
+      "url": "https://www.wiadvance.com/news-article/20261212-wimaas/",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    }
+  ],
+  "chain_category_ids": [
+    "sovereign-ai",
+    "system-integration"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

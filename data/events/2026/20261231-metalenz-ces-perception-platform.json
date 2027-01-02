@@ -1,0 +1,38 @@
+{
+  "id": "20261231-metalenz-ces-perception-platform",
+  "title": "Metalenz 預告 CES 2027 Physical AI 感知平台展示",
+  "event_date": "2026-12-31",
+  "published_date": "2026-12-31",
+  "event_type": "product_launch",
+  "company_ids": [
+    "metalenz"
+  ],
+  "company_roles": [
+    {
+      "company_id": "metalenz",
+      "role": "primary"
+    }
+  ],
+  "summary": "公司預告 2027/01/05 至 07 展示 Polar ID 螢幕下臉部驗證，以及單攝影模組彩色與深度感知，不等於量產。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Metalenz debuts new perception platform for Physical AI",
+      "publisher": "Metalenz",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428868/0/en/metalenz-debuts-new-perception-platform-for-physical-ai-during-ces-2027.html",
+      "published_date": "2026-12-31",
+      "source_type": "press_release"
+    }
+  ],
+  "company_context": "Metalenz 為光學感測技術業者。",
+  "product_details": null,
+  "technical_details": "整合感測光學，原廠稱影像和深度資訊天然對齊。",
+  "business_details": null,
+  "strategic_analysis": "測試透明物體、遮擋和光照變化，區分展示與商業成熟度。",
+  "industry_analysis": null,
+  "product_ids": [
+    "metalenz-perception-platform"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

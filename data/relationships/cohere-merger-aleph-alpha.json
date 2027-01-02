@@ -1,0 +1,22 @@
+{
+  "id": "cohere-merger-aleph-alpha",
+  "source_company_id": "cohere",
+  "target_company_id": "aleph-alpha",
+  "relationship_type": "merger",
+  "status": "deal_completed",
+  "event_ids": [
+    "20261223-cohere-aleph-alpha-merger"
+  ],
+  "description": "完成企業合併，以 Cohere 品牌營運。",
+  "sources": [
+    {
+      "title": "Cohere and Aleph Alpha complete business combination",
+      "publisher": "Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
+      "published_date": "2026-12-23",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

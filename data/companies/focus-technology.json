@@ -1,0 +1,35 @@
+{
+  "id": "focus-technology",
+  "name_en": "Focus Technology Co., Ltd.",
+  "name_zh": "焦點科技",
+  "headquarters": {
+    "country_code": "CN",
+    "admin_area": null,
+    "city": "Nanjing",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "vertical_ai"
+  ],
+  "description": "營運 Made-in-China.com B2B 跨境採購平台。",
+  "website": "https://www.made-in-china.com/",
+  "sources": [
+    {
+      "title": "Made-in-China.com launches AI Mode",
+      "publisher": "Made-in-China.com",
+      "url": "https://www.prnewswire.com/news-releases/from-keywords-to-conversations-made-in-chinacom-launches-ai-mode-for-global-sourcing-302975325.html",
+      "published_date": "2026-12-28",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Made-in-China user agreement",
+      "publisher": "Made-in-China.com",
+      "url": "https://www.made-in-china.com/help/terms/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

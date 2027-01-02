@@ -1,0 +1,35 @@
+{
+  "id": "aleph-alpha",
+  "name_en": "Aleph Alpha",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "DE",
+    "admin_area": null,
+    "city": "Heidelberg",
+    "coordinates": null
+  },
+  "company_type": "other",
+  "industry_ids": [
+    "ai_model"
+  ],
+  "description": "德國主權 AI 模型研發與企業服務業者，已完成與 Cohere 的企業合併。",
+  "website": "https://aleph-alpha.com/en/",
+  "sources": [
+    {
+      "title": "Cohere and Aleph Alpha complete business combination",
+      "publisher": "Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
+      "published_date": "2026-12-23",
+      "source_type": "official"
+    },
+    {
+      "title": "Aleph Alpha newsroom",
+      "publisher": "Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/news/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

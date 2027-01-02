@@ -1,0 +1,35 @@
+{
+  "id": "terra-security",
+  "name_en": "Terra Security",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "IL",
+    "admin_area": null,
+    "city": "Tel Aviv",
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "enterprise_software"
+  ],
+  "description": "提供 Agent 輔助的持續安全驗證。",
+  "website": "https://www.terra.security/",
+  "sources": [
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security",
+      "publisher": "Palo Alto Networks",
+      "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+      "published_date": "2026-12-23",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Terra profile",
+      "publisher": "Dun’s 100",
+      "url": "https://www.duns100.co.il/en/Terra",
+      "published_date": null,
+      "source_type": "other"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

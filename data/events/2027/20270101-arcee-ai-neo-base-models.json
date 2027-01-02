@@ -1,0 +1,53 @@
+{
+  "id": "20270101-arcee-ai-neo-base-models",
+  "title": "Arcee AI 公開 Neo Flash 與 Lite 基礎模型",
+  "event_date": "2027-01-01",
+  "published_date": "2027-01-01",
+  "event_type": "product_launch",
+  "company_ids": [
+    "arcee-ai"
+  ],
+  "company_roles": [
+    {
+      "company_id": "arcee-ai",
+      "role": "primary"
+    }
+  ],
+  "summary": "Arcee AI 公布 Neo-Flash-Base 及 Neo-Lite-Base 開放權重，同一發布事件，後訓練版本尚待推出。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "Introducing Neo-Flash-Base and Neo-Lite-Base",
+      "publisher": "Arcee AI",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "published_date": "2027-01-01",
+      "source_type": "official"
+    },
+    {
+      "title": "Neo-Flash-Base model card",
+      "publisher": "Arcee AI",
+      "url": "https://huggingface.co/arcee-ai/Neo-Flash-Base",
+      "published_date": "2027-01-01",
+      "source_type": "official"
+    },
+    {
+      "title": "Neo-Lite-Base model card",
+      "publisher": "Arcee AI",
+      "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "published_date": "2027-01-01",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "Arcee AI 開放權重語言模型開發商。",
+  "product_details": null,
+  "technical_details": "Flash 4260 億參數、單次前向啟用 70.4 億，Lite 2060 億參數、每 token 啟用 40.7 億，均為稀疏 MoE；長上下文支援 512K。",
+  "business_details": null,
+  "strategic_analysis": "低啟用參數不等於低權重儲存需求，需評估 MoE 路由、KV cache、延遲及部署成本。",
+  "industry_analysis": null,
+  "product_ids": [
+    "arcee-ai-neo-flash-base",
+    "arcee-ai-neo-lite-base"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

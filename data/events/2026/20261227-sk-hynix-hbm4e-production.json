@@ -1,0 +1,38 @@
+{
+  "id": "20261227-sk-hynix-hbm4e-production",
+  "title": "SK hynix 宣布 HBM4E 開始量產",
+  "event_date": "2026-12-27",
+  "published_date": "2026-12-27",
+  "event_type": "other",
+  "company_ids": [
+    "sk-hynix"
+  ],
+  "company_roles": [
+    {
+      "company_id": "sk-hynix",
+      "role": "primary"
+    }
+  ],
+  "summary": "完成 HBM4E 開發及初期量產，首批 8 層堆疊 32GB，原廠稱每接腳逾 16Gbps、電源效率改善超過 20%。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "SK hynix Completes Development and Begins Mass Production of HBM4E",
+      "publisher": "SK hynix",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "published_date": "2026-12-27",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "SK hynix 為韓國記憶體供應商。",
+  "product_details": null,
+  "technical_details": "32Gb 1c DRAM、12nm 基底晶粒及 Advanced MR-MUF。",
+  "business_details": "實際出貨量、客戶及價格未公開；初期量產不等於各系統均可採購。",
+  "strategic_analysis": "更高頻寬可能降低權重與 KV cache 存取瓶頸，不能直接換算端到端效能。",
+  "industry_analysis": null,
+  "product_ids": [
+    "sk-hynix-hbm4e"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

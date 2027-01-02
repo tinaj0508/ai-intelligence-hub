@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-27",
+  "title": "AI 產業日報｜2026-12-27",
+  "summary": "原生日報正式新聞零則；引用 12/22 Kimi K3.2 Flash 事件及 12/25 原廠補充公告，僅作歷史技術觀察，非本期新發布。",
+  "event_ids": [
+    "20261222-moonshot-ai-kimi-k32-flash"
+  ],
+  "industry_analysis": "高頻 Agent 推論須兼顧模型成本、晶片相容性、長上下文及資料治理。",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

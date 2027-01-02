@@ -1,0 +1,22 @@
+{
+  "id": "micro1-acquisition-openhands",
+  "source_company_id": "micro1",
+  "target_company_id": "openhands",
+  "relationship_type": "acquisition",
+  "status": "agreement_signed",
+  "event_ids": [
+    "20261221-micro1-openhands-acquisition"
+  ],
+  "description": "已宣布簽署協議，交割未確認。",
+  "sources": [
+    {
+      "title": "micro1 acquires OpenHands",
+      "publisher": "micro1",
+      "url": "https://www.micro1.ai/blog/micro1-acquires-openhands",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

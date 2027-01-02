@@ -1,0 +1,37 @@
+{
+  "id": "20261223-hetong-advanced-huwei-park-ai-compute",
+  "title": "合通先進獲准投資中科虎尾 AI 算力設施",
+  "event_date": "2026-12-23",
+  "published_date": "2026-12-23",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "hetong-advanced"
+  ],
+  "company_roles": [
+    {
+      "company_id": "hetong-advanced",
+      "role": "primary"
+    }
+  ],
+  "summary": "國科會核准合通先進中科分公司投資新台幣 13 億元，規劃虎尾園區高密度資料中心及 GPU 示範場域，核准並不等於完工。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "國科會第38次園區審議會核准中科投資案",
+      "publisher": "中科管理局",
+      "url": "https://www.ctsp.gov.tw/CHINESE/01-News/01-online_view.aspx?fr=1045&no=1073&sn=16801&v=1",
+      "published_date": "2026-12-23",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "合通先進規劃算力設施及 AI 應用研發。",
+  "product_details": null,
+  "technical_details": "規劃算力調度、模型推論最佳化、軟體平台及產業應用，GPU 型號未知。",
+  "business_details": null,
+  "strategic_analysis": "需追蹤服務上線、容量、電力及資料隔離。",
+  "industry_analysis": null,
+  "amount": 1300000000,
+  "currency": "TWD",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

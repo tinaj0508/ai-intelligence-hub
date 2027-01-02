@@ -1,0 +1,37 @@
+{
+  "id": "arcee-ai-neo-lite-base",
+  "company_id": "arcee-ai",
+  "name": "Neo-Lite-Base",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "2060 億參數、每 token 啟用 40.7 億參數的基礎模型。",
+  "product_overview": "2060 億參數、每 token 啟用 40.7 億參數的基礎模型。",
+  "technical_principle": "稀疏 MoE，訓練資料量 65 兆 token，支援 512K 上下文。",
+  "technical_principle_basis": "official",
+  "sources": [
+    {
+      "title": "Introducing Neo-Flash-Base and Neo-Lite-Base",
+      "publisher": "Arcee AI",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "published_date": "2027-01-01",
+      "source_type": "official"
+    },
+    {
+      "title": "Model card",
+      "publisher": "Arcee AI",
+      "url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+      "published_date": "2027-01-01",
+      "source_type": "official"
+    }
+  ],
+  "model_origin": "in_house",
+  "launch_date": "2027-01-01",
+  "lifecycle": "ga",
+  "official_url": "https://huggingface.co/arcee-ai/Neo-Lite-Base",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

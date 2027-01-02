@@ -1,0 +1,35 @@
+{
+  "id": "oaktree",
+  "name_en": "Oaktree Capital Management",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": "Los Angeles",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "fintech"
+  ],
+  "description": "資產管理機構，旗下基金與帳戶參與融資。",
+  "website": "https://www.oaktreecapital.com/",
+  "sources": [
+    {
+      "title": "Sharon AI Announces US$330 Million Strategic Financing",
+      "publisher": "Sharon AI/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/ex99-1.htm",
+      "published_date": "2026-12-30",
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "Contact Us",
+      "publisher": "Oaktree",
+      "url": "https://www.oaktreecapital.com/contact-us",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

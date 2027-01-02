@@ -1,0 +1,45 @@
+{
+  "id": "20261222-moonshot-ai-kimi-k32-flash",
+  "title": "Moonshot AI 公布 Kimi K3.2 Flash",
+  "event_date": "2026-12-22",
+  "published_date": "2026-12-22",
+  "event_type": "product_launch",
+  "company_ids": [
+    "moonshot-ai"
+  ],
+  "company_roles": [
+    {
+      "company_id": "moonshot-ai",
+      "role": "primary"
+    }
+  ],
+  "summary": "12/22 媒體報導模型發布，12/25 官方文章進一步介紹；主打低成本、長上下文及多模態，權重與 API 後續供應規畫不視為已交付。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "China's Moonshot AI Launches Cheaper, Faster AI Model",
+      "publisher": "WSJ",
+      "url": "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869",
+      "published_date": "2026-12-22",
+      "source_type": "news"
+    },
+    {
+      "title": "Kimi K3.2 Flash：第一个 Flash 模型",
+      "publisher": "Moonshot AI",
+      "url": "https://www.kimi.com/news/kimi-k3-2-flash",
+      "published_date": "2026-12-25",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "Moonshot AI 開發 Kimi 系列模型及助理。",
+  "product_details": null,
+  "technical_details": "官方介紹百萬 token 上下文、原生圖片和影片輸入，以及昇騰、平頭哥晶片最佳化。",
+  "business_details": "未來 API 價格及權重開放計畫，實際部署成本未核實。",
+  "strategic_analysis": "高頻任務可選擇低成本模型，但須驗證延遲與工具調用。",
+  "industry_analysis": null,
+  "product_ids": [
+    "moonshot-ai-kimi-k32-flash"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

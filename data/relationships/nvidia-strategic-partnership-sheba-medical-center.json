@@ -1,0 +1,22 @@
+{
+  "id": "nvidia-strategic-partnership-sheba-medical-center",
+  "source_company_id": "nvidia",
+  "target_company_id": "sheba-medical-center",
+  "relationship_type": "strategic_partnership",
+  "status": "announced",
+  "event_ids": [
+    "20261220-nvidia-sheba-ai-research"
+  ],
+  "description": "規劃研究中心，未宣稱已投入營運。",
+  "sources": [
+    {
+      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/",
+      "published_date": "2026-12-21",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

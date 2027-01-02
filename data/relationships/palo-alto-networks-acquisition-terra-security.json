@@ -1,0 +1,22 @@
+{
+  "id": "palo-alto-networks-acquisition-terra-security",
+  "source_company_id": "palo-alto-networks",
+  "target_company_id": "terra-security",
+  "relationship_type": "acquisition",
+  "status": "announced",
+  "event_ids": [
+    "20261223-palo-alto-networks-terra-security-acquisition"
+  ],
+  "description": "擬收購，仍須滿足交割條件。",
+  "sources": [
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security",
+      "publisher": "Palo Alto Networks",
+      "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+      "published_date": "2026-12-23",
+      "source_type": "press_release"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

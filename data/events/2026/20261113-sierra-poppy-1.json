@@ -1,0 +1,47 @@
+{
+  "id": "20261113-sierra-poppy-1",
+  "title": "Sierra 發布 Personal Agent Protocol 1.0",
+  "event_date": "2026-11-13",
+  "published_date": "2026-11-13",
+  "event_type": "other",
+  "company_ids": [
+    "sierra",
+    "meta"
+  ],
+  "company_roles": [
+    {
+      "company_id": "sierra",
+      "role": "primary"
+    },
+    {
+      "company_id": "meta",
+      "role": "other"
+    }
+  ],
+  "summary": "Sierra 公布 Poppy 1.0 開放互通協議，支援個人 Agent 透過企業代理、網站及 API 互動，Meta、Shopify 等為初始設計夥伴。不是 12 月 20 日新發布。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Releasing Personal Agent Protocol 1.0",
+      "publisher": "Sierra",
+      "url": "https://sierra.ai/blog/releasing-poppy",
+      "published_date": "2026-11-13",
+      "source_type": "official"
+    },
+    {
+      "title": "Personal Agent Protocol",
+      "publisher": "Personal Agent Protocol",
+      "url": "https://personalagentprotocol.org/",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "company_context": "Sierra 提供企業客服 Agent；Meta 為初始設計夥伴之一。",
+  "product_details": null,
+  "technical_details": "協議採用 MCP、OpenAPI 等現有標準，將企業可用介面與個人代理互動規格化。",
+  "business_details": null,
+  "strategic_analysis": "交易應驗收授權變更、重試避免重複執行及稽核可追溯性。",
+  "industry_analysis": null,
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

@@ -1,0 +1,37 @@
+{
+  "id": "20261230-sharon-ai-gpu-contract",
+  "title": "Sharon AI 簽訂 9.2 億美元 GPU 算力合約",
+  "event_date": "2026-12-30",
+  "published_date": "2026-12-30",
+  "event_type": "ai_infrastructure",
+  "company_ids": [
+    "sharon-ai"
+  ],
+  "company_roles": [
+    {
+      "company_id": "sharon-ai",
+      "role": "primary"
+    }
+  ],
+  "summary": "宣布與未具名美國 AI 企業簽署 4.75 年、約 10.6 MW 算力合約，價值約 9.2 億美元，預付 25% 約 2.3 億美元。",
+  "status": "agreement_signed",
+  "sources": [
+    {
+      "title": "Sharon AI Signs US$920 Million GPU Contract",
+      "publisher": "Sharon AI/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/ex99-1.htm",
+      "published_date": "2026-12-30",
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "company_context": "Sharon AI 提供長期專用 GPU 算力。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": "計畫以預付款償還叢集相關債務；合約價值不是已認列營收。",
+  "strategic_analysis": "出口管制與客戶資格可影響算力合約和現金流。",
+  "industry_analysis": null,
+  "amount": 920000000,
+  "currency": "USD",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

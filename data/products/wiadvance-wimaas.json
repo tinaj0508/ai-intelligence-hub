@@ -1,0 +1,32 @@
+{
+  "id": "wiadvance-wimaas",
+  "company_id": "wiadvance",
+  "name": "WiMaaS",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "chain_category_ids": [
+    "sovereign-ai"
+  ],
+  "description": "台灣境內模型即服務平台，提供共享 GPU 推論、統一 API 與治理。",
+  "product_overview": "台灣境內模型即服務平台，提供共享 GPU 推論、統一 API 與治理。",
+  "technical_principle": "整合國網中心 H200 GPU 資源與 TAIDE、Gemma、GPT-OSS 模型，統一 API Gateway 管理權限、版本及稽核；採 Token 計量。",
+  "technical_principle_basis": "official",
+  "sources": [
+    {
+      "title": "WiMaaS國家主權AI算力平台正式上線",
+      "publisher": "緯謙科技",
+      "url": "https://www.wiadvance.com/news-article/20261212-wimaas/",
+      "published_date": "2026-12-21",
+      "source_type": "official"
+    }
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "launch_date": "2026-12-21",
+  "lifecycle": "ga",
+  "official_url": "https://www.wiadvance.com/news-article/20261212-wimaas/",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

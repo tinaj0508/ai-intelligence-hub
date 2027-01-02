@@ -1,0 +1,44 @@
+{
+  "id": "sharon-ai",
+  "name_en": "SharonAI Holdings Inc.",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": "Austin",
+    "coordinates": null
+  },
+  "company_type": "public_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "在澳洲及紐西蘭營運 GPU 算力雲；SEC 申報主要行政辦公室位於 Austin。",
+  "website": "https://sharonai.com/",
+  "sources": [
+    {
+      "title": "Sharon AI Announces US$330 Million Strategic Financing",
+      "publisher": "Sharon AI/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/ex99-1.htm",
+      "published_date": "2026-12-30",
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "Sharon AI Signs US$920 Million GPU Contract",
+      "publisher": "Sharon AI/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/ex99-1.htm",
+      "published_date": "2026-12-30",
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "SEC principal executive offices",
+      "publisher": "SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226057668/form424b3.htm",
+      "published_date": "2026-12-17",
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "stock_code": "SHAZ",
+  "exchange": "NASDAQ",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

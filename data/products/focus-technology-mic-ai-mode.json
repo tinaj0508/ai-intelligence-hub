@@ -1,0 +1,31 @@
+{
+  "id": "focus-technology-mic-ai-mode",
+  "company_id": "focus-technology",
+  "name": "Made-in-China.com AI Mode",
+  "category_ids": [
+    "vertical_ai_application"
+  ],
+  "chain_category_ids": [
+    "ai-agent"
+  ],
+  "description": "採購搜尋功能，可輸入自然語言、照片或技術圖面。",
+  "product_overview": "採購搜尋功能，可輸入自然語言、照片或技術圖面。",
+  "technical_principle": "解析採購需求，推薦商品與供應商，提供匹配理由及多輪需求補充；模型和索引未公開。",
+  "technical_principle_basis": "official",
+  "sources": [
+    {
+      "title": "Made-in-China.com launches AI Mode",
+      "publisher": "Made-in-China.com",
+      "url": "https://www.prnewswire.com/news-releases/from-keywords-to-conversations-made-in-chinacom-launches-ai-mode-for-global-sourcing-302975325.html",
+      "published_date": "2026-12-28",
+      "source_type": "press_release"
+    }
+  ],
+  "deployment": [
+    "saas"
+  ],
+  "lifecycle": "ga",
+  "official_url": "https://www.made-in-china.com/",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

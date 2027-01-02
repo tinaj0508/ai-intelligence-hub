@@ -1,0 +1,57 @@
+{
+  "id": "20261223-cohere-aleph-alpha-merger",
+  "title": "Cohere 與 Aleph Alpha 完成企業合併",
+  "event_date": "2026-12-23",
+  "published_date": "2026-12-23",
+  "event_type": "merger",
+  "company_ids": [
+    "cohere",
+    "aleph-alpha"
+  ],
+  "company_roles": [
+    {
+      "company_id": "cohere",
+      "role": "primary"
+    },
+    {
+      "company_id": "aleph-alpha",
+      "role": "other"
+    }
+  ],
+  "summary": "雙方宣布已取得必要監管核准並完成合併，合併後以 Cohere 品牌營運，強化加拿大及德國主權 AI 能力。",
+  "status": "deal_completed",
+  "sources": [
+    {
+      "title": "Cohere and Aleph Alpha complete business combination",
+      "publisher": "Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/",
+      "published_date": "2026-12-23",
+      "source_type": "official"
+    },
+    {
+      "title": "Cohere and Aleph Alpha complete business combination",
+      "publisher": "Cohere",
+      "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+      "published_date": "2026-12-23",
+      "source_type": "official"
+    },
+    {
+      "title": "Cohere completes merger with German company",
+      "publisher": "Canadian Press/Global News",
+      "url": "https://globalnews.ca/news/12205113/cohere-merger-german-ai-company/",
+      "published_date": "2026-12-24",
+      "source_type": "news"
+    }
+  ],
+  "company_context": "Cohere 為企業模型平台；Aleph Alpha 在德國服務政府與受監管產業。",
+  "product_details": null,
+  "technical_details": "計畫擴充雲端、VPC、地端及隔離環境部署選項。",
+  "business_details": null,
+  "strategic_analysis": "跨國主權 AI 服務整合可能擴大企業選擇；不等於已交付所有整合功能。",
+  "industry_analysis": null,
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02",
+  "relationship_ids": [
+    "cohere-merger-aleph-alpha"
+  ]
+}

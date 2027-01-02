@@ -1,0 +1,39 @@
+{
+  "id": "20261222-openai-financial-services-update",
+  "title": "OpenAI 更新 ChatGPT for Financial Services",
+  "event_date": "2026-12-22",
+  "published_date": "2026-12-22",
+  "event_type": "product_update",
+  "company_ids": [
+    "openai"
+  ],
+  "company_roles": [
+    {
+      "company_id": "openai",
+      "role": "primary"
+    }
+  ],
+  "summary": "整合 GPT-6.3 Astra 及新版金融搜尋索引，新增公司篩選和金融文件研究工具。",
+  "status": "product_released",
+  "sources": [
+    {
+      "title": "ChatGPT for Financial Services updates",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "published_date": "2026-12-22",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "OpenAI 提供通用模型及企業 AI 應用。",
+  "product_details": null,
+  "technical_details": "預處理金融文件，支援跨文件搜尋及核對。",
+  "business_details": null,
+  "strategic_analysis": "垂直 RAG 需要資料前處理、財務指標與來源可追溯性。",
+  "industry_analysis": null,
+  "product_ids": [
+    "openai-chatgpt-financial-services",
+    "openai-gpt-63-astra"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

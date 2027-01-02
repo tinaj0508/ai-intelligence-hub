@@ -1,0 +1,28 @@
+{
+  "id": "hetong-advanced",
+  "name_en": "Hetong Advanced (transliteration)",
+  "name_zh": "合通先進股份有限公司",
+  "headquarters": {
+    "country_code": "TW",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "規劃於中科虎尾園區投入 AI 算力與研發；英文名為暫用音譯，總公司縣市未核實。",
+  "website": null,
+  "sources": [
+    {
+      "title": "國科會第38次園區審議會核准中科投資案",
+      "publisher": "中科管理局",
+      "url": "https://www.ctsp.gov.tw/CHINESE/01-News/01-online_view.aspx?fr=1045&no=1073&sn=16801&v=1",
+      "published_date": "2026-12-23",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

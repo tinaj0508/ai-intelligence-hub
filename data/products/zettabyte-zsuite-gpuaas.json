@@ -1,0 +1,31 @@
+{
+  "id": "zettabyte-zsuite-gpuaas",
+  "company_id": "zettabyte",
+  "name": "zSUITE GPUaaS",
+  "category_ids": [
+    "ai_infrastructure"
+  ],
+  "chain_category_ids": [
+    "gpu-cloud"
+  ],
+  "description": "自助式 GPU 算力服務，供模型訓練、微調及推論使用。",
+  "product_overview": "自助式 GPU 算力服務，供模型訓練、微調及推論使用。",
+  "technical_principle": "以自營 GPU 叢集與調度軟體提供按需 H100 及預留 H100、H200、B300；使用網頁或 CLI 啟動工作。",
+  "technical_principle_basis": "official",
+  "sources": [
+    {
+      "title": "Zettabyte launches self-service AI cloud",
+      "publisher": "Zettabyte",
+      "url": "https://www.prnewswire.com/apac/news-releases/zettabyte-launches-self-service-ai-cloud-for-llm-training-and-inference-302975169.html",
+      "published_date": "2026-12-28",
+      "source_type": "press_release"
+    }
+  ],
+  "deployment": [
+    "cloud"
+  ],
+  "lifecycle": "ga",
+  "official_url": "https://console.zettabyte.com/",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

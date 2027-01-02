@@ -1,0 +1,43 @@
+{
+  "id": "20261223-palo-alto-networks-terra-security-acquisition",
+  "title": "Palo Alto Networks 宣布擬收購 Terra Security",
+  "event_date": "2026-12-23",
+  "published_date": "2026-12-23",
+  "event_type": "acquisition",
+  "company_ids": [
+    "palo-alto-networks",
+    "terra-security"
+  ],
+  "company_roles": [
+    {
+      "company_id": "palo-alto-networks",
+      "role": "acquirer"
+    },
+    {
+      "company_id": "terra-security",
+      "role": "acquired"
+    }
+  ],
+  "summary": "原廠宣布收購意向，規劃整合 Cortex 與 Unit 42，預計 2027 會計年度第三季交割，金額未公布。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Palo Alto Networks to Acquire Terra Security",
+      "publisher": "Palo Alto Networks",
+      "url": "https://www.paloaltonetworks.com/company/press/2026/palo-alto-networks-to-acquire-terra-security--bringing-agentic-offensive-security-to-defenders",
+      "published_date": "2026-12-23",
+      "source_type": "press_release"
+    }
+  ],
+  "company_context": "Palo Alto 為企業資安供應商；Terra 提供 AI Agent 輔助的安全驗證。",
+  "product_details": null,
+  "technical_details": "整合持續安全測試、人工監督、稽核與風險管理。",
+  "business_details": null,
+  "strategic_analysis": "企業導入安全代理須驗收授權範圍、人工審批與停止機制。",
+  "industry_analysis": null,
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02",
+  "relationship_ids": [
+    "palo-alto-networks-acquisition-terra-security"
+  ]
+}

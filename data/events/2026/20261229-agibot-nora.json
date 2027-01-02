@@ -1,0 +1,38 @@
+{
+  "id": "20261229-agibot-nora",
+  "title": "AGIBOT 發表 NORA 具身互動機器人",
+  "event_date": "2026-12-29",
+  "published_date": "2026-12-29",
+  "event_type": "product_launch",
+  "company_ids": [
+    "agibot"
+  ],
+  "company_roles": [
+    {
+      "company_id": "agibot",
+      "role": "primary"
+    }
+  ],
+  "summary": "公開 NORA 概念機，身高 174 公分、重量 49 公斤、最多 103 自由度，商業版本預計 2027 年推出，尚未量產交付。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "AGIBOT unveils NORA",
+      "publisher": "AGIBOT",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "published_date": "2026-12-29",
+      "source_type": "official"
+    }
+  ],
+  "company_context": "智元機器人開發具身智慧系統。",
+  "product_details": null,
+  "technical_details": "WITA-Omni 多模態互動及 AGILE 全身運動控制，具備攝影機、LiDAR、麥克風。",
+  "business_details": null,
+  "strategic_analysis": "評估現場噪音、多人對話、碰撞防護、隱私及人工接管。",
+  "industry_analysis": null,
+  "product_ids": [
+    "agibot-nora"
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

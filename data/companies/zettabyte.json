@@ -1,0 +1,35 @@
+{
+  "id": "zettabyte",
+  "name_en": "Zettabyte",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": "Palo Alto",
+    "coordinates": null
+  },
+  "company_type": "private_company",
+  "industry_ids": [
+    "telecom_cloud"
+  ],
+  "description": "GPU 叢集與調度軟體供應商；2026 年 12 月官方更新總部已遷 Palo Alto。",
+  "website": "https://zettabyte.com/",
+  "sources": [
+    {
+      "title": "Zettabyte launches self-service AI cloud",
+      "publisher": "Zettabyte",
+      "url": "https://www.prnewswire.com/apac/news-releases/zettabyte-launches-self-service-ai-cloud-for-llm-training-and-inference-302975169.html",
+      "published_date": "2026-12-28",
+      "source_type": "press_release"
+    },
+    {
+      "title": "Zettabyte Marks 2 Years",
+      "publisher": "Zettabyte",
+      "url": "https://zettabyte.com/press/zettabyte-2-years-ai-infrastructure",
+      "published_date": "2026-10-21",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

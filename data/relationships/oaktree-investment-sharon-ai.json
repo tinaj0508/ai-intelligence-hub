@@ -1,0 +1,23 @@
+{
+  "id": "oaktree-investment-sharon-ai",
+  "source_company_id": "oaktree",
+  "target_company_id": "sharon-ai",
+  "relationship_type": "investment",
+  "status": "agreement_signed",
+  "event_ids": [
+    "20261230-sharon-ai-strategic-financing"
+  ],
+  "description": "Oaktree 管理基金及帳戶參與私募融資，個別投資金額未公開。",
+  "sources": [
+    {
+      "title": "Sharon AI Announces US$330 Million Strategic Financing",
+      "publisher": "Sharon AI/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/ex99-1.htm",
+      "published_date": "2026-12-30",
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "investor_kind": "fund",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

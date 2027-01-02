@@ -1,0 +1,58 @@
+{
+  "id": "20261230-sharon-ai-strategic-financing",
+  "title": "Sharon AI 簽署 3.3 億美元策略融資協議",
+  "event_date": "2026-12-30",
+  "published_date": "2026-12-30",
+  "event_type": "funding",
+  "company_ids": [
+    "sharon-ai",
+    "oaktree",
+    "stark-focus-group"
+  ],
+  "company_roles": [
+    {
+      "company_id": "sharon-ai",
+      "role": "investee"
+    },
+    {
+      "company_id": "oaktree",
+      "role": "investor"
+    },
+    {
+      "company_id": "stark-focus-group",
+      "role": "other"
+    }
+  ],
+  "summary": "Sharon AI 宣布簽署 3.3 億美元私募融資協議，由 Oaktree 管理的基金及帳戶等參與，預計 2027 年 1 月初交割；規劃首期 80 MW 設備及 1 億美元 Stark Focus Group 可轉換票據認購。",
+  "status": "agreement_signed",
+  "sources": [
+    {
+      "title": "Sharon AI Announces US$330 Million Strategic Financing",
+      "publisher": "Sharon AI/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058703/ex99-1.htm",
+      "published_date": "2026-12-30",
+      "source_type": "regulatory_filing"
+    },
+    {
+      "title": "Stark Focus Group Announces Execution of Definitive Agreements",
+      "publisher": "Stark Focus Group/SEC",
+      "url": "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058708/ex99-1.htm",
+      "published_date": "2026-12-30",
+      "source_type": "regulatory_filing"
+    }
+  ],
+  "company_context": "Sharon AI 為 GPU 算力業者；Oaktree 為資產管理機構。 Stark Focus Group 為場地、電力及機房開發商，擬更名 Barry AI。",
+  "product_details": null,
+  "technical_details": null,
+  "business_details": "融資交割尚未完成；80 MW 屬規劃容量。",
+  "strategic_analysis": "機房資產與算力營運拆分仍面臨供電、交割、設備與需求風險。",
+  "industry_analysis": null,
+  "amount": 330000000,
+  "currency": "USD",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02",
+  "relationship_ids": [
+    "oaktree-investment-sharon-ai",
+    "sharon-ai-investment-stark-focus-group"
+  ]
+}

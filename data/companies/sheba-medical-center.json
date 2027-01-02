@@ -1,0 +1,35 @@
+{
+  "id": "sheba-medical-center",
+  "name_en": "Sheba Medical Center",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "IL",
+    "admin_area": null,
+    "city": "Ramat Gan",
+    "coordinates": null
+  },
+  "company_type": "other",
+  "industry_ids": [
+    "healthcare_ai"
+  ],
+  "description": "以色列醫療機構，提供醫療與研究服務。",
+  "website": "https://www.shebaonline.org/",
+  "sources": [
+    {
+      "title": "Sheba Medical Center address",
+      "publisher": "Sheba Medical Center",
+      "url": "https://www.shebaonline.org/kn-base/what-is-the-exact-street-address-of-sheba-medical-center/",
+      "published_date": null,
+      "source_type": "official"
+    },
+    {
+      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/",
+      "published_date": "2026-12-21",
+      "source_type": "news"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

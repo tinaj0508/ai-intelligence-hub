@@ -1,0 +1,43 @@
+{
+  "id": "20261220-nvidia-sheba-ai-research",
+  "title": "NVIDIA 與 Sheba Medical Center 規劃 AI 醫療研究中心",
+  "event_date": "2026-12-20",
+  "published_date": "2026-12-21",
+  "event_type": "strategic_partnership",
+  "company_ids": [
+    "nvidia",
+    "sheba-medical-center"
+  ],
+  "company_roles": [
+    {
+      "company_id": "nvidia",
+      "role": "primary"
+    },
+    {
+      "company_id": "sheba-medical-center",
+      "role": "other"
+    }
+  ],
+  "summary": "Sheba 於以色列時間 12/20 宣布與 NVIDIA 等機構在 Sderot 規劃研究中心，利用 AI 預測健康風險與支援預防醫學。Reuters 報導時間換算台灣為 12/21。",
+  "status": "announced",
+  "sources": [
+    {
+      "title": "Nvidia to help develop research centre with Israel's Sheba medical center",
+      "publisher": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/",
+      "published_date": "2026-12-21",
+      "source_type": "news"
+    }
+  ],
+  "company_context": "NVIDIA 提供 AI 運算平台；Sheba 為醫療機構。",
+  "product_details": null,
+  "technical_details": "擬結合醫療、環境及社區資料進行研究；模型與實際部署尚未公開。",
+  "business_details": null,
+  "strategic_analysis": "醫療模型需要臨床驗證、資料治理及長期追蹤。",
+  "industry_analysis": null,
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02",
+  "relationship_ids": [
+    "nvidia-strategic-partnership-sheba-medical-center"
+  ]
+}

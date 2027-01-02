@@ -1,0 +1,28 @@
+{
+  "id": "sk-hynix-hbm4e",
+  "company_id": "sk-hynix",
+  "name": "HBM4E",
+  "category_ids": [
+    "ai_storage"
+  ],
+  "chain_category_ids": [
+    "hbm"
+  ],
+  "description": "初期量產 8 層 32GB 堆疊高頻寬記憶體。",
+  "product_overview": "初期量產 8 層 32GB 堆疊高頻寬記憶體。",
+  "technical_principle": "由 32Gb 1c DRAM 晶粒、12nm 基底晶粒及 Advanced MR-MUF 封裝構成，原廠公布每接腳逾 16Gbps。",
+  "technical_principle_basis": "official",
+  "sources": [
+    {
+      "title": "SK hynix Completes Development and Begins Mass Production of HBM4E",
+      "publisher": "SK hynix",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "published_date": "2026-12-27",
+      "source_type": "official"
+    }
+  ],
+  "lifecycle": "announced",
+  "official_url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "agibot",
+  "name_en": "AGIBOT",
+  "name_zh": "智元機器人",
+  "headquarters": {
+    "country_code": "CN",
+    "admin_area": null,
+    "city": "Shanghai",
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "robotics"
+  ],
+  "description": "具身智慧、人形機器人與商用機器人開發商。",
+  "website": "https://www.agibot.com/",
+  "sources": [
+    {
+      "title": "AGIBOT unveils NORA",
+      "publisher": "AGIBOT",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "published_date": "2026-12-29",
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

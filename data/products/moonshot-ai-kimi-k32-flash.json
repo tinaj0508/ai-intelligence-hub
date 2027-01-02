@@ -1,0 +1,39 @@
+{
+  "id": "moonshot-ai-kimi-k32-flash",
+  "company_id": "moonshot-ai",
+  "name": "Kimi K3.2 Flash",
+  "category_ids": [
+    "llm_foundation_model"
+  ],
+  "chain_category_ids": [
+    "llm"
+  ],
+  "description": "低成本多模態模型，支援長上下文。",
+  "product_overview": "低成本多模態模型，支援長上下文。",
+  "technical_principle": "原廠描述百萬 token 上下文、圖片及影片輸入，針對中國本土晶片最佳化；底層模型架構未完整披露。",
+  "technical_principle_basis": "official",
+  "sources": [
+    {
+      "title": "Kimi K3.2 Flash：第一个 Flash 模型",
+      "publisher": "Moonshot AI",
+      "url": "https://www.kimi.com/news/kimi-k3-2-flash",
+      "published_date": "2026-12-25",
+      "source_type": "official"
+    },
+    {
+      "title": "China's Moonshot AI Launches Cheaper, Faster AI Model",
+      "publisher": "WSJ",
+      "url": "https://www.wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869",
+      "published_date": "2026-12-22",
+      "source_type": "news"
+    }
+  ],
+  "model_origin": "in_house",
+  "deployment": [
+    "undisclosed"
+  ],
+  "lifecycle": "announced",
+  "official_url": "https://www.kimi.com/news/kimi-k3-2-flash",
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}

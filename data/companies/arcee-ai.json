@@ -1,0 +1,35 @@
+{
+  "id": "arcee-ai",
+  "name_en": "Arcee AI",
+  "name_zh": null,
+  "headquarters": {
+    "country_code": "US",
+    "admin_area": null,
+    "city": null,
+    "coordinates": null
+  },
+  "company_type": "startup",
+  "industry_ids": [
+    "ai_model"
+  ],
+  "description": "美國開放權重語言模型開發商，聚焦訓練效率及自主部署。",
+  "website": "https://www.arcee.ai/",
+  "sources": [
+    {
+      "title": "Introducing Neo-Flash-Base and Neo-Lite-Base",
+      "publisher": "Arcee AI",
+      "url": "https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+      "published_date": "2027-01-01",
+      "source_type": "official"
+    },
+    {
+      "title": "Arcee AI partner profile",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/partner/showcase/storefront/a5sho0000016yyumay/arcee-ai.html",
+      "published_date": null,
+      "source_type": "official"
+    }
+  ],
+  "created_at": "2027-01-02",
+  "updated_at": "2027-01-02"
+}
